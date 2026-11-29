@@ -212,7 +212,7 @@
         <button type="button" class="primary" data-days="365">1 Yıl</button>
       </div>
       <svg id="goldChartSvg" viewBox="0 0 640 240" role="img" aria-label="Gram altın satış fiyatı grafiği" style="width:100%;height:auto;display:block"></svg>
-      <p class="muted" id="goldChartNote">Fiyat geçmişi bu tarayıcıda bugünden itibaren biriktirilir. Önceki tarihler için veri bulunmamaktadır.</p>
+      <p class="muted" id="goldChartNote">Harem geçmiş fiyat verileri yükleniyor.</p>
     </article>
   </section>
 
@@ -287,29 +287,28 @@ setupBasicCalculator();
 (function(){
  const svg=document.getElementById("goldChartSvg"),price=document.getElementById("goldChartPrice"),note=document.getElementById("goldChartNote"),source=document.getElementById("goldChartSource"),ranges=document.getElementById("goldChartRanges");
  if(!svg||!price||!note||!source||!ranges)return;
- const key="bugunaltin:gram-chart:v1",day=86400000,fmt=new Intl.NumberFormat("tr-TR",{style:"currency",currency:"TRY",maximumFractionDigits:2});
- let rows=[],days=1;
- try{const saved=JSON.parse(localStorage.getItem(key)||"[]");if(Array.isArray(saved))rows=saved.filter(p=>Number.isFinite(p.t)&&Number.isFinite(p.v)&&p.v>0&&p.t>Date.now()-365*day);}catch{}
+ const day=86400000,fmt=new Intl.NumberFormat("tr-TR",{style:"currency",currency:"TRY",maximumFractionDigits:2});
+ let rows=[],days=1,request=0;
  function draw(){
   const now=Date.now(),points=rows.filter(p=>p.t>=now-days*day).sort((a,b)=>a.t-b.t);
   ranges.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.days)===days)));
-  if(points.length<2){svg.innerHTML='<text x="320" y="120" text-anchor="middle" fill="currentColor" font-size="15">Grafik için yeni fiyat kayıtları bekleniyor.</text>';note.textContent="Bu tarayıcıda geçmiş veri bugünden itibaren biriktirilir. Seçili aralıkta "+points.length+" kayıt var.";return;}
+  if(points.length<2){svg.innerHTML='<text x="320" y="120" text-anchor="middle" fill="currentColor" font-size="15">Grafik için yeni fiyat kayıtları bekleniyor.</text>';note.textContent="Seçili aralıkta "+points.length+" kayıt var.";return;}
   const lo=Math.min(...points.map(p=>p.v)),hi=Math.max(...points.map(p=>p.v)),pad=Math.max((hi-lo)*.1,hi*.0005),min=lo-pad,max=hi+pad,start=now-days*day;
   const x=p=>90+(p.t-start)/(days*day)*530,y=p=>20+(max-p.v)/(max-min)*180;
   let grid="";
   for(let i=0;i<5;i++){const yy=20+i*45;grid+='<line x1="90" y1="'+yy+'" x2="620" y2="'+yy+'" stroke="currentColor" opacity=".12"/><text x="82" y="'+(yy+4)+'" text-anchor="end" fill="currentColor" font-size="11">'+fmt.format(max-(max-min)*i/4)+'</text>';}
   const line=points.map(p=>x(p).toFixed(2)+","+y(p).toFixed(2)).join(" ");
   svg.innerHTML=grid+'<polyline fill="none" stroke="#d4a017" stroke-width="2.5" points="'+line+'"/><circle cx="'+x(points[points.length-1])+'" cy="'+y(points[points.length-1])+'" r="4" fill="#d4a017"/><text x="90" y="225" fill="currentColor" font-size="11">'+new Date(start).toLocaleDateString("tr-TR")+'</text><text x="620" y="225" text-anchor="end" fill="currentColor" font-size="11">'+new Date(now).toLocaleDateString("tr-TR")+'</text>';
-  note.textContent="Bu tarayıcıda kaydedilen "+points.length+" gerçek fiyat noktası. Geçmiş veri kapsamı: "+new Date(points[0].t).toLocaleString("tr-TR")+" – "+new Date(points[points.length-1].t).toLocaleString("tr-TR")+".";
+  note.textContent="Harem / Hasfiyat geçmiş verisi: "+points.length+" gerçek fiyat noktası. Geçmiş veri kapsamı: "+new Date(points[0].t).toLocaleString("tr-TR")+" – "+new Date(points[points.length-1].t).toLocaleString("tr-TR")+".";
  }
  async function refresh(){
-  try{const r=await fetch("/api/gold",{cache:"no-store"});if(!r.ok)throw Error();const d=await r.json(),p=d.prices?.find(p=>p.key==="gram"),v=Number(p?.sell);if(!Number.isFinite(v)||v<=0)throw Error();
-  price.textContent=fmt.format(v);source.textContent="Gram altın satış • "+(d.sourceName||"Canlı altın kaynağı");
-  const t=Date.now();rows=rows.filter(p=>p.t>t-365*day);if(!rows.length||t-rows[rows.length-1].t>=300000){rows.push({t,v});rows=rows.slice(-105120);try{localStorage.setItem(key,JSON.stringify(rows));}catch{}}
-  }catch{source.textContent="Canlı fiyat şu anda alınamıyor.";}draw();
+  const id=++request,range=days;
+  try{const r=await fetch("/api/gold-history?days="+range,{cache:"no-store"});if(!r.ok)throw Error();const d=await r.json();if(id!==request)return;
+  rows=d.points||[];const last=rows[rows.length-1];price.textContent=last?fmt.format(last.v):"—";source.textContent=d.source+(d.partialLastBar?" • Son bar güncelleniyor":"");draw();
+  }catch{if(id!==request)return;rows=[];price.textContent="—";source.textContent="Geçmiş fiyat kaynağına şu anda ulaşılamıyor.";draw();note.textContent="API geçmiş verisi alınamadı. Lütfen tekrar deneyin.";}
  }
- ranges.addEventListener("click",e=>{const b=e.target.closest("[data-days]");if(b){days=Number(b.dataset.days);draw();}});
- draw();refresh();setInterval(refresh,300000);
+ ranges.addEventListener("click",e=>{const b=e.target.closest("[data-days]");if(b){days=Number(b.dataset.days);rows=[];draw();refresh();}});
+ draw();refresh();setInterval(refresh,60000);
 })();
 </script>
 </body>
