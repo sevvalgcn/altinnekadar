@@ -441,7 +441,41 @@ function markGoldSourceMode(data){
   }
 }
 
+function setupBasicCalculator(){
+  const keys=$("basicCalcKeys"),display=$("basicCalcDisplay");
+  if(!keys||!display)return;
+  let value="0",stored=null,op=null,fresh=true;
+  const show=()=>{display.textContent=value.replace(".",",");};
+  const calculate=()=>{
+    if(stored===null||!op)return;
+    const n=Number(value);
+    const result=op==="+"?stored+n:op==="−"?stored-n:op==="×"?stored*n:n===0?NaN:stored/n;
+    value=Number.isFinite(result)?String(Number(result.toPrecision(12))):"Hata";
+    stored=null;op=null;fresh=true;
+  };
+  keys.addEventListener("click",event=>{
+    const key=event.target.closest("[data-calc-key]")?.dataset.calcKey;
+    if(!key)return;
+    if(key==="C"){value="0";stored=null;op=null;fresh=true;}
+    else if(key==="⌫"){if(value!=="Hata"&&!fresh)value=value.slice(0,-1)||"0";if(value==="-")value="0";}
+    else if(key==="±"){if(value!=="Hata"&&Number(value)!==0)value=String(-Number(value));}
+    else if(key==="="){if(!fresh)calculate();}
+    else if(["+","−","×","÷"].includes(key)){
+      if(value==="Hata")return;
+      if(op&&!fresh)calculate();
+      if(value==="Hata"){show();return;}
+      stored=Number(value);op=key;fresh=true;
+    }else{
+      if(fresh||value==="Hata"){value="0";fresh=false;}
+      if(key===","){if(!value.includes("."))value+=".";}
+      else if(/^\d$/.test(key)&&value.length<16)value=value==="0"?key:value+key;
+    }
+    show();
+  });
+}
+
 function setupEvents(){
+  setupBasicCalculator();
   window.CitySearch?.initCityTypeahead({
     input:$("navCitySearch"),
     suggestions:$("navCitySuggestions"),
