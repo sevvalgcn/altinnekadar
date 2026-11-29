@@ -133,12 +133,10 @@ function renderFx(data){
   if($("fxGrid")){
     $("fxGrid").innerHTML=order.map(c=>{
       const t=official.rates?.find(x=>x.code===c);
-      const m=market?.rates?.find(x=>x.code===c);
       return `<article class="fx-card fx-compare-card">
         <div class="name">${labels[c]}</div>
-        <div class="fx-columns">
+        <div class="fx-columns" style="grid-template-columns:1fr">
           <div class="fx-source"><b>TCMB</b><span class="fx-sell">${t?money(t.sell):"—"}</span><small>${t?`Alış ${money(t.buy)}`:"Veri yok"}</small></div>
-          <div class="fx-source market"><b>Kapalıçarşı</b><span class="fx-sell">${m?money(m.sell):"—"}</span><small>${m?`Alış ${money(m.buy)}`:"Veri bekleniyor"}</small></div>
         </div>
       </article>`;
     }).join("");
@@ -156,9 +154,7 @@ function renderFx(data){
   }
 
   if($("fxStatus")){
-    $("fxStatus").textContent=market
-      ? `TCMB + Kapalıçarşı • ${official.displayDate||new Date(data.updatedAt).toLocaleString("tr-TR")}`
-      : "TCMB • Kapalıçarşı verisi bekleniyor";
+    $("fxStatus").textContent=`TCMB • ${official.displayDate||new Date(data.updatedAt).toLocaleString("tr-TR")}`;
   }
 
   const usd=(market?.rates?.find(x=>x.code==="USD"))||(official.rates||[]).find(x=>x.code==="USD");
