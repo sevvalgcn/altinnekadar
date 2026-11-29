@@ -1133,8 +1133,8 @@ function marketFxSymbol(item){
 
 async function marketFx(){
   if(marketFxCache.data&&Date.now()-marketFxCache.time<MARKET_FX_TTL)return marketFxCache.data;
-  const token=String(process.env.HAREM_API_KEY||"").trim();
-  if(!token)throw new Error("HAREM_API_KEY_missing");
+  const token=String(process.env.DOVIZ_API_KEY||"").trim()||String(process.env.HAREM_API_KEY||"").trim();
+  if(!token)throw new Error("DOVIZ_API_KEY_missing");
 
  const urls=[
     "https://api.hasfiyat.com/api/prices?source=doviz-api",
