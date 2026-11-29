@@ -122,6 +122,31 @@
   <section class="container section" id="calculators">
     <div class="section-title-row"><div><span class="kicker">HIZLI İŞLEMLER</span><h2 id="toolsSectionTitle">Hesaplama araçları</h2></div></div>
     <div class="tools-grid">
+      <article class="panel" id="basicCalcPanel">
+        <span class="tool-icon">▦</span><h3>Hesap makinesi</h3>
+        <output id="basicCalcDisplay" class="result" aria-live="polite" style="display:block;text-align:right;overflow-wrap:anywhere;margin-bottom:12px">0</output>
+        <div id="basicCalcKeys" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px">
+          <button type="button" class="primary" data-calc-key="C" style="margin:0;padding:10px 4px;min-width:0;">C</button>
+          <button type="button" class="primary" data-calc-key="⌫" style="margin:0;padding:10px 4px;min-width:0;">⌫</button>
+          <button type="button" class="primary" data-calc-key="±" style="margin:0;padding:10px 4px;min-width:0;">±</button>
+          <button type="button" class="primary" data-calc-key="÷" style="margin:0;padding:10px 4px;min-width:0;">÷</button>
+          <button type="button" class="primary" data-calc-key="7" style="margin:0;padding:10px 4px;min-width:0;">7</button>
+          <button type="button" class="primary" data-calc-key="8" style="margin:0;padding:10px 4px;min-width:0;">8</button>
+          <button type="button" class="primary" data-calc-key="9" style="margin:0;padding:10px 4px;min-width:0;">9</button>
+          <button type="button" class="primary" data-calc-key="×" style="margin:0;padding:10px 4px;min-width:0;">×</button>
+          <button type="button" class="primary" data-calc-key="4" style="margin:0;padding:10px 4px;min-width:0;">4</button>
+          <button type="button" class="primary" data-calc-key="5" style="margin:0;padding:10px 4px;min-width:0;">5</button>
+          <button type="button" class="primary" data-calc-key="6" style="margin:0;padding:10px 4px;min-width:0;">6</button>
+          <button type="button" class="primary" data-calc-key="−" style="margin:0;padding:10px 4px;min-width:0;">−</button>
+          <button type="button" class="primary" data-calc-key="1" style="margin:0;padding:10px 4px;min-width:0;">1</button>
+          <button type="button" class="primary" data-calc-key="2" style="margin:0;padding:10px 4px;min-width:0;">2</button>
+          <button type="button" class="primary" data-calc-key="3" style="margin:0;padding:10px 4px;min-width:0;">3</button>
+          <button type="button" class="primary" data-calc-key="+" style="margin:0;padding:10px 4px;min-width:0;">+</button>
+          <button type="button" class="primary" data-calc-key="0" style="margin:0;padding:10px 4px;min-width:0;">0</button>
+          <button type="button" class="primary" data-calc-key="," style="margin:0;padding:10px 4px;min-width:0;">,</button>
+          <button type="button" class="primary" data-calc-key="=" style="margin:0;padding:10px 4px;min-width:0;grid-column:span 2;">=</button>
+        </div>
+      </article>
       <article class="panel" id="goldCalcPanel">
         <span class="tool-icon">₺</span><h3>Altın hesaplama</h3>
         <label for="goldAmount">Miktar</label><input id="goldAmount" type="number" value="" min="0" step="0.01">
