@@ -1057,6 +1057,27 @@ app.get("/api/harem-status",async(req,res)=>{
  });
 });
 
+const goldHistoryCache=new Map();
+app.get("/api/gold-history",async(req,res)=>{
+ const days=Number(req.query.days||1);
+ if(![1,7,30,365].includes(days))return res.status(400).json({error:"invalid_range"});
+ const hit=goldHistoryCache.get(days);
+ if(hit&&Date.now()-hit.time<300000)return res.json(hit.data);
+ const token=String(process.env.HAREM_API_KEY||"").trim();
+ if(!token)return res.status(503).json({error:"history_key_missing"});
+ try{
+  const date=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"});
+  const url=new URL("https://api.hasfiyat.com/api/prices/history");
+  url.search=new URLSearchParams({source:"harem",symbol:"KÜLÇE ALTIN",period:days<=7?"1h":"1d",from:date.format(new Date(Date.now()-days*86400000)),to:date.format(new Date())}).toString();
+  const response=await fetch(url,{headers:{Authorization:"Bearer "+token,Accept:"application/json"},signal:AbortSignal.timeout(10000)});
+  if(!response.ok)throw Error("history_http_"+response.status);
+  const raw=await response.json();
+  const points=(Array.isArray(raw.data)?raw.data:[]).map(p=>({t:Number(p.ts)||Date.parse(p.timestamp||p.time),v:Number(p.close)})).filter(p=>Number.isFinite(p.t)&&Number.isFinite(p.v)&&p.v>0).sort((a,b)=>a.t-b.t);
+  if(!points.length)throw Error("history_empty");
+  const data={points,source:"Harem Altın • Hasfiyat (külçe altın, gram başına ham satış)",partialLastBar:Boolean(raw.partialLastBar)};
+  goldHistoryCache.set(days,{time:Date.now(),data});res.json(data);
+ }catch(e){res.status(502).json({error:String(e.message||"history_unavailable")});}
+});
 app.get("/api/gold",async(req,res)=>{
  const force=req.query.refresh==="1"&&validSession(req);
  let data=await fetchHaremGold(force);
