@@ -5190,5 +5190,26 @@
     "publishedAt": "2026-11-29T11:01:22Z",
     "updatedAt": "2026-11-29T11:01:22Z",
     "image": ""
+  },
+  {
+    "id": "30-kasim-4-aralik-2026-ekonomi-takvimi",
+    "slug": "30-kasim-4-aralik-2026-ekonomi-takvimi",
+    "category": "ekonomi",
+    "title": "30 Kasım–4 Aralık ekonomi takvimi: Büyüme ve kasım enflasyonu gündemde",
+    "description": "Yeni haftada Türkiye’nin büyüme ve kasım enflasyonu verileri ile ABD istihdam göstergeleri takip edilecek. Enflasyon beklentisi ne kadar?",
+    "body": [
+      "Kasım ayının son işlem günüyle başlayacak haftada yatırımcıların gündeminde Türkiye’nin büyüme ve fiyat artışı göstergeleri bulunuyor. Ekotürk’ün 29 Kasım 2026 saat 13.51’de yayımladığı haftalık değerlendirmeye göre ABD tarım dışı istihdamı ve Euro Bölgesi öncü enflasyon verileri de takip edilecek.",
+      "Türkiye İstatistik Kurumunun kasım ayı tüketici fiyat endeksini 3 Aralık Perşembe saat 10.00’da açıklaması bekleniyor. Yeni Şafak’ın aktardığı 26 Kasım tarihli Bloomberg HT anketinde aylık enflasyon için medyan tahmin yüzde 1,10, yıllık enflasyon için yüzde 30,10 olarak belirtildi. Bunlar gerçekleşmiş veriler değil, açıklama öncesi beklentiler.",
+      "Enflasyonun beklentilerden ayrışması TL cinsi varlıkların fiyatlamasında etkili olabilir. ABD istihdam göstergeleri ise dolar ve tahvil getirileri üzerinden ons altın piyasası açısından önem taşıyor. Gram altının yönü değerlendirilirken hem ons fiyatı hem dolar/TL kuru izlenmeli.",
+      "Kaynaklar: Ekotürk, 29 Kasım 2026 haftalık ekonomi gündemi; Yeni Şafak, Kasım 2026 enflasyon beklentisi ve açıklama takvimi (https://www.yenisafak.com/galeri/ozgun/kasim-2026-enflasyon-beklentisi-yuzde-kac-oldu-tuik-kasim-ayi-enflasyon-orani-ne-zaman-aciklanacak-4876895)."
+    ],
+    "sourceName": "Ekotürk / Yeni Şafak",
+    "sourceUrl": "https://www.ekoturk.com/gundem/haftanin-ekonomi-gundeminde-turkiye-buyume-ve-enflasyon-abd-istihdam-one-cikiyor",
+    "dayKey": "2026-11-29",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-11-29T17:03:45Z",
+    "updatedAt": "2026-11-29T17:03:45Z",
+    "image": ""
   }
 ]
