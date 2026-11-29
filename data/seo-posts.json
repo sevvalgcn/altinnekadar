@@ -5150,5 +5150,45 @@
     "aiGenerated": false,
     "aiModel": "gpt-5.4-mini",
     "aiError": "OpenAI 401: Incorrect API key provided: Bb1721266.. You can find your API key at https://platform.openai.com/account/api-keys."
+  },
+  {
+    "slug": "29-kasim-2026-altin-fiyatlari-hafta-sonu",
+    "category": "altin",
+    "title": "29 Kasım altın fiyatları: Gram altın 6 bin TL sınırına yaklaştı",
+    "description": "29 Kasım 2026 Pazar günü gram altın 5.964,82 TL seviyesinde gösterilirken ons altın 3.654 doların üzerinde. Yeni haftada hangi göstergeler izlenecek?",
+    "body": [
+      "Kasım ayının son pazar gününde altın yatırımcıları, cuma günkü toparlanmanın ardından yeni işlem haftasına hazırlanıyor. 29 Kasım sabahı Manşet Haber ve Haber Ekspres tarafından aktarılan gösterge fiyatlarında gram altın 5.964,82 TL, çeyrek altın 10.155 TL ve ons altın 3.654,69 dolar seviyesinde yer aldı. Bu rakamlar hafta sonu ekranlarına ait olup anlık gerçekleşmiş işlem fiyatı olarak değerlendirilmemeli.",
+      "Yeni Şafak’ın 29 Kasım tarihli Anadolu Ajansı kaynaklı emtia değerlendirmesinde de ons altının haftayı yaklaşık 3.654 dolardan tamamladığı bildirildi. Pazartesi günü küresel piyasalar yeniden açıldığında ons fiyatı ve dolar/TL hareketi gram altının TL karşılığını etkileyebilir.",
+      "Fiziki altın alım satımında kuyumcu ve banka fiyatları arasında fark oluşabilir. Bu nedenle yatırımcıların işlem öncesinde güncel alış ve satış tekliflerini karşılaştırması önem taşıyor. Bugün Altın fiyat ekranındaki değerler haberin yayımlandığı andaki gösterge rakamlarından farklı olabilir."
+    ],
+    "sourceName": "Manşet Haber / Haber Ekspres / AA",
+    "sourceUrl": "https://mansethaber.com/ekonomi/gram-ve-ceyrek-altin-kac-tl-29-kasim-2026-altin-fiyatlari",
+    "id": "29-kasim-2026-altin-fiyatlari-hafta-sonu",
+    "dayKey": "2026-11-29",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-11-29T11:01:22Z",
+    "updatedAt": "2026-11-29T11:01:22Z",
+    "image": ""
+  },
+  {
+    "slug": "29-kasim-2026-dolar-euro-sterlin-hafta-sonu",
+    "category": "doviz",
+    "title": "29 Kasım döviz kurları: Dolar ve euroda gözler pazartesiye çevrildi",
+    "description": "29 Kasım Pazar günü serbest piyasa göstergelerinde dolar 50,78 TL, euro 55,60 TL seviyesinde. Hafta sonu kurları ve yeni haftanın gündemi.",
+    "body": [
+      "Döviz piyasalarında kasım ayının son işlem günü öncesinde hafta sonu göstergeleri takip ediliyor. Manşet Haber’in 29 Kasım sabahı yayımladığı veriler ile Gazete Kritik’in aynı gün öğle saatlerinde aktardığı rakamlar, dolar satış fiyatının yaklaşık 50,78 TL ve euro satış fiyatının 55,60 TL olduğunu gösteriyor. Gazete Kritik sterlin için de 66,57 TL seviyesini bildirdi.",
+      "Kapalıçarşı fiyatları farklılık gösteriyor. Bağımsız Kocaeli’nin 29 Kasım tarihli haberinde dolar satış kuru 50,88 TL olarak aktarılırken euro 55,58 TL seviyesinde gösterildi. Farklı piyasalardaki alış ve satış teklifleri aynı kur olarak değerlendirilmemeli.",
+      "30 Kasım Pazartesi günü piyasaların yeniden açılmasıyla birlikte yatırımcılar küresel dolar hareketlerini ve merkez bankalarının para politikalarına ilişkin beklentileri izleyecek. Hafta sonu fiyatları gösterge niteliğindedir; işlem yapılacak kurumun güncel kuru esas alınmalıdır."
+    ],
+    "sourceName": "Gazete Kritik / Manşet Haber / Bağımsız Kocaeli",
+    "sourceUrl": "https://www.gazetekritik.com/ekonomi/29-kasim-2026-guncel-doviz-kurlari-dolar-5078-tl-euro-5560-tl-ve-sterlin-6657-tl-seviyesinde/417245",
+    "id": "29-kasim-2026-dolar-euro-sterlin-hafta-sonu",
+    "dayKey": "2026-11-29",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-11-29T11:01:22Z",
+    "updatedAt": "2026-11-29T11:01:22Z",
+    "image": ""
   }
 ]
