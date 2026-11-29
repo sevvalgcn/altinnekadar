@@ -443,7 +443,8 @@ function markGoldSourceMode(data){
 
 function setupBasicCalculator(){
   const keys=$("basicCalcKeys"),display=$("basicCalcDisplay");
-  if(!keys||!display)return;
+  if(!keys||!display||keys.dataset.ready)return;
+  keys.dataset.ready="1";
   let value="0",stored=null,op=null,fresh=true;
   const show=()=>{display.textContent=value.replace(".",",");};
   const calculate=()=>{
