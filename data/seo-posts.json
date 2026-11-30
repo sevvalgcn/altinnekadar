@@ -5211,5 +5211,45 @@
     "publishedAt": "2026-11-29T17:03:45Z",
     "updatedAt": "2026-11-29T17:03:45Z",
     "image": ""
+  },
+  {
+    "dayKey": "2026-11-30",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-11-30T06:00:17Z",
+    "updatedAt": "2026-11-30T06:00:17Z",
+    "image": "",
+    "slug": "30-kasim-2026-altin-fiyatlari-fed-istihdam",
+    "category": "altin",
+    "title": "30 Kasım altın fiyatları: Gram altın 6 bin TL eşiğinde, gözler ABD verilerinde",
+    "description": "Kasımın son işlem gününde gram altın 5.985,54 TL seviyesinde. Ons altın ve Fed faiz beklentileri yatırımcıların gündeminde.",
+    "body": [
+      "Altın piyasası 30 Kasım Pazartesi sabahına toparlanma eğilimiyle başladı. Ekonomim’in saat 07.43 güncellemeli haberindeki satış fiyatlarına göre gram altın 5.985,54 TL, çeyrek altın 10.209 TL ve yarım altın 20.417 TL seviyesindeydi. Ons altın 3.663,21 dolar olarak bildirildi. Bu rakamlar sabah piyasa görünümünü yansıtıyor; kuyumcu teklifleri farklı olabilir.",
+      "Gazete Oksijen’in saat 08.22 güncellemeli haberinde spot ons altının sabah yüzde 0,6 artışla 3.673,99 dolara ulaştığı aktarıldı. Buna rağmen kasım ayındaki kayıp yaklaşık yüzde 5,4 düzeyinde bulunuyor. Gün içindeki toparlanma henüz aylık düşüşü telafi etmiş değil.",
+      "ABD’de 2 Aralık özel sektör istihdamı ve 4 Aralık tarım dışı istihdam verileri izlenecek. Fed faiz beklentilerindeki değişimler ons fiyatını etkileyebilir; gram altın açısından dolar/TL hareketleri de önem taşıyor."
+    ],
+    "sourceName": "Ekonomim / Gazete Oksijen",
+    "sourceUrl": "https://www.ekonomim.com/finans/haberler/altinda-toparlanma-sinyali-iste-30-kasim-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-934209",
+    "id": "30-kasim-2026-altin-fiyatlari-fed-istihdam"
+  },
+  {
+    "dayKey": "2026-11-30",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-11-30T06:00:17Z",
+    "updatedAt": "2026-11-30T06:00:17Z",
+    "image": "",
+    "slug": "30-kasim-2026-dolar-euro-kurlari",
+    "category": "doviz",
+    "title": "30 Kasım döviz kurları: Dolar 50,82 TL seviyesinde",
+    "description": "Haftanın ilk işlem gününde dolar ve euro fiyatları belli oldu. 30 Kasım sabahı döviz piyasasında son durum.",
+    "body": [
+      "Döviz piyasalarında kasım ayının son işlem günü başladı. Ekonomim’in 30 Kasım tarihli ve saat 07.44 güncellemeli haberine göre saat 07.15 itibarıyla doların alış kuru 50,7993 TL, satış kuru 50,8210 TL olarak kaydedildi. Euro ise 55,5625 TL civarında işlem gördü.",
+      "Yeni haftada Türkiye’nin büyüme ve enflasyon göstergeleri ile ABD istihdam verileri takip edilecek. Açıklanacak verilerin beklentilerden farklılaşması döviz piyasalarında fiyat hareketlerine yol açabilir.",
+      "Sabah saatlerine ait bu değerler gün sonu kapanış kuru değildir. Banka ve döviz bürolarındaki alış ve satış teklifleri piyasa göstergelerinden farklılaşabilir."
+    ],
+    "sourceName": "Ekonomim",
+    "sourceUrl": "https://www.ekonomim.com/finans/haberler/dolartl-bugun-ne-kadar-30-kasim-2026-dolar-euro-fiyatlari-haberi-934210",
+    "id": "30-kasim-2026-dolar-euro-kurlari"
   }
 ]
