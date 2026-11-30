@@ -5251,5 +5251,45 @@
     "sourceName": "Ekonomim",
     "sourceUrl": "https://www.ekonomim.com/finans/haberler/dolartl-bugun-ne-kadar-30-kasim-2026-dolar-euro-fiyatlari-haberi-934210",
     "id": "30-kasim-2026-dolar-euro-kurlari"
+  },
+  {
+    "slug": "ekim-2026-issizlik-dis-ticaret-verileri",
+    "title": "Ekim 2026 işsizlik oranı yüzde 8,3 oldu: İhracat yüzde 8 arttı",
+    "description": "TÜİK 30 Kasım 2026 tarihinde ekim ayı işsizlik ve dış ticaret verilerini açıkladı. Ekonomide öne çıkan göstergeler belli oldu.",
+    "body": [
+      "Türkiye İstatistik Kurumu (TÜİK), 30 Kasım 2026 tarihinde ekim ayına ilişkin işgücü ve dış ticaret istatistiklerini yayımladı. Mevsimsel etkilerden arındırılmış işsizlik oranı yüzde 8,3 olarak kaydedildi. Eylül ayında açıklanan oran yüzde 8,4 seviyesindeydi.",
+      "Genel ticaret sistemi kapsamında ekim ayında ihracat geçen yılın aynı ayına göre yüzde 8, ithalat ise yüzde 3,4 artış gösterdi. İhracat ve ithalatın gelişimi, Türkiye'nin dış finansman ihtiyacını değerlendiren yatırımcılar açısından takip edilen göstergeler arasında bulunuyor.",
+      "Açıklanan veriler tek başına döviz kuru veya faizlerin yönünü belirlemiyor. Yatırımcılar büyüme ve enflasyon göstergelerini de birlikte değerlendiriyor."
+    ],
+    "id": "ekim-2026-issizlik-dis-ticaret-verileri",
+    "dayKey": "2026-11-30",
+    "category": "ekonomi",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-11-30T11:00:25Z",
+    "updatedAt": "2026-11-30T11:00:25Z",
+    "image": "",
+    "sourceName": "TÜİK",
+    "sourceUrl": "https://www.tuik.gov.tr/Home/Index"
+  },
+  {
+    "slug": "ekim-2026-hizmet-uretici-fiyat-endeksi",
+    "title": "Hizmet üretici fiyatları ekimde yıllık yüzde 34,40 arttı",
+    "description": "TÜİK ekim 2026 hizmet üretici fiyat endeksini açıkladı. Hizmet sektöründeki üretici fiyatlarının aylık ve yıllık değişimi belli oldu.",
+    "body": [
+      "TÜİK'in 30 Kasım 2026 tarihli açıklamasına göre ekim ayında hizmet üretici fiyat endeksi bir önceki aya kıyasla yüzde 1,07 yükseldi. Yıllık artış yüzde 34,40 olarak gerçekleşti.",
+      "Hizmet üretici fiyat endeksi, hizmet sunan işletmelerin üretici düzeyindeki fiyat değişimlerini izliyor. Tüketici fiyat endeksinden farklı bir gösterge olan bu veri, hizmet sektöründeki fiyat baskılarının değerlendirilmesine yardımcı oluyor.",
+      "Yatırımcılar açısından hizmet fiyatlarının seyri, enflasyon görünümü ve para politikası beklentileriyle birlikte önem taşıyor. Ancak bu gösterge tek başına bir sonraki faiz kararının ne olacağını ortaya koymuyor."
+    ],
+    "id": "ekim-2026-hizmet-uretici-fiyat-endeksi",
+    "dayKey": "2026-11-30",
+    "category": "ekonomi",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-11-30T11:00:25Z",
+    "updatedAt": "2026-11-30T11:00:25Z",
+    "image": "",
+    "sourceName": "TÜİK",
+    "sourceUrl": "https://www.tuik.gov.tr/Home/Index"
   }
 ]
