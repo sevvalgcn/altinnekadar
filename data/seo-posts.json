@@ -5291,5 +5291,25 @@
     "image": "",
     "sourceName": "TÜİK",
     "sourceUrl": "https://www.tuik.gov.tr/Home/Index"
+  },
+  {
+    "id": "tcmb-rezervleri-27-kasim-2026-tahmini",
+    "slug": "tcmb-rezervleri-27-kasim-2026-tahmini",
+    "dayKey": "2026-11-30",
+    "category": "ekonomi",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-11-30T17:05:05Z",
+    "updatedAt": "2026-11-30T17:05:05Z",
+    "image": "",
+    "title": "TCMB rezervlerinde 5 milyar dolarlık düşüş tahmini",
+    "description": "27 Kasım 2026 haftasında Merkez Bankası toplam rezervlerinin 137 milyar dolara gerilediği hesaplandı. Resmi haftalık veri bekleniyor.",
+    "body": [
+      "Matriks Haber'in 30 Kasım 2026 saat 14.54'te aktarılan analitik bilanço hesaplamasına göre Türkiye Cumhuriyet Merkez Bankasının toplam rezervleri 27 Kasım haftasında yaklaşık 137 milyar dolara inmiş olabilir. Önceki hafta için bildirilen 142 milyar dolarlık seviyeye kıyasla tahmini azalış 5 milyar dolar.",
+      "Hesaplamanın doğrulanması durumunda rezervlerde üç haftalık düşüş serisi oluşacak. Söz konusu rakamlar kesinleşmiş haftalık rezerv istatistiği değil, analitik bilanço üzerinden yapılan tahmindir.",
+      "Rezervlerin seyri döviz piyasası ve dış finansman koşullarını izleyen yatırımcılar için önem taşıyor. Bununla birlikte rezerv değişimi tek başına kurun yönünü belirlemiyor. Piyasalar 3 Aralık'ta açıklanması beklenen haftalık resmi rezerv verilerini takip edecek."
+    ],
+    "sourceName": "Matriks Haber (analitik bilanço hesaplaması)",
+    "sourceUrl": "https://t.co/uGFmOkwvib"
   }
 ]
