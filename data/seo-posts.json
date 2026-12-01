@@ -5311,5 +5311,45 @@
     ],
     "sourceName": "Matriks Haber (analitik bilanço hesaplaması)",
     "sourceUrl": "https://t.co/uGFmOkwvib"
+  },
+  {
+    "slug": "1-aralik-2026-altin-fiyatlari",
+    "category": "altin",
+    "title": "1 Aralık altın fiyatları: Gram altın 6 bin TL altında",
+    "description": "Aralık ayının ilk sabahında gram, çeyrek ve ons altın fiyatları belli oldu. ABD faiz beklentileri piyasaların gündeminde.",
+    "body": [
+      "Altın piyasası aralık ayına dalgalı başladı. Ekonomim'in 1 Aralık 2026 saat 07.12'de yayımladığı ve 07.41'de güncellediği verilere göre gram altın 5.927,71 TL, çeyrek altın 10.014 TL ve yarım altın 20.089 TL satış fiyatıyla kaydedildi. Ons altın 3.635,78 dolar seviyesindeydi.",
+      "ABD para politikasına ilişkin beklentiler değerli metalin görünümünde önemini koruyor. Faiz artışı beklentileri altın üzerinde baskı oluşturabilir. Haftanın ilerleyen günlerinde açıklanacak ABD istihdam verileri de takip ediliyor.",
+      "Bu rakamlar sabah piyasa verileridir; fiziki altın satış fiyatları, banka kurları ve kuyumcu fiyatları farklılaşabilir."
+    ],
+    "sourceName": "Ekonomim",
+    "sourceUrl": "https://www.ekonomim.com/finans/haberler/altinda-yukselis-hiz-kesti-iste-1-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-934441",
+    "id": "1-aralik-2026-altin-fiyatlari",
+    "dayKey": "2026-12-01",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-01T05:58:31Z",
+    "updatedAt": "2026-12-01T05:58:31Z",
+    "image": ""
+  },
+  {
+    "slug": "1-aralik-2026-doviz-kurlari",
+    "category": "doviz",
+    "title": "1 Aralık döviz kurları: Dolar 50,85 TL seviyesinde",
+    "description": "Aralık ayının ilk işlem gününde dolar ve euro kurlarının sabah görünümü.",
+    "body": [
+      "Döviz piyasasında yeni ayın ilk fiyatları belli oldu. Ekonomim'in 1 Aralık 2026 saat 07.15 verilerine göre doların alış fiyatı 50,8206 TL, satış fiyatı 50,8513 TL olarak kaydedildi. Euro 55,4703 TL seviyesindeydi.",
+      "Döviz piyasasını izleyenler açısından yurt içi enflasyon verileri ve küresel para politikası beklentileri önem taşıyor. Kur hareketleri ithalat maliyetlerini ve döviz cinsinden yükümlülüklerin TL karşılığını etkileyebiliyor.",
+      "Belirtilen fiyatlar sabah saatlerine ait olup gün içinde değişebilir. Bankaların ve döviz bürolarının işlem fiyatları farklı olabilir."
+    ],
+    "sourceName": "Ekonomim",
+    "sourceUrl": "https://www.ekonomim.com/finans/haberler/dolartl-bugun-ne-kadar-1-aralik-2026-dolar-euro-fiyatlari-haberi-934442",
+    "id": "1-aralik-2026-doviz-kurlari",
+    "dayKey": "2026-12-01",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-01T05:58:31Z",
+    "updatedAt": "2026-12-01T05:58:31Z",
+    "image": ""
   }
 ]
