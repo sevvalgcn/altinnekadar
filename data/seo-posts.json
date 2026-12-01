@@ -5351,5 +5351,45 @@
     "publishedAt": "2026-12-01T05:58:31Z",
     "updatedAt": "2026-12-01T05:58:31Z",
     "image": ""
+  },
+  {
+    "slug": "2026-ucuncu-ceyrek-turkiye-buyume-verisi",
+    "title": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü",
+    "description": "TÜİK 2026 üçüncü çeyrek büyüme verisini açıkladı. Yıllık büyüme yüzde 3 ile beklentiyi aşarken çeyreklik artış yüzde 0,6 oldu.",
+    "body": [
+      "Türkiye ekonomisinin temmuz-eylül dönemindeki performansı belli oldu. TÜİK'in 1 Aralık 2026 tarihinde açıklanan verilerine göre reel gayrisafi yurt içi hasıla geçen yılın aynı dönemine kıyasla yüzde 3 arttı. Mevsim ve takvim etkilerinden arındırılmış çeyreklik artış yüzde 0,6 olarak gerçekleşti.",
+      "Bloomberg HT anketinde yıllık büyüme beklentisi yüzde 2,7, çeyreklik beklenti ise yüzde 0,8 düzeyindeydi. Böylece yıllık büyüme tahminleri aşarken önceki çeyreğe göre artış beklentinin altında kaldı. Hanehalkı tüketim harcamaları yıllık yüzde 2,9 yükseldi.",
+      "Büyümenin bileşimi, iç talep ve enflasyon görünümü açısından önem taşıyor. Yatırımcılar para politikası beklentilerini değerlendirirken büyüme verisinin yanı sıra kasım enflasyonunu da takip edecek. Tek başına büyüme rakamı gelecekteki faiz kararını belirlemiyor."
+    ],
+    "sourceName": "Bloomberg HT",
+    "sourceUrl": "https://www.bloomberght.com/turkiye-nin-ucuncu-ceyrek-buyume-performansi-belli-oldu-3796148",
+    "id": "2026-ucuncu-ceyrek-turkiye-buyume-verisi",
+    "category": "ekonomi",
+    "dayKey": "2026-12-01",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-01T11:03:00Z",
+    "updatedAt": "2026-12-01T11:03:00Z",
+    "image": ""
+  },
+  {
+    "slug": "kasim-2026-iso-imalat-pmi",
+    "title": "Kasım imalat PMI 46,8 oldu: Sanayide zayıflama sürüyor",
+    "description": "İSO Türkiye İmalat PMI kasımda 46,8 seviyesine indi. Ankette izlenen on sektörün tamamında üretim geriledi.",
+    "body": [
+      "İstanbul Sanayi Odasının 1 Aralık 2026 tarihinde yayımladığı kasım raporunda imalat satın alma yöneticileri endeksi 46,8 olarak açıklandı. Ekimde 47,3 olan gösterge nisandan bu yana en düşük değerine indi.",
+      "PMI göstergesinde 50 puan faaliyet koşullarındaki iyileşme ile kötüleşmeyi ayıran eşik olarak kabul ediliyor. Kasım verisiyle birlikte olumsuz eğilim 32 aya ulaştı. Siparişlerdeki azalma üretimi baskılarken ankette izlenen on sektörün tamamında üretim düşüşü görüldü.",
+      "Sanayi anketleri, şirketlerin faaliyet koşullarını ve ekonomik ivmeyi izlemek için kullanılıyor. Talep, maliyet ve istihdam görünümü, şirket bilançoları ve para politikası değerlendirmeleri açısından önem taşıyor. PMI bir anket göstergesidir ve resmi sanayi üretim endeksindeki değişim oranıyla aynı anlama gelmez."
+    ],
+    "sourceName": "İstanbul Sanayi Odası",
+    "sourceUrl": "https://www.iso.org.tr/haberler/diger-haberler/iso-turkiye-imalat-pmi-kasim-2026-raporu-ile-turkiye-sektorel-pmi-raporu-aciklandi/",
+    "id": "kasim-2026-iso-imalat-pmi",
+    "category": "ekonomi",
+    "dayKey": "2026-12-01",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-01T11:03:00Z",
+    "updatedAt": "2026-12-01T11:03:00Z",
+    "image": ""
   }
 ]
