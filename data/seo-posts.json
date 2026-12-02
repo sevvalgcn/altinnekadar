@@ -5451,5 +5451,25 @@
     "publishedAt": "2026-12-02T11:04:57Z",
     "updatedAt": "2026-12-02T11:04:57Z",
     "image": ""
+  },
+  {
+    "slug": "abd-adp-istihdam-altin-toparlanma-2-aralik-2026",
+    "title": "ABD istihdam verisi sonrası altın toparlandı: Gram altın 5.962 TL'yi gördü",
+    "description": "2 Aralık 2026'da ABD özel sektör istihdamının beklentilerin altında kalmasıyla altın ve gümüş toparlandı. Gözler Fed ve tarım dışı istihdam verisinde.",
+    "category": "altin",
+    "body": [
+      "2 Aralık Çarşamba günü sabah saatlerinde gerileyen altın, ABD özel sektör istihdam raporunun açıklanmasının ardından yönünü yukarı çevirdi. İstanbul Ticaret Gazetesi'nin saat 16.40 tarihli haberine göre gram altın gün içinde 5.835 TL seviyesine kadar indikten sonra 5.962 TL'ye ulaştı. Ons gümüş ise 43,95 doları gördü.",
+      "ADP verisinin beklentilerin altında kalması, ABD para politikasına ilişkin fiyatlamaların yeniden değerlendirilmesine yol açtı. Faiz beklentilerindeki değişimler, faiz getirisi olmayan altının alternatif yatırım araçlarına karşı cazibesini etkileyebiliyor. Türkiye'de gram altın fiyatı ayrıca dolar/TL kuruna bağlı olarak değişiyor.",
+      "Piyasaların bir sonraki önemli gündem maddesi 4 Aralık Cuma günü açıklanması beklenen ABD tarım dışı istihdam verisi. Fed'in faiz kararına ilişkin beklentiler yeni verilerle değişebilir. Haberdeki fiyatlar gün içi seviyelerdir; kapanış fiyatı veya anlık satış kotasyonu değildir."
+    ],
+    "sourceName": "İstanbul Ticaret Gazetesi",
+    "sourceUrl": "https://istanbulticaretgazetesi.com/son-dakika-altin-ve-gumus-fiyatlari-abd-verisi-ile-sert-yukselise-gecti-gunluk-artis-yuzde-1i-asti",
+    "id": "abd-adp-istihdam-altin-toparlanma-2-aralik-2026",
+    "dayKey": "2026-12-02",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-02T16:55:12Z",
+    "updatedAt": "2026-12-02T16:55:12Z",
+    "image": ""
   }
 ]
