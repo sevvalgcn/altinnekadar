@@ -5431,5 +5431,25 @@
     "publishedAt": "2026-12-02T06:01:12Z",
     "updatedAt": "2026-12-02T06:01:12Z",
     "image": ""
+  },
+  {
+    "slug": "istanbul-kasim-2026-enflasyonu-ito-fiyatlar",
+    "title": "İstanbul kasım enflasyonu yüzde 1,09: TÜİK verisi öncesi fiyat tablosu",
+    "description": "İTO kasım 2026 İstanbul enflasyonunu aylık yüzde 1,09, yıllık yüzde 32,32 olarak açıkladı. Ürün bazında fiyat değişimleri de belli oldu.",
+    "category": "ekonomi",
+    "body": [
+      "İstanbul Ticaret Odasının 1 Aralık'ta duyurduğu verilere göre kentte tüketici fiyatları kasımda aylık yüzde 1,09, yıllık yüzde 32,32 yükseldi. Ekimde aylık artış yüzde 2,47 düzeyindeydi. Fiyat artış hızının yavaşlaması, genel fiyat seviyesinin düştüğü anlamına gelmiyor.",
+      "2 Aralık'ta yayımlanan ürün bazındaki verilere göre 336 ürünün 208'inde fiyat artışı, 42'sinde düşüş görüldü. Patlıcan yüzde 37,03 ile en fazla pahalanan ürün olurken uçak bileti yüzde 30,80 ile en fazla ucuzlayan kalem oldu. Kaynak: Gazete Oksijen (https://gazeteoksijen.com/ekonomi/ito-duyurdu-kasim-ayinda-fiyati-en-cok-artan-urun-patlican-oldu-297992).",
+      "TÜİK, Türkiye geneli kasım enflasyonunu 3 Aralık Perşembe günü açıklayacak. İstanbul endeksi farklı bir coğrafi kapsamı temsil ettiğinden ulusal TÜFE'nin kesin sonucu olarak yorumlanmamalı. Enflasyon verileri reel getiri hesapları ve para politikası beklentileri açısından önem taşıyor."
+    ],
+    "sourceName": "Ekonomim",
+    "sourceUrl": "https://www.ekonomim.com/ekonomi/ito-acikladi-istanbulun-kasim-ayi-enflasyonu-belli-oldu-haberi-934551",
+    "id": "istanbul-kasim-2026-enflasyonu-ito-fiyatlar",
+    "dayKey": "2026-12-02",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-02T11:04:57Z",
+    "updatedAt": "2026-12-02T11:04:57Z",
+    "image": ""
   }
 ]
