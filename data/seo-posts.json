@@ -5391,5 +5391,45 @@
     "publishedAt": "2026-12-01T11:03:00Z",
     "updatedAt": "2026-12-01T11:03:00Z",
     "image": ""
+  },
+  {
+    "slug": "2-aralik-2026-altin-fiyatlari-ons-3600-dolar",
+    "title": "2 Aralık altın fiyatları: Ons altın 3.600 doların altını gördü",
+    "description": "2 Aralık 2026 sabahında gram altın 5.900 TL altında seyrederken ons altında satış baskısı devam etti.",
+    "category": "altin",
+    "body": [
+      "Altın piyasasında aralık ayının ikinci işlem gününe düşüşle girildi. Ekonomim'in 2 Aralık sabahı yayımladığı verilere göre ons altın açılışta 3.592 dolar, gram altın ise 5.859 TL seviyesindeydi. Ons altın önceki seansı 3.606 dolardan tamamlamıştı.",
+      "ABD tahvil getirilerindeki artış ve doların güçlenmesi, değerli metal üzerindeki baskıyı artıran unsurlar arasında gösteriliyor. Faiz getirisi olmayan altının fiyatı, tahvil getirilerindeki değişimlere duyarlı olabiliyor.",
+      "Türkiye'de gram altının fiyatı hem uluslararası ons fiyatına hem de dolar/TL kuruna bağlı olarak değişiyor. Sabah verileri anlık piyasa görünümünü yansıtıyor; kuyumcu ve banka fiyatları farklılaşabilir."
+    ],
+    "sourceName": "Ekonomim",
+    "sourceUrl": "https://www.ekonomim.com/finans/haberler/altin-gune-dususle-basladi-iste-2-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-934745",
+    "id": "2-aralik-2026-altin-fiyatlari-ons-3600-dolar",
+    "dayKey": "2026-12-02",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-02T06:01:12Z",
+    "updatedAt": "2026-12-02T06:01:12Z",
+    "image": ""
+  },
+  {
+    "slug": "2-aralik-2026-dolar-euro-kuru",
+    "title": "2 Aralık döviz kurları: Dolar 50,88 TL seviyesinde",
+    "description": "2 Aralık 2026 sabahı dolar ve euro fiyatları belli oldu. Piyasalar yeni ekonomik verileri takip ediyor.",
+    "category": "doviz",
+    "body": [
+      "Döviz piyasasında 2 Aralık Çarşamba sabahı dolar/TL satış fiyatı 50,8766 TL olarak kaydedildi. Ekonomim'in saat 07.15 verilerine göre doların alış fiyatı 50,8453 TL, euro kuru ise 55,2683 TL düzeyindeydi.",
+      "Döviz kurlarındaki hareketler ithalat maliyetleri, döviz cinsinden yükümlülükler ve TL üzerinden hesaplanan altın fiyatları açısından önem taşıyor. Yurt içi enflasyon görünümü ile küresel faiz beklentileri de piyasaların izlediği başlıklar arasında.",
+      "Belirtilen rakamlar sabah saatlerindeki piyasa görünümüdür. Bankalar ve döviz bürolarının alış-satış makasları farklı olabilir; fiyatlar gün içinde değişebilir."
+    ],
+    "sourceName": "Ekonomim",
+    "sourceUrl": "https://www.ekonomim.com/finans/haberler/dolartl-bugun-ne-kadar-2-aralik-2026-dolar-euro-fiyatlari-haberi-934747",
+    "id": "2-aralik-2026-dolar-euro-kuru",
+    "dayKey": "2026-12-02",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-02T06:01:12Z",
+    "updatedAt": "2026-12-02T06:01:12Z",
+    "image": ""
   }
 ]
