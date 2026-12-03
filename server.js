@@ -767,7 +767,38 @@ function haremPriceValue(item,side){
   }
   return null;
 }
+
+// Direct public Harem Socket.IO feed, shared by all city requests.
+let directHaremRows=new Map(), directHaremAt=0, directHaremSocket;
+function startDirectHarem(){
+  try{
+    const {io}=require("socket.io-client");
+    directHaremSocket=io("https://socket.haremaltin.com:443",{reconnection:true,reconnectionDelay:2000,timeout:10000});
+    directHaremSocket.on("price_changed",payload=>{
+      let root=payload?.data??payload;
+      if(typeof root==="string"){try{root=JSON.parse(root)}catch{return}}
+      const rows=Array.isArray(root)?root:root?.code||root?.symbol?[root]:Object.entries(root||{}).map(([code,v])=>v&&typeof v==="object"?{code,...v}:null).filter(Boolean);
+      let changed=false;
+      for(const row of rows){
+        const raw=haremNormalize(row.code||row.symbol||row.kod||row.name);
+        const key=({ALTIN:"gram",HASALTIN:"gram",CEYREK:"ceyrek",YARIM:"yarim",TAM:"tam",TEK:"tam",ATA:"cumhuriyet",AYAR22:"bilezik22",BILEZIK:"bilezik22"})[raw]||haremMapKey(row);
+        const buy=haremPriceValue(row,"buy"),sell=haremPriceValue(row,"sell");
+        if(!key||!(buy>0)||!(sell>0))continue;
+        directHaremRows.set(key,{key,name:centralGoldName(key),buy,sell,change:parseGoldNumber(row.change??row.degisim)??0,receivedAt:Date.now()});changed=true;
+      }
+      if(changed)directHaremAt=Date.now();
+    });
+    directHaremSocket.on("connect_error",e=>console.error("Direct Harem:",e.message));
+  }catch(e){console.error("Direct Harem setup:",e.message)}
+}
+function directHaremGold(){
+  const prices=[...directHaremRows.values()].filter(p=>Date.now()-p.receivedAt<900000).map(({receivedAt,...p})=>p);
+  if(!prices.some(p=>p.key==="gram"))return null;
+  return {city:"istanbul",verified:true,local:false,central:false,harem:true,sourceName:"Harem Altın",sourceUrl:"https://www.haremaltin.com",updatedAt:new Date(directHaremAt).toISOString(),fetchedAt:new Date(directHaremAt).toISOString(),prices};
+}
+
 async function fetchHaremGold(force=false){
+  const direct=directHaremGold(); if(direct)return direct;
   const now=Date.now();
   if(!force&&haremCache.data&&now-haremCache.time<HAREM_TTL)return haremCache.data;
 
@@ -993,6 +1024,7 @@ async function registryCityGold(city){
 
 const goldCache=new Map(),GOLD_TTL=30_000;
 async function cityGold(city){
+ if(city!=="sakarya"){const h=directHaremGold();return h?{...h,city}:null;}
  const cfg=siteConfig.cities?.[city];
 
  if(cfg?.sourceMode==="manual"){
@@ -1038,7 +1070,7 @@ async function cityGold(city){
 app.get("/api/city-source",(req,res)=>{
  const city=String(req.query.city||"").toLowerCase();
  if(!CITIES[city])return res.status(400).json({error:"invalid_city"});
- res.json({city,cityName:CITIES[city],...(citySourceRegistry?.[city]||{})});
+ res.json({city,cityName:CITIES[city],...(city==="sakarya"?(citySourceRegistry?.[city]||{}):{mode:"harem",local:false,sourceName:"Harem Altın",sourceUrl:"https://www.haremaltin.com"})});
 });
 app.get("/api/city-sources",(req,res)=>{
  res.set("Cache-Control","public,max-age=300").json(citySourceRegistry);
@@ -1370,4 +1402,5 @@ app.use((req,res)=>res.status(404).send(simplePage("Sayfa bulunamadı","<p>Arad�
 runSeoScheduler();
 setInterval(runSeoScheduler,15*60*1000);
 
+startDirectHarem();
 app.listen(PORT,()=>console.log(`AltınNeKadar.com.tr http://localhost:${PORT}`));
