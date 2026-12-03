@@ -1024,7 +1024,7 @@ async function registryCityGold(city){
 
 const goldCache=new Map(),GOLD_TTL=30_000;
 async function cityGold(city){
- if(city!=="sakarya"){const h=await fetchSakaryaPage();return h?{...h,city,local:false,sourceName:"Sakarya kuyumcu fiyatları • Referans veri"}:null;}
+ if(city!=="sakarya"){const h=await fetchSakaryaPage();return h?{...h,city,local:false,sourceName:"Çeyrek Altın Fiyatları • Ortak referans veri"}:null;}
  const cfg=siteConfig.cities?.[city];
 
  if(cfg?.sourceMode==="manual"){
@@ -1070,10 +1070,10 @@ async function cityGold(city){
 app.get("/api/city-source",(req,res)=>{
  const city=String(req.query.city||"").toLowerCase();
  if(!CITIES[city])return res.status(400).json({error:"invalid_city"});
- res.json({city,cityName:CITIES[city],...(city==="sakarya"?(citySourceRegistry?.[city]||{}):{mode:"sakaryaPage",local:false,sourceName:"Sakarya kuyumcu fiyatları • Referans veri",sourceUrl:"https://ceyrekaltinfiyatlari.com/sakarya"})});
+ res.json({city,cityName:CITIES[city],...(city==="sakarya"?(citySourceRegistry?.[city]||{}):{mode:"sakaryaPage",local:false,sourceName:"Çeyrek Altın Fiyatları • Ortak referans veri",sourceUrl:"https://ceyrekaltinfiyatlari.com/sakarya"})});
 });
 app.get("/api/city-sources",(req,res)=>{
- res.set("Cache-Control","public,max-age=300").json(Object.fromEntries(Object.keys(CITIES).map(city=>[city,city==="sakarya"?(citySourceRegistry[city]||{}):{mode:"sakaryaPage",local:false,sourceName:"Sakarya kuyumcu fiyatları • Referans veri",sourceUrl:"https://ceyrekaltinfiyatlari.com/sakarya"}])));
+ res.set("Cache-Control","public,max-age=300").json(Object.fromEntries(Object.keys(CITIES).map(city=>[city,city==="sakarya"?(citySourceRegistry[city]||{}):{mode:"sakaryaPage",local:false,sourceName:"Çeyrek Altın Fiyatları • Ortak referans veri",sourceUrl:"https://ceyrekaltinfiyatlari.com/sakarya"}])));
 });
 
 
