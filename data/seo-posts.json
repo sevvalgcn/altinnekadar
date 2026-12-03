@@ -5492,4 +5492,25 @@
     "updatedAt": "2026-12-03T11:03:17Z",
     "image": ""
   }
+,
+  {
+    "slug": "tcmb-rezervleri-27-kasim-2026-resmi-veri",
+    "title": "TCMB rezervleri 136,7 milyar dolara geriledi: Altın rezervlerinde düşüş",
+    "description": "3 Aralık 2026 tarihinde açıklanan TCMB verilerine göre toplam rezervler 27 Kasım haftasında 5,3 milyar dolar azaldı. Altın ve döviz rezervlerinde son durum.",
+    "category": "ekonomi",
+    "body": [
+      "Türkiye Cumhuriyet Merkez Bankasının 3 Aralık 2026 tarihinde açıklanan haftalık verilerine göre toplam brüt rezervler 27 Kasım haftasında 136 milyar 657 milyon dolara indi. Haftalık kayıp 5 milyar 315 milyon dolar olarak gerçekleşti. Böylece 30 Kasım tarihinde gündeme gelen rezerv düşüşü tahmini resmî verilerle netleşti.",
+      "Toplam rezervlerdeki azalmanın büyük bölümü altın rezervlerinden kaynaklandı. Altın rezervlerinin dolar cinsinden değeri 86 milyar 332 milyon dolara, brüt döviz rezervleri ise 50 milyar 325 milyon dolara geriledi.",
+      "Altın rezervlerinin dolar cinsinden değerindeki değişim, fiziki altın miktarındaki değişimin yanı sıra uluslararası altın fiyatlarından da etkilenebilir. Bu nedenle açıklanan tutar tek başına altın satışı yapıldığını göstermez. Yatırımcılar rezerv verilerini döviz piyasası ve para politikası göstergeleriyle birlikte takip ediyor."
+    ],
+    "sourceName": "Anadolu Ajansı – Memurlar.net, 3 Aralık 2026; Yeni Şafak",
+    "sourceUrl": "https://www.memurlar.net/haber/1186024/tcmb-toplam-rezervleri-136-7-milyar-dolara-geriledi.html",
+    "id": "tcmb-rezervleri-27-kasim-2026-resmi-veri",
+    "dayKey": "2026-12-03",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-03T17:02:23Z",
+    "updatedAt": "2026-12-03T17:02:23Z",
+    "image": ""
+  }
 ]
