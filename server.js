@@ -773,7 +773,7 @@ let directHaremRows=new Map(), directHaremAt=0, directHaremSocket;
 function startDirectHarem(){
   try{
     const {io}=require("socket.io-client");
-    directHaremSocket=io("https://socket.haremaltin.com:443",{reconnection:true,reconnectionDelay:2000,timeout:10000});
+    directHaremSocket=io("https://socket.haremaltin.com:443",{transports:["websocket"],reconnection:true,reconnectionDelay:5000,reconnectionDelayMax:60000,timeout:10000});
     directHaremSocket.on("price_changed",payload=>{
       let root=payload?.data??payload;
       if(typeof root==="string"){try{root=JSON.parse(root)}catch{return}}
@@ -1024,7 +1024,7 @@ async function registryCityGold(city){
 
 const goldCache=new Map(),GOLD_TTL=30_000;
 async function cityGold(city){
- if(city!=="sakarya"){const h=directHaremGold();return h?{...h,city}:null;}
+ if(city!=="sakarya"){const h=await fetchHaremGold();return h?{...h,city,local:false}:null;}
  const cfg=siteConfig.cities?.[city];
 
  if(cfg?.sourceMode==="manual"){
