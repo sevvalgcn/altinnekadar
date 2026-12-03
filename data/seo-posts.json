@@ -5471,5 +5471,25 @@
     "publishedAt": "2026-12-02T16:55:12Z",
     "updatedAt": "2026-12-02T16:55:12Z",
     "image": ""
+  },
+  {
+    "slug": "kasim-2026-enflasyon-tuik-faiz-beklentileri",
+    "title": "Kasım 2026 enflasyonu açıklandı: Yıllık TÜFE yüzde 30,08 oldu",
+    "description": "TÜİK kasım enflasyonunu aylık yüzde 1,11, yıllık yüzde 30,08 olarak açıkladı. Kira artış göstergesi ve faiz beklentileri.",
+    "category": "ekonomi",
+    "body": [
+      "Türkiye İstatistik Kurumunun 3 Aralık 2026 tarihinde açıkladığı kasım verilerine göre tüketici fiyatları aylık yüzde 1,11 yükseldi. Ekimde yüzde 29,77 olan yıllık enflasyon kasımda yüzde 30,08 seviyesine çıktı.",
+      "Tüketici fiyatlarındaki artış 2025 Aralık ayına göre yüzde 28,94 olarak hesaplandı. On iki aylık ortalama artış ise yüzde 31,13 oldu. Bu son oran genel kira artış sınırının hesaplanmasında kullanılan göstergedir; sözleşmenin koşulları ve ilgili mevzuat ayrıca dikkate alınır.",
+      "Enflasyonun seyri, TL mevduatın reel getirisi ve Merkez Bankasının faiz kararlarına ilişkin beklentiler açısından önem taşıyor. Yıllık enflasyondaki yükseliş tek başına bir sonraki faiz kararını belirlemiyor. Altın ve döviz fiyatları ise yurt içi verilerin yanı sıra küresel faiz beklentileri ve uluslararası piyasalardan da etkileniyor."
+    ],
+    "sourceName": "İstanbul Ticaret Borsası – TÜİK Kasım 2026 TÜFE bülteni",
+    "sourceUrl": "https://www.istib.org.tr/Assets/raporpdf/5b5e21b3-be2c-49c9-a08a-3e253543dddd.pdf",
+    "id": "kasim-2026-enflasyon-tuik-faiz-beklentileri",
+    "dayKey": "2026-12-03",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-03T11:03:17Z",
+    "updatedAt": "2026-12-03T11:03:17Z",
+    "image": ""
   }
 ]
