@@ -1024,7 +1024,7 @@ async function registryCityGold(city){
 
 const goldCache=new Map(),GOLD_TTL=30_000;
 async function cityGold(city){
- if(city!=="sakarya"){const h=await fetchHaremGold();return h?{...h,city,local:false}:null;}
+ if(city!=="sakarya"){const h=await fetchSakaryaPage();return h?{...h,city,local:false,sourceName:"Sakarya kuyumcu fiyatları • Referans veri"}:null;}
  const cfg=siteConfig.cities?.[city];
 
  if(cfg?.sourceMode==="manual"){
@@ -1070,10 +1070,10 @@ async function cityGold(city){
 app.get("/api/city-source",(req,res)=>{
  const city=String(req.query.city||"").toLowerCase();
  if(!CITIES[city])return res.status(400).json({error:"invalid_city"});
- res.json({city,cityName:CITIES[city],...(city==="sakarya"?(citySourceRegistry?.[city]||{}):{mode:"harem",local:false,sourceName:"Harem Altın",sourceUrl:"https://www.haremaltin.com"})});
+ res.json({city,cityName:CITIES[city],...(city==="sakarya"?(citySourceRegistry?.[city]||{}):{mode:"sakaryaPage",local:false,sourceName:"Sakarya kuyumcu fiyatları • Referans veri",sourceUrl:"https://ceyrekaltinfiyatlari.com/sakarya"})});
 });
 app.get("/api/city-sources",(req,res)=>{
- res.set("Cache-Control","public,max-age=300").json(citySourceRegistry);
+ res.set("Cache-Control","public,max-age=300").json(Object.fromEntries(Object.keys(CITIES).map(city=>[city,city==="sakarya"?(citySourceRegistry[city]||{}):{mode:"sakaryaPage",local:false,sourceName:"Sakarya kuyumcu fiyatları • Referans veri",sourceUrl:"https://ceyrekaltinfiyatlari.com/sakarya"}])));
 });
 
 
@@ -1112,7 +1112,7 @@ app.get("/api/gold-history",async(req,res)=>{
 });
 app.get("/api/gold",async(req,res)=>{
  const force=req.query.refresh==="1"&&validSession(req);
- let data=await fetchHaremGold(force);
+ let data=await fetchSakaryaPage();
  if(!data)data=await fetchCentralGold(force);
  if(!data)return res.status(503).json({error:"live_gold_unavailable",haremConfigured:Boolean(process.env.HAREM_API_KEY),centralConfigured:Boolean(process.env.GOLD_API_KEY)});
  res.set("Cache-Control","public,max-age=30,stale-while-revalidate=300").json(data);
@@ -1402,5 +1402,4 @@ app.use((req,res)=>res.status(404).send(simplePage("Sayfa bulunamadı","<p>Arad�
 runSeoScheduler();
 setInterval(runSeoScheduler,15*60*1000);
 
-startDirectHarem();
 app.listen(PORT,()=>console.log(`AltınNeKadar.com.tr http://localhost:${PORT}`));
