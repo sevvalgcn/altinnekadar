@@ -5531,5 +5531,25 @@
     "publishedAt": "2026-12-04T06:02:00Z",
     "updatedAt": "2026-12-04T06:02:00Z",
     "image": ""
+  },
+  {
+    "slug": "4-aralik-2026-altin-gumus-dusus-abd-istihdam",
+    "title": "Altın ve gümüşte sert düşüş: Gözler ABD istihdam verisinde",
+    "description": "4 Aralık 2026’da gram altın 6 bin TL altına geriledi. Gümüşte satış baskısı artarken ABD istihdam verisi bekleniyor.",
+    "category": "altin",
+    "body": [
+      "Capital’in 4 Aralık tarihli piyasa haberine göre gram altın saat 09.30 itibarıyla 5.975 TL seviyesine geriledi. Önceki kapanışa göre kayıp yüzde 2,4 oldu. Sabah erken saatlerde 6 bin TL üzerinde görülen fiyatların ardından bu eşik yeniden aşağı yönlü geçildi.",
+      "BS Ekonomi’nin 4 Aralık bülteninde gümüş vadeli fiyatlarının sabah yüzde 5,9 gerileyerek 43,6 dolara indiği bildirildi. Fiyatlar farklı işlem saatlerine ve piyasalara ait olduğundan anlık kotasyonlar değişebilir.",
+      "Gedik Yatırım’ın 4 Aralık günlük bülteninde ABD istihdam verisinin günün önemli gündem maddesi olduğu belirtildi. İstihdam göstergeleri Fed’in faiz beklentilerini, doları ve tahvil getirilerini etkileyebilir. Bu değişkenler değerli metallerin fiyatlamasında önem taşırken veri açıklanmadan piyasanın yönü hakkında kesin sonuç çıkarmak mümkün değil."
+    ],
+    "sourceName": "Capital, BS Ekonomi, Gedik Yatırım – 4 Aralık 2026",
+    "sourceUrl": "https://www.capital.com.tr/haberler/tum-haberler/doviz-ve-altin-gune-nasil-basladi-4-aralik-2026",
+    "id": "4-aralik-2026-altin-gumus-dusus-abd-istihdam",
+    "dayKey": "2026-12-04",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-04T10:55:21Z",
+    "updatedAt": "2026-12-04T10:55:21Z",
+    "image": ""
   }
 ]
