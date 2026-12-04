@@ -5551,5 +5551,47 @@
     "publishedAt": "2026-12-04T10:55:21Z",
     "updatedAt": "2026-12-04T10:55:21Z",
     "image": ""
+  },
+  {
+    "slug": "abd-kasim-2026-istihdam-6-bin-azaldi-fed-altin",
+    "title": "ABD istihdamı 6 bin azaldı: Altın toparlandı, gözler Fed’e çevrildi",
+    "description": "4 Aralık 2026 ABD tarım dışı istihdam verisi beklentilerin altında kaldı. İşsizlik yüzde 4’e inerken altın ve Fed faiz beklentileri yeniden gündemde.",
+    "category": "ekonomi",
+    "body": [
+      "ABD’nin kasım ayı istihdam raporu 4 Aralık’ta açıklandı. Tarım dışı istihdam, yaklaşık 90 bin kişilik artış beklentisine rağmen 6 bin kişi geriledi. İşsizlik oranı ise yüzde 4,1’den yüzde 4’e indi. İki göstergenin farklı anketlere dayanması nedeniyle bu sonuçlar birbiriyle çelişmek zorunda değil.",
+      "EKOTÜRK’ün saat 16.34 tarihli haberine göre özel sektörde 6 bin kişilik artışa karşılık kamuda 12 bin kişilik azalma gerçekleşti. Saatlik ücretler aylık yüzde 0,2 yükseldi. Ekim ayındaki toplam istihdam artışı 144 bin olarak güncellendi.",
+      "Veri sonrasında ons altın ilk işlemlerde kayıplarını telafi ederken dolar endeksi geriledi. ForInvest’in 16.40 tarihli haberinde altındaki toparlanmanın yaklaşık 70 dolar olduğu bildirildi. Bu hareketler gün sonu kapanışı değil, veri sonrasındaki ilk fiyatlamaları gösteriyor.",
+      "İstanbul Ticaret Gazetesi’nin aktardığı takvime göre Fed’in yılın son faiz kararı 9 Aralık’ta açıklanacak. Zayıf istihdam verisi sıkılaşma beklentilerini sınırlayabilir; ancak enflasyon görünümü de karar açısından önemini koruyor. Gram altın açısından ons fiyatının yanı sıra dolar/TL kuru da belirleyici olmaya devam ediyor."
+    ],
+    "sourceName": "EKOTÜRK, ForInvest, İstanbul Ticaret Gazetesi – 4 Aralık 2026",
+    "sourceUrl": "https://ekoturk.com/ekonomi-verileri/abdde-tarim-disi-istihdam-kasimda-6-bin-azaldi",
+    "id": "abd-kasim-2026-istihdam-6-bin-azaldi-fed-altin",
+    "dayKey": "2026-12-04",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-04T16:58:46Z",
+    "updatedAt": "2026-12-04T16:58:46Z",
+    "image": ""
+  },
+  {
+    "slug": "kasim-2026-reel-efektif-doviz-kuru-107-34",
+    "title": "Türk lirasının reel değeri kasımda geriledi: Endeks 107,34 oldu",
+    "description": "TCMB’nin 4 Aralık 2026 tarihli reel efektif döviz kuru verilerine göre TÜFE bazlı endeks kasımda 107,34 seviyesine indi.",
+    "category": "doviz",
+    "body": [
+      "Türkiye Cumhuriyet Merkez Bankasının kasım ayına ilişkin reel efektif döviz kuru verileri 4 Aralık’ta yayımlandı. Bloomberg HT ve Forbes Türkiye’nin aktardığı rakamlara göre tüketici fiyatları bazlı endeks, ekim ayındaki revize edilmiş 107,67 düzeyinden 107,34’e indi.",
+      "Aylık 0,33 puanlık düşüşe karşılık üretici fiyatları bazlı endeks 101,42 seviyesine yükseldi. Gazete Oksijen’in aktardığı verilere göre bu göstergedeki aylık artış 0,03 puanla sınırlı kaldı.",
+      "2025 yılı 100 kabul edilerek hesaplanan reel efektif döviz kuru, Türk lirasının ticaret ortaklarının para birimleri karşısındaki değerini göreli fiyat değişimlerini de dikkate alarak ölçüyor. Endeksteki düşüş, bu ölçüme göre reel değer kaybını ifade ediyor; dolar/TL kurunun aynı oranda yükseldiği anlamına gelmiyor.",
+      "Veri, Türkiye’nin fiyat rekabetçiliği ve döviz piyasasındaki gelişmeler açısından takip ediliyor. Tek başına gelecekteki kur hareketini veya Merkez Bankasının faiz kararını belirlemiyor."
+    ],
+    "sourceName": "Bloomberg HT, Forbes Türkiye, Gazete Oksijen – 4 Aralık 2026",
+    "sourceUrl": "https://www.bloomberght.com/tl-nin-reel-degerinde-ilimli-gerileme-3796628",
+    "id": "kasim-2026-reel-efektif-doviz-kuru-107-34",
+    "dayKey": "2026-12-04",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-04T16:58:46Z",
+    "updatedAt": "2026-12-04T16:58:46Z",
+    "image": ""
   }
 ]
