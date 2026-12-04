@@ -5491,8 +5491,7 @@
     "publishedAt": "2026-12-03T11:03:17Z",
     "updatedAt": "2026-12-03T11:03:17Z",
     "image": ""
-  }
-,
+  },
   {
     "slug": "tcmb-rezervleri-27-kasim-2026-resmi-veri",
     "title": "TCMB rezervleri 136,7 milyar dolara geriledi: Altın rezervlerinde düşüş",
@@ -5511,6 +5510,26 @@
     "sourceType": "manual",
     "publishedAt": "2026-12-03T17:02:23Z",
     "updatedAt": "2026-12-03T17:02:23Z",
+    "image": ""
+  },
+  {
+    "slug": "4-aralik-2026-altin-fiyatlari-gram-6000-tl",
+    "title": "4 Aralık altın fiyatları: Gram altın yeniden 6 bin TL üzerinde",
+    "description": "4 Aralık 2026 sabahında gram altın 6 bin TL üzerinde işlem görüyor. Ons ve çeyrek altın fiyatları ile döviz piyasasında son durum.",
+    "category": "altin",
+    "body": [
+      "Altın piyasasında haftanın son işlem gününde gram fiyatı yeniden 6 bin TL sınırının üzerinde bulunuyor. EKOTÜRK’ün 4 Aralık sabahı aktardığı serbest piyasa kotasyonlarında gram altının satış fiyatı 6.049,86 TL, ons altının satış fiyatı ise 3.745,14 dolar olarak yer aldı.",
+      "Aynı kaynakta çeyrek altının satış fiyatı 9.891,52 TL, yarım altının satış fiyatı 19.787,03 TL olarak bildirildi. Farklı piyasalarda alış ve satış fiyatları değişebiliyor. Deniz.tv’nin saat 05.20 güncellemesinde ons altın 3.723,59 dolar seviyesinde gösterildi.",
+      "Döviz tarafında Deniz.tv’nin saat 02.29 verilerine göre doların satış kuru 51 TL, euronun satış kuru 55,31 TL oldu. Gram altının TL cinsinden fiyatı hem uluslararası ons fiyatından hem de dolar/TL kurundan etkileniyor. Gün içindeki fiyatlar değişebileceğinden bu rakamlar sabah kotasyonlarını yansıtıyor."
+    ],
+    "sourceName": "EKOTÜRK – 4 Aralık 2026; Deniz.tv sabah piyasa verileri",
+    "sourceUrl": "https://www.ekoturk.com/altin/altin-haftanin-son-islem-gununde-geriledi-gram-ve-ceyrek-altin-ne-kadar",
+    "id": "4-aralik-2026-altin-fiyatlari-gram-6000-tl",
+    "dayKey": "2026-12-04",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-04T06:02:00Z",
+    "updatedAt": "2026-12-04T06:02:00Z",
     "image": ""
   }
 ]
