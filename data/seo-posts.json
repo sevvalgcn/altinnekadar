@@ -5614,5 +5614,26 @@
     "publishedAt": "2026-12-05T05:59:13Z",
     "updatedAt": "2026-12-05T05:59:13Z",
     "image": ""
+  },
+  {
+    "slug": "2027-butce-gorusmeleri-7-aralik-2026-tbmm",
+    "id": "2027-butce-gorusmeleri-7-aralik-2026-tbmm",
+    "title": "2027 bütçe görüşmeleri 7 Aralık’ta başlıyor: Meclis 14 gün mesai yapacak",
+    "description": "TBMM’de 2027 yılı merkezi yönetim bütçesi 7-20 Aralık 2026 tarihlerinde görüşülecek. Kamu harcamaları ve maliye politikası yatırımcıların gündeminde.",
+    "category": "ekonomi",
+    "body": [
+      "Türkiye Büyük Millet Meclisi, 2027 yılı merkezi yönetim bütçe teklifini 7 Aralık Pazartesi günü Genel Kurul gündemine alacak. Meclisin 6 Aralık tarihli açıklamasına göre ilk oturum saat 11.00’de başlayacak.",
+      "Görüşmeler 20 Aralık’a kadar hafta sonları dahil devam edecek. İlk gün bütçenin geneli ele alınacak; sonraki oturumlarda kamu kurumlarının bütçeleri ve kesin hesapları dokuz ayrı turda değerlendirilecek.",
+      "Bütçe süreci ekonomi açısından kamu harcamalarının dağılımı, gelir hedefleri ve borçlanma ihtiyacının değerlendirilmesine olanak sağlıyor. Maliye politikasının enflasyonla mücadeleyle uyumu da piyasaların takip ettiği başlıklar arasında yer alıyor.",
+      "Altın ve döviz fiyatları açısından bütçe görüşmeleri tek başına belirleyici değil. Küresel faiz beklentileri, döviz kurları ve yurt içi ekonomik veriler de fiyatlamalarda rol oynuyor. Bütçe teklifi henüz yasalaşmış değil."
+    ],
+    "sourceName": "TBMM – 6 Aralık 2026",
+    "sourceUrl": "https://www.tbmm.gov.tr/Haber/tbmm-genel-kurulunda-butce-maratonu-20261206114203",
+    "dayKey": "2026-12-06",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-06T17:02:35Z",
+    "updatedAt": "2026-12-06T17:02:35Z",
+    "image": ""
   }
 ]
