@@ -5635,5 +5635,26 @@
     "publishedAt": "2026-12-06T17:02:35Z",
     "updatedAt": "2026-12-06T17:02:35Z",
     "image": ""
+  },
+  {
+    "slug": "7-aralik-2026-hazine-tahvil-ihalesi-35-milyar-tl",
+    "id": "7-aralik-2026-hazine-tahvil-ihalesi-35-milyar-tl",
+    "title": "Hazine 35,1 milyar TL borçlandı: Tahvil ihalesinde faiz yüzde 21,05",
+    "description": "7 Aralık 2026 Hazine tahvil ihalesinde toplam borçlanma 35 milyar 62,3 milyon TL oldu. TLREF endeksli tahvilin dönemsel faizi yüzde 21,05 olarak gerçekleşti.",
+    "category": "ekonomi",
+    "body": [
+      "Hazine ve Maliye Bakanlığının 7 Aralık Pazartesi günü gerçekleştirdiği borçlanma ihalesinin sonuçları belli oldu. Bloomberg HT ve Anadolu Ajansı kaynaklı Ekonomim haberlerine göre toplam finansman 35 milyar 62,3 milyon TL olarak gerçekleşti.",
+      "Dört yıl vadeli ve altı ayda bir kupon ödemeli TLREF endeksli devlet tahvilinin ilk ihracında 62 milyar 177,6 milyon TL nominal teklif alındı. İhale yoluyla sağlanan net finansman 11 milyar 962,3 milyon TL olurken kamuya 100 milyon TL, piyasa yapıcılarına ise 23 milyar TL tutarında satış gerçekleştirildi.",
+      "İhalede açıklanan yüzde 21,05 oranı dönemsel faizi ifade ediyor; yıllık mevduat faizi veya TCMB politika faiziyle doğrudan karşılaştırılmamalı. TLREF endeksli tahvillerin kupon ödemeleri referans faiz hareketlerinden etkilenebiliyor.",
+      "Hazine 8 Aralık Salı günü de 10 ay vadeli bono ve iki yıl vadeli sabit kuponlu tahvil için ihale düzenlemeyi planlıyor. Borçlanma sonuçları, kamu finansmanı ve yurt içi faiz piyasasının takibi açısından önem taşıyor."
+    ],
+    "sourceName": "Bloomberg HT / Anadolu Ajansı (Ekonomim) – 7 Aralık 2026",
+    "sourceUrl": "https://www.bloomberght.com/hazine-tahvil-satisiyla-35-1-milyar-lira-borclandi-3796940",
+    "dayKey": "2026-12-07",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-07T17:00:11Z",
+    "updatedAt": "2026-12-07T17:00:11Z",
+    "image": ""
   }
 ]
