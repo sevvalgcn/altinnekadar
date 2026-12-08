@@ -5698,5 +5698,45 @@
     "publishedAt": "2026-12-08T10:45:05.312Z",
     "updatedAt": "2026-12-08T10:45:05.312Z",
     "image": ""
+  },
+  {
+    "id": "kasim-2026-altin-etf-para-cikisi",
+    "title": "Altın fonlarında dört aylık seri sona erdi: Kasımda 1,6 milyar dolar çıkış",
+    "description": "Küresel fiziki altın destekli ETF'lerden kasım ayında 1,6 milyar dolar çıktı. Altın fonlarının dört aylık giriş serisi sona erdi.",
+    "category": "altin",
+    "body": [
+      "Bloomberg HT'nin 8 Aralık 2026 saat 18.16'da yayımladığı habere göre, fiziksel altın destekli borsa yatırım fonları kasım ayında net 1,6 milyar dolarlık çıkış kaydetti. Böylece önceki dört ay boyunca süren net giriş dönemi kesintiye uğradı.",
+      "Altın ETF'leri yatırımcıların borsa üzerinden altın fiyatına erişmesini sağlayan fonlardır. Fonlara giriş ve çıkışlar yatırım talebinin izlenmesinde kullanılan göstergelerden biridir.",
+      "Aylık fon akışı, altın fiyatının gelecekteki yönünü tek başına belirlemez. Döviz kurları, reel faizler ve merkez bankalarının kararları da altın piyasasında önem taşır. Gram altın açısından ons fiyatının yanı sıra dolar/TL kuru da takip edilir."
+    ],
+    "sourceName": "Bloomberg HT – 8 Aralık 2026",
+    "sourceUrl": "https://www.bloomberght.com/altin-etf-lerinde-para-girisi-serisi-sona-erdi-3797070",
+    "slug": "kasim-2026-altin-etf-para-cikisi",
+    "dayKey": "2026-12-08",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-08T16:57:26Z",
+    "updatedAt": "2026-12-08T16:57:26Z",
+    "image": ""
+  },
+  {
+    "id": "8-aralik-2026-hazine-iki-ihale-borclanma",
+    "title": "Hazine iki ihalede 75,8 milyar TL borçlandı",
+    "description": "8 Aralık 2026 Hazine bonosu ve devlet tahvili ihalelerinde toplam 75 milyar 837,6 milyon TL borçlanma gerçekleşti.",
+    "category": "ekonomi",
+    "body": [
+      "Hazine ve Maliye Bakanlığının 8 Aralık Salı günü düzenlediği iki iç borçlanma ihalesinin ardından toplam finansman 75 milyar 837,6 milyon TL oldu. Bloomberg HT sonuçları saat 16.38'de duyurdu.",
+      "Bakanlığın 7 Aralık tarihli ihale duyurusu ve Ahlatcı Yatırım'ın 8 Aralık bültenine göre programda 10 ay vadeli Hazine bonosunun ilk ihracı ile iki yıl vadeli, altı ayda bir sabit kupon ödemeli devlet tahvili yer aldı. İşlemlerin valör tarihi 9 Aralık olarak planlandı.",
+      "İç borçlanma ihaleleri kamu finansmanının yanı sıra tahvil piyasasındaki talebin izlenmesi açısından önem taşıyor. Açıklanan toplam borçlanma tutarı tek başına ihale faizini veya bankaların mevduat faizini göstermiyor."
+    ],
+    "sourceName": "Bloomberg HT (8 Aralık 2026), Hazine ve Maliye Bakanlığı (7 Aralık 2026), Ahlatcı Yatırım",
+    "sourceUrl": "https://t.co/vXCzzIxCkv",
+    "slug": "8-aralik-2026-hazine-iki-ihale-borclanma",
+    "dayKey": "2026-12-08",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-08T16:57:26Z",
+    "updatedAt": "2026-12-08T16:57:26Z",
+    "image": ""
   }
 ]
