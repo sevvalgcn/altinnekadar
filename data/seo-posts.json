@@ -5656,5 +5656,26 @@
     "publishedAt": "2026-12-07T17:00:11Z",
     "updatedAt": "2026-12-07T17:00:11Z",
     "image": ""
+  },
+  {
+    "id": "8-aralik-2026-fed-faiz-toplantisi-altin-doviz",
+    "slug": "8-aralik-2026-fed-faiz-toplantisi-altin-doviz",
+    "title": "Fed faiz toplantısı başladı: Altın ve döviz piyasalarında gözler 9 Aralık kararında",
+    "description": "8 Aralık 2026 Fed toplantısı başlıyor. Piyasalarda 25 baz puanlık faiz artışı beklentisi öne çıkarken altın ve döviz yatırımcıları karar metnini takip ediyor.",
+    "category": "ekonomi",
+    "body": [
+      "ABD Merkez Bankasının (Fed) iki günlük para politikası toplantısı 8 Aralık Salı günü başlıyor. Ahlatcı Yatırım ve Yapı Kredi Yatırım bültenlerine göre kararın 9 Aralık Çarşamba günü Türkiye saatiyle 22.00'de açıklanması bekleniyor.",
+      "Piyasalarda politika faizinin 25 baz puan artırılarak yüzde 4,00-4,25 aralığına çıkarılması beklentisi öne çıkıyor. Bu beklenti henüz kesinleşmiş bir faiz kararı değil. Yatırımcılar kararın yanı sıra 2027 yılına ilişkin ekonomik tahminleri ve Fed Başkanı'nın açıklamalarını izleyecek.",
+      "Akbank'ın 8 Aralık günlük bültenindeki piyasa görünümünde gram altın 6.202,9 TL, dolar 51,0463 TL ve euro 55,5171 TL seviyesinde yer aldı. Bu rakamlar bültenin hazırlandığı döneme ait olup gün içinde değişebilir.",
+      "ABD faiz beklentileri dolar ve tahvil getirileri üzerinden ons altını etkileyebilir. Türkiye'de ise 10 Aralık TCMB faiz kararı ve aynı gün açıklanması beklenen ABD enflasyon verileri haftanın diğer önemli gündem maddeleri arasında bulunuyor."
+    ],
+    "sourceName": "Ahlatcı Yatırım ve Akbank günlük bültenleri (8 Aralık 2026); Yapı Kredi Yatırım (7 Aralık 2026)",
+    "sourceUrl": "https://www.ahlatciyatirim.com.tr/arastirma/gunluk-bultenler/36311/piyasalarda-bugun-8-aralik-2026",
+    "dayKey": "2026-12-08",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-08T10:37:00Z",
+    "updatedAt": "2026-12-08T10:37:00Z",
+    "image": ""
   }
 ]
