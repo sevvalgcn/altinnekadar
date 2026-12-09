@@ -5738,5 +5738,26 @@
     "publishedAt": "2026-12-08T16:57:26Z",
     "updatedAt": "2026-12-08T16:57:26Z",
     "image": ""
+  },
+  {
+    "id": "2027-asgari-ucret-turk-is-46-bin-tl-talebi",
+    "slug": "2027-asgari-ucret-turk-is-46-bin-tl-talebi",
+    "title": "TÜRK-İŞ 2027 asgari ücret talebini açıkladı: 46 bin TL",
+    "description": "TÜRK-İŞ, 9 Aralık 2026 tarihinde 2027 asgari ücret talebini 46 bin TL olarak duyurdu ve komisyon toplantısına katılmayacağını açıkladı.",
+    "category": "ekonomi",
+    "body": [
+      "2027 asgari ücret görüşmelerinin ilk toplantısı öncesinde TÜRK-İŞ Genel Başkanı Ergün Atalay, konfederasyonun ücret beklentisini açıkladı. Dünya gazetesinin 9 Aralık saat 09.55'te güncellenen haberine göre TÜRK-İŞ, yeni asgari ücretin 46 bin TL olmasını talep ediyor.",
+      "Konfederasyon, komisyonun mevcut yapısına yönelik itirazları nedeniyle toplantıya katılmayacağını bildirdi. Cumhuriyet de aynı sabah katılmama kararını aktardı. Atalay ayrıca yıl ortasında enflasyondan kaynaklanan kaybın telafi edilmesini istediklerini belirtti (Genç Gazete, 9 Aralık).",
+      "Mevcut 28.075,50 TL net asgari ücret esas alındığında 46 bin TL, yaklaşık yüzde 63,84 artış anlamına geliyor. Bu hesaplama sendikanın talebine dayanıyor; kesinleşmiş zam oranı değil.",
+      "Komisyonun ilk toplantısı 9 Aralık saat 10.30 için planlandı. Bakanlık daha önce tüm taraflara davet gönderildiğini açıklamıştı. TİSK tarafından yeni bir ücret teklifi bu haber hazırlanırken doğrulanmadı. Nihai ücret henüz belirlenmedi."
+    ],
+    "sourceName": "Dünya (9 Aralık 2026, 09.55); Cumhuriyet; Genç Gazete; TRT Haber",
+    "sourceUrl": "https://www.dunya.com/ekonomi/turk-is-komisyon-toplantisina-katilmayacak-asgari-ucret-talebini-acikladi-haberi-850372",
+    "dayKey": "2026-12-09",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-09T07:22:37Z",
+    "updatedAt": "2026-12-09T07:22:37Z",
+    "image": ""
   }
 ]
