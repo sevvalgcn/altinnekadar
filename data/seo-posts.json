@@ -5843,5 +5843,26 @@
     "publishedAt": "2026-12-09T11:22:36Z",
     "updatedAt": "2026-12-09T11:22:36Z",
     "image": ""
+  },
+  {
+    "id": "9-aralik-2026-aksam-altin-borsa-doviz",
+    "slug": "9-aralik-2026-aksam-altin-borsa-doviz",
+    "title": "9 Aralık akşam piyasaları: Gram altın 6.254 TL'yi aştı, BIST 100 yükseldi",
+    "description": "9 Aralık 2026 akşamında Kapalıçarşı gram altın fiyatı 6.254,76 TL oldu. BIST 100 yüzde 1,38 yükseldi. Dolar ve euroda son durum.",
+    "category": "ekonomi",
+    "body": [
+      "ABD Merkez Bankasının faiz kararı beklenirken 9 Aralık Çarşamba günü yurt içi piyasalarda altın ve hisse senetleri değer kazandı. Bloomberg HT'nin saat 18.30 tarihli piyasa özetinde Kapalıçarşı gram altın fiyatı 6.254,76 TL olarak bildirildi. Günlük artış yüzde 1,30 oldu.",
+      "Çeyrek altının satış fiyatı aynı kaynakta 10.226,53 TL, Cumhuriyet altınının satış fiyatı ise 40.781 TL olarak yer aldı. Fiziki altın fiyatları kuyumcuya ve alış-satış makasına göre farklılık gösterebilir.",
+      "BIST 100 endeksi günü yüzde 1,38 artışla 10.812,17 puanda tamamladı. Serbest piyasada saat 18.29 civarında doların satış kuru 51,0739 TL, euronun satış kuru 55,6261 TL olarak kaydedildi.",
+      "Piyasaların bir sonraki önemli gündemi Fed kararı. Anadolu Ajansının 9 Aralık tarihli haberinde küresel yatırımcıların yılın son Fed toplantısına odaklandığı belirtildi. Açıklanacak karar ve gelecek döneme ilişkin mesajlar altın ve döviz fiyatlarında yeni hareketlere neden olabilir. Buradaki fiyatlar akşam verileridir, canlı kotasyon değildir."
+    ],
+    "sourceName": "Bloomberg HT (9 Aralık 2026, 18.30); Anadolu Ajansı (9 Aralık 2026)",
+    "sourceUrl": "https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162",
+    "dayKey": "2026-12-09",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-09T17:04:00Z",
+    "updatedAt": "2026-12-09T17:04:00Z",
+    "image": ""
   }
 ]
