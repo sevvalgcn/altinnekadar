@@ -5759,5 +5759,26 @@
     "publishedAt": "2026-12-09T07:22:37Z",
     "updatedAt": "2026-12-09T07:22:37Z",
     "image": ""
+  },
+  {
+    "id": "2027-asgari-ucret-bakan-isikhan-turk-is-heyeti-gorusmesi",
+    "slug": "2027-asgari-ucret-bakan-isikhan-turk-is-heyeti-gorusmesi",
+    "title": "2027 asgari ücret görüşmeleri başladı: Bakan Işıkhan TÜRK-İŞ heyetiyle görüştü",
+    "description": "9 Aralık 2026 asgari ücret görüşmelerinde Bakan Vedat Işıkhan, TÜRK-İŞ temsilcilerinin taleplerini dinledi. Yeni ücret henüz kesinleşmedi.",
+    "category": "ekonomi",
+    "body": [
+      "2027 yılında uygulanacak asgari ücret için 9 Aralık Çarşamba günü ilk komisyon toplantısı başladı. TÜRK-İŞ komisyona katılmama kararını sürdürürken Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan ile konfederasyon temsilcileri arasında ayrı bir görüşme gerçekleşti.",
+      "Anadolu Ajansının 9 Aralık tarihli, Bakanlık açıklamasına dayanan haberine göre Işıkhan, TÜRK-İŞ genel başkan yardımcıları Ramazan Ağar ve İrfan Kabaloğlu ile Bakanlıkta bir araya geldi. Ağar, konfederasyonun ücret belirleme sürecine ilişkin taleplerini aktardı.",
+      "Işıkhan, sendikaların önerilerinin değerlendirileceğini ve işçi ile işveren tarafları arasındaki istişarenin önemini vurguladı. Heyetle yapılan görüşme, TÜRK-İŞ'in komisyona resmen katıldığı anlamına gelmiyor.",
+      "Halk TV'nin saat 10.41'de güncellenen haberinde komisyonun ilk toplantısının başladığı bildirildi. Saat 12.22 itibarıyla toplantının nihai sonucu, TİSK'in somut ücret teklifi ve 2027 asgari ücret tutarı henüz doğrulanmış değil."
+    ],
+    "sourceName": "Anadolu Ajansı / Bakanlık açıklaması; Halk TV (9 Aralık 2026)",
+    "sourceUrl": "https://h.aa.com.tr/tr/gundem/bakan-isikhan-asgari-ucret-gorusmeleri-kapsaminda-turk-is-heyetiyle-gorustu/4152692",
+    "dayKey": "2026-12-09",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-09T09:22:36Z",
+    "updatedAt": "2026-12-09T09:22:36Z",
+    "image": ""
   }
 ]
