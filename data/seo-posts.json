@@ -5780,5 +5780,26 @@
     "publishedAt": "2026-12-09T09:22:36Z",
     "updatedAt": "2026-12-09T09:22:36Z",
     "image": ""
+  },
+  {
+    "id": "2027-asgari-ucret-ilk-toplanti-tamamlandi-isikhan-ziyaret",
+    "slug": "2027-asgari-ucret-ilk-toplanti-tamamlandi-isikhan-ziyaret",
+    "title": "2027 asgari ücrette ilk toplantı tamamlandı: Bakan Işıkhan sendikaları ziyaret edecek",
+    "description": "9 Aralık 2026 asgari ücret komisyonu ilk toplantısı tamamlandı. Bakan Işıkhan TÜRK-İŞ taleplerini komisyona ilettiğini açıkladı.",
+    "category": "ekonomi",
+    "body": [
+      "2027 asgari ücretini belirleme sürecinin ilk toplantısı 9 Aralık Çarşamba günü tamamlandı. CNBC-e'nin saat 12.15'te güncellediği haberine göre Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, çalışanların alım gücünün korunmasına dikkat çekti.",
+      "Anadolu Ajansının aynı gün yayımladığı açıklamaya göre Bakan Işıkhan, TÜRK-İŞ temsilcilerinden aldığı talepleri komisyona ilettiğini ve konfederasyonları ziyaret edeceklerini bildirdi. TÜRK-İŞ'in katılmadığı komisyon toplantısında TİSK heyeti ve hükümet temsilcileri yer aldı.",
+      "Bakan, ücret belirlenirken geçim koşullarının yanı sıra üretim, istihdam ve işveren maliyetlerinin de değerlendirileceğini belirtti. Asgari ücret desteğine ilişkin politikaların sürdürüleceğini ifade etti. 2026 yılında aylık destek tutarı 1.270 TL olarak uygulanıyor.",
+      "Saat 13.22 itibarıyla incelenen kaynaklarda ikinci toplantının tarihi, TİSK'in rakamsal ücret teklifi veya kesinleşen 2027 asgari ücreti doğrulanmadı. TÜRK-İŞ'in daha önce duyurduğu 46 bin TL talebi nihai karar niteliği taşımıyor."
+    ],
+    "sourceName": "CNBC-e (9 Aralık 2026, 12.15); Anadolu Ajansı (9 Aralık 2026)",
+    "sourceUrl": "https://www.cnbce.com/haberler/asgari-ucrette-ilk-toplanti-tamamlandi-isikhandan-turk-isi-ziyaret-vurgusu-h43606",
+    "dayKey": "2026-12-09",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-09T10:22:36Z",
+    "updatedAt": "2026-12-09T10:22:36Z",
+    "image": ""
   }
 ]
