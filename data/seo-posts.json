@@ -5864,5 +5864,27 @@
     "publishedAt": "2026-12-09T17:04:00Z",
     "updatedAt": "2026-12-09T17:04:00Z",
     "image": ""
+  },
+  {
+    "id": "9-aralik-2026-fed-faiz-artisi-altin-dolar",
+    "slug": "9-aralik-2026-fed-faiz-artisi-altin-dolar",
+    "title": "Fed faiz artırdı: Altın fiyatlarında sert dalgalanma, dolar/TL yatay",
+    "description": "Fed 9 Aralık 2026 toplantısında faizi 25 baz puan artırarak yüzde 4-4,25 aralığına çıkardı. Ons ve gram altının ilk tepkisi ve 10 Aralık piyasa gündemi.",
+    "category": "ekonomi",
+    "body": [
+      "ABD Merkez Bankası (Fed), 9 Aralık 2026 tarihinde yılın son faiz kararını açıkladı. Anadolu Ajansı ve Dünya gazetesinin aynı gün yayımladığı haberlere göre politika faizi 25 baz puan artırılarak yüzde 4-4,25 aralığına çıkarıldı.",
+      "Kararın ilk etkisi altın piyasasında satış yönünde oldu. Dünya gazetesinin 9 Aralık saat 22.19 güncellemeli haberinde ons altının 3.804 dolardan 3.746 dolara, gram altının ise 6.205 TL’den 6.111 TL’ye gerilediği bildirildi. Dolar/TL aynı karşılaştırmada 51,06 seviyesinde kaldı.",
+      "10 Aralık saat 04.29 tarihli Investing.com haberinde spot altının 3.790,39 dolar seviyesinde olduğu, ABD altın vadeli işlemlerinin ise 3.813,80 dolardan işlem gördüğü aktarıldı. Bu rakamlar farklı zamanlara ve işlem türlerine ait olup canlı fiyat niteliğinde değildir.",
+      "Faiz artışları, faiz getirisi olmayan altının alternatif maliyetini yükseltebilir. Bununla birlikte tahvil getirileri, doların küresel seyri ve yatırımcıların gelecek faiz kararlarına ilişkin beklentileri de fiyatlamada rol oynar. Gram altın açısından dolar/TL kuru ayrıca önem taşır.",
+      "Yurt içi piyasaların 10 Aralık gündeminde TCMB faiz kararı bulunuyor. ABD enflasyon verisi de küresel piyasaların takip edeceği başlıklar arasında. Yeni veriler açıklanmadan fiyatların yönü hakkında kesin bir sonuç çıkarmak mümkün değil."
+    ],
+    "sourceName": "Anadolu Ajansı ve Dünya (9 Aralık 2026); Investing.com (10 Aralık 2026, 04.29)",
+    "sourceUrl": "https://www.dunya.com/ekonomi/fed-kritik-faiz-kararini-acikladi-altin-ve-dolar-nasil-etkilendi-haberi-850470",
+    "dayKey": "2026-12-10",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-10T05:55:04Z",
+    "updatedAt": "2026-12-10T05:55:04Z",
+    "image": ""
   }
 ]
