@@ -5908,5 +5908,27 @@
     "publishedAt": "2026-12-10T10:55:49Z",
     "updatedAt": "2026-12-10T10:55:49Z",
     "image": ""
+  },
+  {
+    "id": "10-aralik-2026-tcmb-faiz-karari-yuzde-36",
+    "slug": "10-aralik-2026-tcmb-faiz-karari-yuzde-36",
+    "title": "Merkez Bankası Aralık 2026 faiz kararını açıkladı: Faiz yüzde 36'da kaldı",
+    "description": "TCMB 10 Aralık 2026 toplantısında politika faizini yüzde 36'da tuttu. Gecelik faiz oranları, enflasyon mesajları ve sonraki PPK tarihi.",
+    "category": "ekonomi",
+    "body": [
+      "Türkiye Cumhuriyet Merkez Bankası (TCMB), 10 Aralık 2026 tarihinde yılın son faiz kararını duyurdu. Para Politikası Kurulu, bir hafta vadeli repo faizini değiştirmeyerek yüzde 36 seviyesinde bıraktı. Gecelik borç verme faizi yüzde 39, borçlanma faizi yüzde 34,5 olarak korundu.",
+      "Kurul, enflasyonun temel eğiliminde yavaşlama gözlendiğini ve iç talebin zayıfladığını bildirdi. Jeopolitik gelişmelerin fiyatlar üzerindeki riskleri sürerken küresel piyasalardaki belirsizliğe de dikkat çekildi.",
+      "TCMB, gelecek kararların enflasyon verileri ve beklentiler doğrultusunda toplantı bazında alınacağını belirtti. Enflasyon görünümünde kalıcı ve belirgin bozulma yaşanması halinde daha sıkı bir politika uygulanabileceği mesajı verildi.",
+      "Politika faizinin değişmemesi mevduat ve kredi faizlerinin aynı kalacağını garanti etmiyor. Altın ve döviz fiyatlarında ise küresel faizler, ons altın ve kur hareketleri de belirleyici olmaya devam ediyor.",
+      "TCMB'nin resmi takvimine göre toplantı özeti 17 Aralık 2026, sonraki faiz kararı ise 21 Ocak 2027 tarihinde yayımlanacak."
+    ],
+    "sourceName": "TCMB, 10 Aralık 2026 tarihli 2026-53 sayılı duyuru; TCMB PPK takvimi; Anadolu Ajansı",
+    "sourceUrl": "https://tcmb.gov.tr/wps/wcm/connect/tr/tcmb%2Btr/main%2Bmenu/duyurular/basin/2026/duy2026-53",
+    "dayKey": "2026-12-10",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-10T17:00:00Z",
+    "updatedAt": "2026-12-10T17:00:00Z",
+    "image": ""
   }
 ]
