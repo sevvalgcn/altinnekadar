@@ -5886,5 +5886,27 @@
     "publishedAt": "2026-12-10T05:55:04Z",
     "updatedAt": "2026-12-10T05:55:04Z",
     "image": ""
+  },
+  {
+    "id": "ekim-2026-sanayi-uretimi-tuik-yillik-artis",
+    "slug": "ekim-2026-sanayi-uretimi-tuik-yillik-artis",
+    "title": "Ekim 2026 sanayi üretimi açıklandı: Yıllık artışa rağmen aylık düşüş",
+    "description": "TÜİK'in 10 Aralık 2026 verilerine göre sanayi üretimi ekimde yıllık yüzde 2,6 arttı, aylık yüzde 0,5 geriledi. İmalat ve madencilik verileri.",
+    "category": "ekonomi",
+    "body": [
+      "Türkiye İstatistik Kurumu (TÜİK), 10 Aralık 2026 tarihinde ekim ayına ilişkin sanayi üretim endeksini yayımladı. Takvim etkisinden arındırılmış üretim geçen yılın aynı döneminin yüzde 2,6 üzerinde gerçekleşti. Mevsim ve takvim etkilerinden arındırılmış aylık endeks ise yüzde 0,5 geriledi.",
+      "Yıllık karşılaştırmada imalat sektöründe yüzde 2,9, elektrik, gaz, buhar ve iklimlendirme alanında yüzde 3,2 büyüme görüldü. Madencilik ve taş ocakçılığı üretimi yüzde 2,7 daraldı.",
+      "Eylül ayına göre üç ana sektörün tamamında düşüş yaşandı. Madencilikte yüzde 3,3, imalatta yüzde 0,2, enerji üretimi ve dağıtımını kapsayan sektörde yüzde 1,6 gerileme kaydedildi.",
+      "Sanayi üretimi, ekonomik faaliyetin seyrini izlemek açısından önemli göstergelerden biri. Yıllık artış ile aylık gerilemenin birlikte görülmesi, farklı karşılaştırma dönemlerinin ayrı değerlendirilmesi gerektiğini gösteriyor. Tek bir aylık veri, faiz kararının veya yatırım araçlarının yönünü kesin olarak belirlemiyor.",
+      "Veriler TÜİK'in 10 Aralık tarihli duyurusu ve Anadolu Ajansı kaynaklı TRT Haber aktarımıyla karşılaştırıldı."
+    ],
+    "sourceName": "TÜİK; TRT Haber / Anadolu Ajansı (10 Aralık 2026)",
+    "sourceUrl": "https://www.trthaber.com/haber/ekonomi/sanayi-uretim-endeksi-ekimde-yillik-bazda-artti-966072.html",
+    "dayKey": "2026-12-10",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-10T10:55:49Z",
+    "updatedAt": "2026-12-10T10:55:49Z",
+    "image": ""
   }
 ]
