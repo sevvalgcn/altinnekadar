@@ -5951,5 +5951,47 @@
     "publishedAt": "2026-12-11T06:03:12Z",
     "updatedAt": "2026-12-11T06:03:12Z",
     "image": ""
+  },
+  {
+    "slug": "aralik-2026-tcmb-piyasa-katilimcilari-anketi-dolar-enflasyon-faiz",
+    "title": "2027 dolar ve enflasyon beklentisi yükseldi: TCMB aralık anketi açıklandı",
+    "description": "11 Aralık 2026 TCMB anketinde 12 ay sonrası dolar beklentisi 61,89 TL, enflasyon beklentisi yüzde 24,11 oldu. Faiz tahminleri ve yıl sonu beklentileri.",
+    "body": [
+      "Merkez Bankasının 11 Aralık 2026 tarihinde yayımlanan Piyasa Katılımcıları Anketi, finans ve reel sektör temsilcilerinin önümüzdeki döneme ilişkin beklentilerini ortaya koydu. 67 katılımcının yanıtları, kısa vadeli enflasyon tahmininde iyileşmeye karşın daha uzun vadede beklentilerin yükseldiğini gösterdi.",
+      "2026 sonu enflasyon tahmini yüzde 29,93 seviyesine inerken 12 ay sonrası için yüzde 24,11, 24 ay sonrası için yüzde 18,58 öngörüldü. Aralık ayına ilişkin aylık enflasyon beklentisi yüzde 0,79 oldu.",
+      "Dolar/TL için yıl sonu tahmini 51,68, 12 ay sonrası tahmini 61,89 seviyesine yükseldi. Bunlar gerçekleşmiş döviz kurları veya Merkez Bankasının kur hedefi değil, anket katılımcılarının ortalama beklentileridir.",
+      "Politika faizinin ilk iki toplantıda yüzde 36 seviyesinde kalması beklenirken 12 ay sonrası tahmini yüzde 29,23 oldu. Faiz ve kur beklentileri, gram altının TL cinsinden fiyatını etkileyebilen ekonomik göstergeler arasında yer alıyor."
+    ],
+    "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/tcmbnin-aralik-ayi-piyasa-katilimcilari-anketi-yayimlandi/4155348",
+    "id": "aralik-2026-tcmb-piyasa-katilimcilari-anketi-dolar-enflasyon-faiz",
+    "category": "ekonomi",
+    "sourceName": "TCMB verileri / Anadolu Ajansı, 11 Aralık 2026",
+    "dayKey": "2026-12-11",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-11T10:57:59Z",
+    "updatedAt": "2026-12-11T10:57:59Z",
+    "image": ""
+  },
+  {
+    "slug": "ekim-2026-cari-denge-1-milyar-dolar-fazla",
+    "title": "Cari denge dört aydır fazla veriyor: Ekimde 1 milyar doları aştı",
+    "description": "TCMB 11 Aralık 2026 ödemeler dengesi verilerini açıkladı. Ekimde cari fazla 1,043 milyar dolar, yıllıklandırılmış cari açık 38,4 milyar dolar oldu.",
+    "body": [
+      "Türkiye'nin dış finansman görünümüne ilişkin ekim ayı ödemeler dengesi verileri 11 Aralık 2026 tarihinde açıklandı. TCMB verilerine göre cari işlemler hesabı 1 milyar 43 milyon dolar fazla verdi. Böylece aylık cari dengedeki fazla serisi dört aya ulaştı.",
+      "Altın ve enerji işlemleri dışarıda bırakıldığında cari fazla 8 milyar 151 milyon dolar olarak hesaplandı. Ödemeler dengesi kapsamındaki dış ticaret açığı ise 5 milyar 220 milyon dolar oldu.",
+      "Hizmetlerden sağlanan net gelir 8 milyar 545 milyon dolara ulaştı. Seyahat gelirlerinin net katkısı yaklaşık 5,95 milyar dolar olarak kaydedildi.",
+      "Aylık fazla verilmesine rağmen son 12 aylık toplam cari denge açık vermeyi sürdürdü. Yıllıklandırılmış cari açık yaklaşık 38,4 milyar dolara geriledi. Dış finansman ihtiyacını değerlendirmek için aylık ve yıllık göstergelerin birlikte izlenmesi önem taşıyor."
+    ],
+    "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/odemeler-dengesi-verileri-aciklandi/4155345",
+    "id": "ekim-2026-cari-denge-1-milyar-dolar-fazla",
+    "category": "ekonomi",
+    "sourceName": "TCMB verileri / Anadolu Ajansı, 11 Aralık 2026",
+    "dayKey": "2026-12-11",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-11T10:57:59Z",
+    "updatedAt": "2026-12-11T10:57:59Z",
+    "image": ""
   }
 ]
