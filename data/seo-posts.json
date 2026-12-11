@@ -5930,5 +5930,26 @@
     "publishedAt": "2026-12-10T17:00:00Z",
     "updatedAt": "2026-12-10T17:00:00Z",
     "image": ""
+  },
+  {
+    "id": "tcmb-rezervleri-140-milyar-dolar-altin-rezervi-4-aralik-2026",
+    "slug": "tcmb-rezervleri-140-milyar-dolar-altin-rezervi-4-aralik-2026",
+    "title": "Merkez Bankası rezervleri 140 milyar doları aştı: Altın rezervi geriledi",
+    "description": "TCMB'nin 10 Aralık 2026'da açıklanan verilerine göre toplam rezervler 140,25 milyar dolara yükseldi. Altın ve döviz rezervlerinde son durum.",
+    "category": "ekonomi",
+    "body": [
+      "Türkiye Cumhuriyet Merkez Bankasının (TCMB) 10 Aralık 2026 tarihinde açıklanan haftalık istatistikleri, toplam brüt rezervlerde yeniden yükselişe işaret etti. 4 Aralık ile biten haftada rezervler 136,657 milyar dolardan 140,249 milyar dolara çıktı.",
+      "Döviz rezervleri haftalık 4,128 milyar dolarlık artışla 54,453 milyar dolara ulaşırken altın rezervlerinin dolar cinsinden değeri 536 milyon dolar azalarak 85,796 milyar dolara indi. Böylece toplam rezervlerde yaklaşık yüzde 2,6 artış gerçekleşti.",
+      "Altın rezervlerinin dolar cinsinden değerindeki değişim tek başına fiziki altın alımı veya satımı yapıldığını göstermez. Uluslararası altın fiyatlarındaki hareketler de rezervlerin değerini etkileyebilir.",
+      "Brüt rezervler ile net rezervler farklı göstergelerdir. Döviz piyasasını takip eden yatırımcılar açısından rezerv verileri, faiz kararları ve dış finansman koşullarıyla birlikte değerlendirilir. TCMB'nin 10 Aralık tarihli faiz kararında politika faizi yüzde 36 seviyesinde korunmuştu."
+    ],
+    "sourceName": "TCMB, 4 Aralık 2026 Uluslararası Rezervler ve Döviz Likiditesi tablosu; Anadolu Ajansı / TRT Haber, 10 Aralık 2026",
+    "sourceUrl": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1402-milyar-dolar-oldu-966112.html",
+    "dayKey": "2026-12-11",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-11T06:03:12Z",
+    "updatedAt": "2026-12-11T06:03:12Z",
+    "image": ""
   }
 ]
