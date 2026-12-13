@@ -6015,5 +6015,27 @@
     "publishedAt": "2026-12-12T06:00:00Z",
     "updatedAt": "2026-12-12T06:00:00Z",
     "image": ""
+  },
+  {
+    "id": "cin-altin-rezervleri-kasim-2026-brent-petrol-85-dolar",
+    "slug": "cin-altin-rezervleri-kasim-2026-brent-petrol-85-dolar",
+    "title": "Çin 25 aydır altın alıyor: Brent petrol 85 doların altına geriledi",
+    "description": "13 Aralık 2026 emtia görünümü: Çin'in altın rezervleri kasımda 78,94 milyon onsa ulaştı. Brent petrol 84,77 dolardan haftayı kapattı.",
+    "category": "ekonomi",
+    "body": [
+      "Anadolu Ajansının 13 Aralık 2026 tarihli emtia değerlendirmesine göre Çin Merkez Bankası kasım ayında rezervlerine 640 bin ons altın ekledi. Böylece toplam rezerv 78,94 milyon onsa yükselirken kesintisiz alım dönemi 25 aya ulaştı.",
+      "Merkez bankalarının talebine karşın yatırım fonlarında farklı bir görünüm oluştu. Dünya Altın Konseyi verilerine dayanan habere göre altın destekli borsa yatırım fonlarından kasımda net 1,6 milyar dolar çıktı.",
+      "ABD faiz beklentilerinin etkisiyle ons altın haftalık yüzde 1,5 değer kaybetti. Cuma günü 3.641 dolara kadar inen fiyat, daha sonra 3.700 doların üzerine toparlandı.",
+      "Enerji piyasasında şubat vadeli Brent petrol 11 Aralık Cuma günü 84,77 dolardan kapandı. Haftalık düşüş yüzde 7,8 oldu. Jeopolitik risk algısındaki değişim ve ABD petrol stoklarındaki artış fiyatlar üzerinde etkili oldu.",
+      "Gram altının TL cinsinden değeri hem uluslararası ons fiyatına hem dolar/TL kuruna bağlıdır. Petrol fiyatlarındaki değişim ise Türkiye'nin enerji ithalat maliyetleri açısından önem taşır. Bu veriler hafta sonu canlı işlem fiyatı değil, tamamlanan haftaya ilişkin göstergelerdir."
+    ],
+    "sourceName": "Anadolu Ajansı, 13 Aralık 2026",
+    "sourceUrl": "https://m.aa.com.tr/tr/ekonomi/emtia-piyasalarinda-cin-altin-alimlarini-25inci-aya-tasirken-brent-petrol-85-dolarin-altina-indi/4157244",
+    "dayKey": "2026-12-13",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-13T16:55:43Z",
+    "updatedAt": "2026-12-13T16:55:43Z",
+    "image": ""
   }
 ]
