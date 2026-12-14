@@ -6082,5 +6082,27 @@
     "publishedAt": "2026-12-14T11:22:49Z",
     "updatedAt": "2026-12-14T11:22:49Z",
     "image": ""
+  },
+  {
+    "id": "2027-asgari-ucret-ikinci-toplanti-saati-0900",
+    "slug": "2027-asgari-ucret-ikinci-toplanti-saati-0900",
+    "title": "2027 asgari ücret ikinci toplantısı saat kaçta? Bakanlık saati açıkladı",
+    "description": "Asgari Ücret Tespit Komisyonu 15 Aralık 2026 Salı günü saat 09.00’da toplanacak. Bakanlığın yeni duyurusuyla ikinci görüşmenin saati netleşti.",
+    "category": "ekonomi",
+    "body": [
+      "2027 asgari ücret görüşmelerinde ikinci toplantının başlangıç saati netleşti. CNBC-e’nin 14 Aralık 2026 saat 20.00’de yayımladığı ve Bakanlığın basın duyurusuna dayandırdığı habere göre komisyon, 15 Aralık Salı günü saat 09.00’da Çalışma ve Sosyal Güvenlik Bakanlığında toplanacak.",
+      "İKİNCİ TOPLANTIDA GÖZLER EKONOMİK VERİLERDE",
+      "TRT Haber’in 14 Aralık tarihli haberine göre görüşmelerde ekonomik göstergeler, tarafların talepleri ve ilgili kurumların değerlendirmeleri ele alınacak. Anadolu Ajansının 9 Aralık tarihli haberinde ilk toplantıya TİSK ve hükümet temsilcilerinin katıldığı, TÜRK-İŞ’in ise katılmadığı bildirilmişti.",
+      "YENİ ASGARİ ÜCRET AÇIKLANDI MI?",
+      "Toplantı saatinin duyurulması, yeni ücretin kesinleştiği anlamına gelmiyor. İncelenen kaynaklarda yeni bir resmî ücret teklifi veya kesin zam oranı doğrulanmadı."
+    ],
+    "sourceName": "CNBC-e (14 Aralık 2026, 20.00); TRT Haber (14 Aralık 2026); Anadolu Ajansı (9 Aralık 2026)",
+    "sourceUrl": "https://www.cnbce.com/haberler/bakanlik-duyurdu-asgari-ucret-maratonunda-kritik-toplanti-yarin-yapilacak-h44016",
+    "dayKey": "2026-12-14",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-14T18:22:37Z",
+    "updatedAt": "2026-12-14T18:22:37Z",
+    "image": ""
   }
 ]
