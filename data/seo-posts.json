@@ -6104,5 +6104,28 @@
     "publishedAt": "2026-12-14T18:22:37Z",
     "updatedAt": "2026-12-14T18:22:37Z",
     "image": ""
+  },
+  {
+    "id": "15-aralik-2026-altin-toparlanma-abd-ufe",
+    "slug": "15-aralik-2026-altin-toparlanma-abd-ufe",
+    "title": "15 Aralık altın fiyatları: Ons altın toparlandı, gözler ABD ÜFE verisinde",
+    "description": "Ons altın 15 Aralık 2026 sabahı yüzde 0,9 yükselerek 3.695,95 dolara ulaştı. Piyasalar ABD üretici enflasyonu ve Fed açıklamalarını bekliyor.",
+    "category": "ekonomi",
+    "body": [
+      "Altın piyasasında haftanın ilk işlem günündeki satışların ardından yön yukarı döndü. CNBC-e ve Ekonomim'in 15 Aralık 2026 tarihli haberlerine göre ons altın, Türkiye saatiyle 06.50'de yüzde 0,9 artışla 3.695,95 dolardan işlem gördü. Pazartesi günü ise 3.653,89 dolar seviyesine kadar gerilemişti.",
+      "GRAM ALTINDA SABAH TABLOSU",
+      "Dünya gazetesinin saat 07.03'te yayımladığı piyasa haberinde gram altının 6.097 TL seviyesinde olduğu bildirildi. Bu rakam sabah saatlerine ait olup güncel kuyumcu alış ve satış fiyatları farklılık gösterebilir.",
+      "ABD ÜRETİCİ ENFLASYONU BEKLENİYOR",
+      "Bugün açıklanması beklenen ABD Üretici Fiyat Endeksi, faiz beklentileri açısından önem taşıyor. Beklentilerin üzerinde bir veri, faizlerin yüksek kalacağı düşüncesini güçlendirebilir. Daha zayıf bir veri ise bu baskıyı hafifletebilir. Fed yetkililerinin açıklamaları da izlenecek.",
+      "Altının faiz getirisi bulunmadığından dolar ve tahvil getirilerindeki hareketler ons fiyatını etkileyebilir. Türkiye'de gram altın üzerinde dolar/TL kuru da belirleyicidir. Sabah yaşanan toparlanma, günün tamamında yükseliş olacağını garanti etmiyor."
+    ],
+    "sourceName": "CNBC-e (15 Aralık 2026, 06.58); Ekonomim (07.23); Dünya (07.03)",
+    "sourceUrl": "https://www.cnbce.com/altin/altin-fiyatlarinda-sert-viraj-kritik-veri-oncesi-toparlanma-arayisi-g44030",
+    "dayKey": "2026-12-15",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-15T05:56:58Z",
+    "updatedAt": "2026-12-15T05:56:58Z",
+    "image": ""
   }
 ]
