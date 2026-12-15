@@ -6127,5 +6127,29 @@
     "publishedAt": "2026-12-15T05:56:58Z",
     "updatedAt": "2026-12-15T05:56:58Z",
     "image": ""
+  },
+  {
+    "id": "2027-asgari-ucret-ikinci-toplanti-sonucu-15-aralik",
+    "slug": "2027-asgari-ucret-ikinci-toplanti-sonucu-15-aralik",
+    "title": "2027 asgari ücrette ikinci toplantı sona erdi: Bakanlık ne açıkladı?",
+    "description": "15 Aralık 2026 tarihinde tamamlanan asgari ücret görüşmesinde enflasyon ve iş gücü verileri değerlendirildi. Yeni ücret henüz açıklanmadı.",
+    "category": "ekonomi",
+    "body": [
+      "2027 yılında uygulanacak asgari ücret için yürütülen müzakerelerin ikinci aşaması 15 Aralık Salı günü tamamlandı. Anadolu Ajansı ve TRT Haber'in aktardığı bilgilere göre görüşme yaklaşık 90 dakika sürdü.",
+      "EKONOMİK VERİLER KOMİSYONA SUNULDU",
+      "Çalışma ve Sosyal Güvenlik Bakanlığının açıklamasına göre ilgili bakanlıklar ve TÜİK, fiyat hareketleri, genel ekonomik koşullar ve istihdam piyasasına ilişkin değerlendirmelerini komisyona iletti.",
+      "TÜRK-İŞ TOPLANTIYA KATILMADI",
+      "Çalışma Genel Müdürü Oğuz Tuncay yönetimindeki görüşmede kamu ve TİSK temsilcileri hazır bulundu. TÜRK-İŞ ise ikinci görüşmede de yer almadı.",
+      "2027 ASGARİ ÜCRET BELLİ OLDU MU?",
+      "İkinci toplantının ardından incelenen açıklamalarda kesin ücret tutarı veya zam oranı duyurulmadı. TRT Haber'in 15 Aralık tarihli haberine göre kararın yıl sonuna kadar açıklanması hedefleniyor."
+    ],
+    "sourceName": "Anadolu Ajansı (15 Aralık 2026); TRT Haber (15 Aralık 2026, 11.18)",
+    "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-yapti/4159291",
+    "dayKey": "2026-12-15",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-15T11:01:59Z",
+    "updatedAt": "2026-12-15T11:01:59Z",
+    "image": ""
   }
 ]
