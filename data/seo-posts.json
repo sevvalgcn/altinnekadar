@@ -6284,5 +6284,29 @@
     "publishedAt": "2026-12-16T09:22:36Z",
     "updatedAt": "2026-12-16T09:22:36Z",
     "image": ""
+  },
+  {
+    "id": "16-aralik-2026-aksam-gram-altin-6000-altinda",
+    "slug": "16-aralik-2026-aksam-gram-altin-6000-altinda",
+    "title": "Gram altın 6 bin TL'nin altına indi: Borsa İstanbul da geriledi",
+    "description": "16 Aralık 2026 akşamında Kapalıçarşı gram altın fiyatı 5.987,28 TL'ye geriledi. BIST 100 yüzde 1,73 düştü. Dolar ve euroda son durum.",
+    "category": "altin",
+    "body": [
+      "16 Aralık Çarşamba günü piyasalarda satış baskısı belirginleşti. Bloomberg HT'nin saat 18.30 tarihli piyasa özetinde Kapalıçarşı gram altın fiyatı 5.987,28 TL olarak bildirildi. Günlük kayıp yüzde 1,89 oldu.",
+      "ÇEYREK ALTIN VE DÖVİZDE SON DURUM",
+      "Çeyrek altının satış fiyatı 9.789,19 TL olarak kaydedildi. Saat 18.29 civarında dolar satış kuru 51,2837 TL, euro satış kuru 54,9418 TL seviyesindeydi.",
+      "BORSA İSTANBUL GÜNÜ DÜŞÜŞLE TAMAMLADI",
+      "Sabah yükselişle açılan BIST 100 endeksi günü 10.707,79 puanda tamamladı. Endeksin günlük kaybı yüzde 1,73 oldu.",
+      "FED BEKLENTİLERİ ALTINI BASKILIYOR",
+      "Ahlatcı Yatırım'ın 16 Aralık tarihli ve Hibya tarafından aktarılan değerlendirmesinde güçlü dolar ile ABD'de ilave faiz artırımı beklentilerinin altın üzerindeki baskıyı artırdığı belirtildi. Altın ve döviz fiyatları işlem saatlerine ve alış-satış farkına göre değişebilir."
+    ],
+    "sourceName": "Bloomberg HT (16 Aralık 2026, 18.30); Hibya / Ahlatcı Yatırım (16 Aralık 2026, 17.55)",
+    "sourceUrl": "https://www.bloomberght.com/piyasa-ozeti-16-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797939",
+    "dayKey": "2026-12-16",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-16T17:05:07Z",
+    "updatedAt": "2026-12-16T17:05:07Z",
+    "image": ""
   }
 ]
