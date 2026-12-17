@@ -6308,5 +6308,49 @@
     "publishedAt": "2026-12-16T17:05:07Z",
     "updatedAt": "2026-12-16T17:05:07Z",
     "image": ""
+  },
+  {
+    "id": "17-aralik-2026-ecb-ingiltere-faiz-karari",
+    "title": "ECB faiz artırdı, İngiltere faizi sabit tuttu: 17 Aralık 2026 kararları",
+    "description": "ECB mevduat faizini yüzde 2,75’e yükseltti. İngiltere Merkez Bankası ise politika faizini yüzde 4’te bıraktı.",
+    "body": [
+      "Avrupa ve İngiltere merkez bankaları 17 Aralık 2026 tarihinde farklı para politikası kararları açıkladı. ECB faizleri artırırken İngiltere Merkez Bankası mevcut oranı korudu.",
+      "ECB FAİZLERİ 25 BAZ PUAN ARTIRDI",
+      "ECB mevduat faizini yüzde 2,75, refinansman faizini yüzde 2,90 ve marjinal fonlama faizini yüzde 3,15 olarak belirledi. Yeni oranlar 23 Aralık’ta geçerli olacak. Banka enerji kaynaklı enflasyon baskılarına dikkat çekti.",
+      "İNGİLTERE FAİZİ YÜZDE 4’TE TUTTU",
+      "Euronews ve AP’nin 17 Aralık tarihli haberine göre İngiltere Merkez Bankası artış beklentisine rağmen faizini değiştirmedi. Kararların ayrışması euro, sterlin ve altın piyasaları açısından takip ediliyor; fiyatların yönü diğer ekonomik verilere de bağlı."
+    ],
+    "sourceName": "ECB; Anadolu Ajansı; Euronews/AP (17 Aralık 2026)",
+    "sourceUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.mt.html",
+    "slug": "17-aralik-2026-ecb-ingiltere-faiz-karari",
+    "category": "ekonomi",
+    "dayKey": "2026-12-17",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-17T16:58:16Z",
+    "updatedAt": "2026-12-17T16:58:16Z",
+    "image": ""
+  },
+  {
+    "id": "17-aralik-2026-tcmb-reeskont-avans-faizi",
+    "title": "TCMB reeskont ve avans faizlerini indirdi: Yeni oranlar yürürlükte",
+    "description": "17 Aralık 2026 tarihli Resmî Gazete ile reeskont faizi yüzde 36,75, avans faizi yüzde 37,75 oldu.",
+    "body": [
+      "Türkiye Cumhuriyet Merkez Bankasının senet karşılığı işlemlerde uyguladığı faiz oranları yeniden belirlendi. 17 Aralık tarihli Resmî Gazete’de yayımlanan tebliğ aynı gün yürürlüğe girdi.",
+      "YENİ FAİZ ORANLARI",
+      "Vadesine en fazla üç ay kalan senetler için reeskont iskonto faizi yıllık yüzde 36,75, avans faizi ise yüzde 37,75 olarak belirlendi. Her iki oranda da önceki seviyeye göre iki puanlık düşüş gerçekleşti.",
+      "POLİTİKA FAİZİNDEN FARKLI",
+      "Düzenleme TCMB’nin reeskont ve avans işlemlerini kapsıyor. Bu karar tek başına politika faizinde veya bankaların tüketici kredisi faizlerinde değişiklik anlamına gelmiyor."
+    ],
+    "sourceName": "Resmî Gazete; CNBC-e; BS Ekonomi (17 Aralık 2026)",
+    "sourceUrl": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217.pdf",
+    "slug": "17-aralik-2026-tcmb-reeskont-avans-faizi",
+    "category": "ekonomi",
+    "dayKey": "2026-12-17",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-17T16:58:16Z",
+    "updatedAt": "2026-12-17T16:58:16Z",
+    "image": ""
   }
 ]
