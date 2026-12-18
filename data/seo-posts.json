@@ -6375,5 +6375,53 @@
     "publishedAt": "2026-12-18T06:00:04Z",
     "updatedAt": "2026-12-18T06:00:04Z",
     "image": ""
+  },
+  {
+    "id": "18-aralik-2026-tcmb-2027-para-politikasi",
+    "slug": "18-aralik-2026-tcmb-2027-para-politikasi",
+    "title": "TCMB 2027 para politikasını açıkladı: 8 faiz toplantısı yapılacak",
+    "description": "Merkez Bankası 2027 para politikası metnini yayımladı. Orta vadeli enflasyon hedefi yüzde 5, ilk faiz toplantısı 21 Ocak.",
+    "body": [
+      "Türkiye Cumhuriyet Merkez Bankası (TCMB), 18 Aralık 2026 tarihinde gelecek yılın para politikası çerçevesini duyurdu.",
+      "ENFLASYON HEDEFİ KORUNDU",
+      "Banka, orta vadeli yüzde 5 enflasyon hedefini değiştirmedi. Faiz kararlarının enflasyon verileri ve görünümü dikkate alınarak her toplantıda yeniden değerlendirileceği belirtildi.",
+      "2027 FAİZ TOPLANTILARI NE ZAMAN?",
+      "Yıl boyunca sekiz PPK toplantısı planlanıyor. Resmî takvime göre ilk dört toplantı 21 Ocak, 18 Mart, 22 Nisan ve 10 Haziran tarihlerinde yapılacak. Kararlar saat 14.00’te duyurulacak.",
+      "FAİZ İNDİRİMİ KESİNLEŞTİ Mİ?",
+      "Yeni metin belirli bir faiz indirimi taahhüdü içermiyor. Aralık toplantısında yüzde 36 seviyesinde tutulan politika faizinin gelecekteki yönü enflasyon görünümüne bağlı olacak."
+    ],
+    "sourceName": "TCMB; CNBC-e (18 Aralık 2026)",
+    "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/ea5d7e65-1943-4d8e-9178-3a1b3e1010db/2027_Para_Politikas%C4%B1_Metni.pdf?MOD=AJPERES",
+    "category": "ekonomi",
+    "dayKey": "2026-12-18",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-18T16:55:39Z",
+    "updatedAt": "2026-12-18T16:55:39Z",
+    "image": ""
+  },
+  {
+    "id": "18-aralik-2026-haftalik-altin-doviz-borsa",
+    "slug": "18-aralik-2026-haftalik-altin-doviz-borsa",
+    "title": "Altın haftayı düşüşle kapattı: Borsa ve dolar yükseldi",
+    "description": "18 Aralık 2026 haftalık piyasa özeti: Gram altın yüzde 1,32 gerilerken BIST 100 yüzde 2,17 yükseldi.",
+    "body": [
+      "18 Aralık Cuma günü tamamlanan işlem haftasında yatırım araçları farklı yönlerde hareket etti. Anadolu Ajansının haftalık derlemesine göre Borsa İstanbul yükselirken altın ve euro geriledi.",
+      "GRAM VE ÇEYREK ALTINDA HAFTALIK KAYIP",
+      "Kapalıçarşı’da 24 ayar gram altının satış fiyatı yüzde 1,32 azalarak 6.000 TL’ye indi. Çeyrek altın yüzde 1,40 düşüşle 10.000 TL oldu. Bu rakamlar haftalık kapanış verileridir; anlık kuyumcu fiyatları farklı olabilir.",
+      "DOLAR YÜKSELDİ, EURO GERİLEDİ",
+      "Dolar/TL haftalık yüzde 0,40 artışla 51,4130 seviyesine ulaşırken euro/TL yüzde 0,49 düşerek 55,0120 seviyesine geldi.",
+      "BORSA İSTANBUL 11 BİN PUANI AŞTI",
+      "BIST 100 endeksi haftayı 11.009,96 puandan tamamladı. Haftalık yükseliş yüzde 2,17 olarak gerçekleşti. Yatırım fonları genelinde yüzde 0,21 kayıp görülürken para piyasası fonları yüzde 0,76 artış kaydetti."
+    ],
+    "sourceName": "Anadolu Ajansı (18 Aralık 2026)",
+    "sourceUrl": "https://m.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4164065",
+    "category": "ekonomi",
+    "dayKey": "2026-12-18",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-18T16:55:39Z",
+    "updatedAt": "2026-12-18T16:55:39Z",
+    "image": ""
   }
 ]
