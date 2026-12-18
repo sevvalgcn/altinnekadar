@@ -6352,5 +6352,28 @@
     "publishedAt": "2026-12-17T16:58:16Z",
     "updatedAt": "2026-12-17T16:58:16Z",
     "image": ""
+  },
+  {
+    "id": "18-aralik-2026-japonya-merkez-bankasi-faiz-karari",
+    "slug": "18-aralik-2026-japonya-merkez-bankasi-faiz-karari",
+    "title": "Japonya Merkez Bankası faiz artırdı: Politika faizi yüzde 1,5 oldu",
+    "description": "Japonya Merkez Bankası 18 Aralık 2026 faiz kararında 25 baz puanlık artışa gitti. Yeni oran 21 Aralık’ta yürürlüğe girecek.",
+    "body": [
+      "Japonya Merkez Bankası (BOJ), 18 Aralık 2026 tarihinde tamamlanan toplantısında politika faizini yüzde 1,25’ten yüzde 1,50’ye yükseltti. Bloomberg HT ve Reuters’ın aktardığı verilere göre faiz 1995’ten bu yana en yüksek düzeyine ulaştı.",
+      "YENİ FAİZ 21 ARALIK’TA UYGULANACAK",
+      "Bankanın resmî karar metnine göre artış yedi üyenin desteğiyle kabul edilirken iki üye karşı oy kullandı. Yeni gecelik faiz hedefi 21 Aralık’ta uygulanmaya başlanacak. Bankanın temel borç verme oranı ise yüzde 1,75 olarak belirlendi.",
+      "ALTIN VE DÖVİZ PİYASALARI İÇİN NE ANLAMA GELİYOR?",
+      "Japonya’daki faiz artışı yen cinsinden borçlanmanın maliyetini ve uluslararası sermaye hareketlerini etkileyebilir. Altın açısından ise küresel tahvil getirileri ve doların seyri önemini koruyor. Karar tek başına gram veya ons altının hangi yönde hareket edeceğini belirlemiyor.",
+      "Kararın birincil kaynağı Japonya Merkez Bankasının 18 Aralık 2026 tarihli açıklamasıdır."
+    ],
+    "sourceName": "Japonya Merkez Bankası; Bloomberg HT; Reuters (18 Aralık 2026)",
+    "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+    "category": "ekonomi",
+    "dayKey": "2026-12-18",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-18T06:00:04Z",
+    "updatedAt": "2026-12-18T06:00:04Z",
+    "image": ""
   }
 ]
