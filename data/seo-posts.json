@@ -6445,5 +6445,69 @@
     "publishedAt": "2026-12-19T17:00:00Z",
     "updatedAt": "2026-12-19T17:00:00Z",
     "image": ""
+  },
+  {
+    "id": "21-aralik-2026-tuketici-guven-endeksi",
+    "slug": "21-aralik-2026-tuketici-guven-endeksi",
+    "title": "Tüketici güven endeksi aralıkta 85,6 oldu",
+    "description": "TÜİK’in 21 Aralık 2026 tarihli verilerine göre tüketici güven endeksi yılın son ayında 85,6 seviyesinde gerçekleşti.",
+    "body": [
+      "Türkiye İstatistik Kurumu, aralık ayına ilişkin tüketici güven endeksini 21 Aralık 2026 tarihinde açıkladı. Endeks 85,6 olarak kaydedildi.",
+      "TÜKETİCİ BEKLENTİLERİ NE ANLATIYOR?",
+      "Tüketici güven endeksi, hanelerin mali durum ve genel ekonomi hakkındaki değerlendirmelerini izlemek için kullanılıyor. 100 seviyesinin altındaki değerler kötümser beklentilerin ağırlığına işaret ediyor.",
+      "Endeks tek başına harcamaların veya yatırım araçlarının gelecekteki yönünü belirlemiyor. Enflasyon, gelir ve finansman koşulları da ekonomik görünüm açısından önem taşıyor."
+    ],
+    "sourceName": "TÜİK",
+    "sourceUrl": "https://www.tuik.gov.tr/Home/HaberBultenleriPartial",
+    "category": "ekonomi",
+    "dayKey": "2026-12-21",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-21T17:03:46Z",
+    "updatedAt": "2026-12-21T17:03:46Z",
+    "image": ""
+  },
+  {
+    "id": "21-aralik-2026-yurt-disi-uretici-fiyatlari",
+    "slug": "21-aralik-2026-yurt-disi-uretici-fiyatlari",
+    "title": "Yurt dışı üretici fiyatları kasımda yıllık yüzde 31,32 arttı",
+    "description": "Kasım 2026 YD-ÜFE verileri açıklandı: Yurt dışı üretici fiyatları aylık yüzde 0,59 geriledi.",
+    "body": [
+      "TÜİK’in 21 Aralık 2026 tarihinde yayımladığı kasım ayı verilerine göre yurt dışı üretici fiyat endeksi yıllık yüzde 31,32 yükseldi. Bir önceki aya göre ise yüzde 0,59 azaldı.",
+      "İHRACAT FİYATLARINDA AYLIK GERİLEME",
+      "YD-ÜFE, Türkiye’de üretilerek yurt dışına satılan sanayi ürünlerinin üretici fiyatlarındaki değişimi ölçüyor. Aylık düşüşe rağmen yıllık artışın sürmesi, iki farklı karşılaştırma döneminin farklı sonuçlar verdiğini gösteriyor.",
+      "Gösterge, ihracat fiyatlarının izlenmesi açısından önem taşıyor ancak ihracat miktarını veya şirketlerin kâr marjını doğrudan ölçmüyor."
+    ],
+    "sourceName": "TÜİK",
+    "sourceUrl": "https://www.turkiye.gov.tr/tuik-haber-bulteni",
+    "category": "ekonomi",
+    "dayKey": "2026-12-21",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-21T17:03:46Z",
+    "updatedAt": "2026-12-21T17:03:46Z",
+    "image": ""
+  },
+  {
+    "id": "21-aralik-2026-borsa-istanbul-altin-kapanis",
+    "slug": "21-aralik-2026-borsa-istanbul-altin-kapanis",
+    "title": "Borsa İstanbul’da altının kilogram fiyatı 6 milyon 75 bin TL’ye geriledi",
+    "description": "21 Aralık 2026 kıymetli maden piyasası kapanışında standart altının kilogram fiyatı yüzde 0,16 düştü.",
+    "body": [
+      "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası’nda standart altın, 21 Aralık Pazartesi günü kilogram başına 6 milyon 75 bin TL seviyesinde kapanış yaptı. Cuma günkü 6 milyon 85 bin TL kapanışına göre düşüş yüzde 0,16 oldu.",
+      "ALTINDA GÜN İÇİ İŞLEMLER",
+      "Anadolu Ajansının aktardığı verilere göre kilogram fiyatı gün içinde 6 milyon 70 bin TL ile 6 milyon 93 bin TL arasında hareket etti. Altın işlemlerinin toplam miktarı 690,53 kilogram, hacmi yaklaşık 4,18 milyar TL olarak gerçekleşti.",
+      "KAPALIÇARŞI FİYATIYLA KARIŞTIRILMAMALI",
+      "Bu kapanış, Borsa İstanbul standart altın piyasasına aittir. Kuyumculardaki gram ve çeyrek altın satış fiyatları alış-satış farkları ve ürün özellikleri nedeniyle farklı olabilir."
+    ],
+    "sourceName": "Anadolu Ajansı / Konhaber (21 Aralık 2026)",
+    "sourceUrl": "https://www.konhaber.com/ekonomi/21_aralik_2026_altin_fiyatlari-2016301h",
+    "category": "ekonomi",
+    "dayKey": "2026-12-21",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-21T17:03:46Z",
+    "updatedAt": "2026-12-21T17:03:46Z",
+    "image": ""
   }
 ]
