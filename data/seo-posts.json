@@ -6509,5 +6509,48 @@
     "publishedAt": "2026-12-21T17:03:46Z",
     "updatedAt": "2026-12-21T17:03:46Z",
     "image": ""
+  },
+  {
+    "slug": "22-aralik-2026-bist-100-gun-ortasi",
+    "title": "BIST 100 gün ortasında geriledi: 22 Aralık borsa verileri",
+    "description": "Borsa İstanbul BIST 100 endeksi 22 Aralık 2026 gününün ilk yarısında yüzde 0,82 düşerek 11.006,98 puana indi.",
+    "body": [
+      "Borsa İstanbul’da 22 Aralık Salı günü ilk yarı satış ağırlıklı geçti. Anadolu Ajansının saat 13.26’da aktardığı verilere göre BIST 100 endeksi 11.006,98 puana geriledi.",
+      "BORSA İSTANBUL’DA GÜN ORTASI",
+      "Pazartesi günü 11.098 puandan kapanan gösterge endeks, salı günü ilk yarıda yüzde 0,82 değer kaybetti. Açıklanan seviye gün sonu kapanışı değil, seans içi veridir.",
+      "Küresel piyasalar ve ekonomik veri akışı günün kalan bölümünde izlenmeye devam edecek. Endeksin gün içindeki değişimi tüm hisselerin aynı yönde hareket ettiği anlamına gelmiyor."
+    ],
+    "sourceName": "Anadolu Ajansı / Canlı Gaste (22 Aralık 2026, 13.26)",
+    "sourceUrl": "https://www.canligaste.com/piyasalarda-gun-ortasi-22-aralik-2026/977428/",
+    "id": "22-aralik-2026-bist-100-gun-ortasi",
+    "category": "ekonomi",
+    "dayKey": "2026-12-22",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-22T11:01:04Z",
+    "updatedAt": "2026-12-22T11:01:04Z",
+    "image": ""
+  },
+  {
+    "slug": "22-aralik-2026-altin-dolar-faiz-piyasa",
+    "title": "Gram altın 6 bin TL altında: ABD verileri piyasaların gündeminde",
+    "description": "22 Aralık 2026 sabahında gram altın 5.954 TL seviyesini gördü. Dolar ve ABD tahvil faizleri altın piyasasında takip ediliyor.",
+    "body": [
+      "Ahlatcı Yatırım’ın 22 Aralık tarihli sabah bültenine göre gram altın önceki günkü 5.983 TL kapanışının ardından 5.954 TL seviyesine geriledi. Ons altın sabah işlemlerinde 3.598 doları gördü.",
+      "DOLAR VE FAİZ BEKLENTİLERİ",
+      "Bültende ABD tahvil getirilerinin yüksek seyri ve Fed’in faiz artışı beklentilerinin ons altın üzerinde baskı oluşturduğu değerlendirildi. Dolar kurundaki yükseliş ise gram altındaki kaybı sınırlayan bir unsur olarak gösterildi.",
+      "ABD VERİLERİ TAKİP EDİLECEK",
+      "Türkiye saatiyle 18.00’de ABD tüketici güveni verisinin açıklanması bekleniyor. Piyasaların bir diğer gündem maddesi ertesi gün beklenen PCE enflasyon verisi. Sabah bültenindeki fiyatlar anlık olup kuyumcu satış fiyatlarıyla farklılık gösterebilir."
+    ],
+    "sourceName": "Ahlatcı Yatırım (22 Aralık 2026)",
+    "sourceUrl": "https://www.ahlatciyatirim.com.tr/arastirma/gunluk-bultenler/36439/piyasalarda-bugun-22-aralik-2026",
+    "id": "22-aralik-2026-altin-dolar-faiz-piyasa",
+    "category": "ekonomi",
+    "dayKey": "2026-12-22",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-22T11:01:04Z",
+    "updatedAt": "2026-12-22T11:01:04Z",
+    "image": ""
   }
 ]
