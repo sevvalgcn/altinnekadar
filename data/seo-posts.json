@@ -6600,5 +6600,50 @@
     "publishedAt": "2026-12-24T11:01:39Z",
     "updatedAt": "2026-12-24T11:01:39Z",
     "image": ""
+  },
+  {
+    "slug": "24-aralik-2026-tcmb-altin-doviz-rezervleri",
+    "title": "TCMB rezervleri 143,26 milyar dolara geriledi: Altın rezervlerinde düşüş",
+    "description": "18 Aralık haftasında TCMB toplam rezervleri 1,041 milyar dolar azaldı. Altın ve döviz rezervlerinin güncel dağılımı belli oldu.",
+    "body": [
+      "Merkez Bankasının 24 Aralık 2026 tarihinde açıklanan haftalık istatistiklerine göre toplam rezervler 18 Aralık haftasında 143 milyar 260 milyon dolara indi. Önceki hafta toplam 144 milyar 301 milyon dolar seviyesindeydi.",
+      "ALTIN REZERVLERİ AZALDI",
+      "Altın rezervlerinin dolar cinsinden değeri 87 milyar 605 milyon dolardan 86 milyar 182 milyon dolara gerilerken brüt döviz rezervleri 57 milyar 78 milyon dolara yükseldi.",
+      "REZERVLER NEDEN ÖNEMLİ?",
+      "Rezervlerin bileşimi, döviz likiditesi ve dış finansman koşullarının izlenmesinde önem taşıyor. Altın rezervlerinin dolar cinsinden değerindeki değişim tek başına fiziki altın satışı anlamına gelmiyor; fiyat hareketleri de değerlemeyi etkileyebiliyor.",
+      "Ek kaynak: https://www.cnbce.com/veriler/yukselis-kisa-surdu-merkez-bankasi-rezervleri-yeniden-azaldi-h44772"
+    ],
+    "sourceName": "Anadolu Ajansı (24 Aralık 2026)",
+    "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-143-3-milyar-dolar-oldu/4169931",
+    "id": "24-aralik-2026-tcmb-altin-doviz-rezervleri",
+    "category": "ekonomi",
+    "dayKey": "2026-12-24",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-24T16:55:35Z",
+    "updatedAt": "2026-12-24T16:55:35Z",
+    "image": ""
+  },
+  {
+    "slug": "24-aralik-2026-bist-100-kapanis-bankacilik",
+    "title": "Borsa İstanbul günü yüzde 1,32 yükselişle kapattı: Bankacılık hisseleri öne çıktı",
+    "description": "BIST 100 endeksi 24 Aralık 2026 seansını 11.094,44 puandan tamamladı. Bankacılık endeksi yüzde 2,96 yükseldi.",
+    "body": [
+      "Borsa İstanbul'da 24 Aralık Perşembe günü BIST 100 endeksi 145,01 puanlık artışla 11.094,44 seviyesine ulaştı. Günlük işlem hacmi 91,7 milyar TL olarak gerçekleşti.",
+      "BANKACILIKTA GÜÇLÜ YÜKSELİŞ",
+      "Bankacılık endeksindeki artış yüzde 2,96, holding endeksindeki artış yüzde 1,58 oldu. Orman, kağıt ve basım sektörü yüzde 4,39 ile sektörler arasında en yüksek günlük getiriyi kaydetti.",
+      "KÜRESEL PİYASALARDA TATİL GÜNDEMİ",
+      "ABD ile Çin arasındaki ticaret ateşkesinin uzatılması küresel piyasalarda risk iştahını destekleyen gelişmeler arasında yer aldı. Noel tatili nedeniyle uluslararası piyasalarda işlem hacimlerinin azalması gündemde. Günlük endeks performansı gelecek seansların yönünü garanti etmiyor."
+    ],
+    "sourceName": "Anadolu Ajansı (24 Aralık 2026)",
+    "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4170212",
+    "id": "24-aralik-2026-bist-100-kapanis-bankacilik",
+    "category": "ekonomi",
+    "dayKey": "2026-12-24",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-24T16:55:35Z",
+    "updatedAt": "2026-12-24T16:55:35Z",
+    "image": ""
   }
 ]
