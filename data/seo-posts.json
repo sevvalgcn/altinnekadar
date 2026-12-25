@@ -6645,5 +6645,28 @@
     "publishedAt": "2026-12-24T16:55:35Z",
     "updatedAt": "2026-12-24T16:55:35Z",
     "image": ""
+  },
+  {
+    "id": "25-aralik-2026-vergi-oranlari-yatirim-fonlari-simsek",
+    "slug": "25-aralik-2026-vergi-oranlari-yatirim-fonlari-simsek",
+    "title": "2027 vergi oranları ve yatırım fonları: Şimşek'ten yeni açıklama",
+    "description": "Mehmet Şimşek genel vergi oranlarında artış planlanmadığını ve tasfiye kapsamındaki fonlarda ödemelerin süreceğini açıkladı.",
+    "body": [
+      "Hazine ve Maliye Bakanı Mehmet Şimşek, 24 Aralık 2026 akşamı yaptığı televizyon açıklamasında yeni yılın vergi politikası ve yatırım fonlarının tasfiye sürecine ilişkin bilgi verdi. Açıklamalar 25 Aralık tarihli piyasa bültenlerine de yansıdı.",
+      "2027 VERGİ ORANLARI",
+      "Bakan, gelir vergisi, kurumlar vergisi ve KDV genel oranlarında artış öngörülmediğini belirtti. Sabit tutarlı vergilerde ise enflasyon doğrultusunda güncelleme yapılabileceğini aktardı. Açıklama, tüm vergi tutarlarının değişmeden kalacağı anlamına gelmiyor; uygulamada yayımlanacak mevzuat esas alınacak.",
+      "YATIRIM FONLARINDA ÖDEME SÜRECİ",
+      "Şimşek, tasfiye kapsamındaki 131 fonla ilgili olarak 46 bin yatırımcıya yönelik ödemelerin devam edeceğini bildirdi. Ödemelerin aşamalı yürütülmesi ve geri kazanılan varlıkların nakde çevrilmesi planlanıyor. Yatırımcılar kendi fonlarına ilişkin resmi tasfiye duyurularını takip edebilir.",
+      "Ek kaynak: https://www.ahlatciyatirim.com.tr/arastirma/gunluk-bultenler/36476/gunluk-bulten-2026-12-25.pdf"
+    ],
+    "sourceName": "Bloomberg HT (24 Aralık 2026)",
+    "sourceUrl": "https://www.bloomberght.com/simsek-gelir-vergisi-kurumlar-vergisi-ve-kdv-de-artis-olmayacak-3798794",
+    "category": "ekonomi",
+    "dayKey": "2026-12-25",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-25T11:00:47Z",
+    "updatedAt": "2026-12-25T11:00:47Z",
+    "image": ""
   }
 ]
