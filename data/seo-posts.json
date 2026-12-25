@@ -6668,5 +6668,30 @@
     "publishedAt": "2026-12-25T11:00:47Z",
     "updatedAt": "2026-12-25T11:00:47Z",
     "image": ""
-  }
+  },
+{
+  "id": "25-aralik-2026-haftalik-yatirim-araclari-performansi",
+  "slug": "25-aralik-2026-haftalik-yatirim-araclari-performansi",
+  "title": "Haftanın yatırım tablosu: Altın, dolar, euro ve borsa kazandırdı",
+  "description": "21-25 Aralık 2026 haftasında gram altın yüzde 0,47, BIST 100 yüzde 0,58 yükseldi. Döviz ve yatırım fonlarının haftalık getirileri belli oldu.",
+  "body": [
+    "Yılın son tam işlem haftasında Türkiye'de başlıca yatırım araçları pozitif getiri kaydetti. Anadolu Ajansının 25 Aralık tarihli haftalık derlemesine göre borsa, gram altın ve döviz kurları önceki hafta kapanışının üzerinde kaldı.",
+    "ALTIN VE DÖVİZDE HAFTALIK GETİRİ",
+    "Kapalıçarşı'da külçe altının gram satış fiyatı yüzde 0,47 artarak 6.028 TL'ye ulaştı. Dolar haftalık yüzde 0,39, euro ise yüzde 0,54 değer kazandı. Bu oranlar haftalık karşılaştırmaya aittir; farklı piyasalardaki anlık alış ve satış fiyatları değişebilir.",
+    "BORSA VE FONLARDA SON DURUM",
+    "BIST 100 haftayı 11.073,51 puanda, yüzde 0,58 primle bitirdi. Yatırım fonlarının haftalık ortalama getirisi yüzde 0,50, emeklilik fonlarının getirisi yüzde 0,91 olarak bildirildi. Fonların bireysel performansı kategori ortalamasından farklı olabilir.",
+    "NOEL TATİLİ PİYASALARI ETKİLEDİ",
+    "Ahlatcı Yatırım'ın 25 Aralık bülteninde küresel piyasalardaki Noel tatili ve Fed faiz beklentileri altın açısından izlenen unsurlar arasında yer aldı. Haftalık getiriler geçmiş performansı gösterir; gelecekteki fiyat hareketlerini garanti etmez.",
+    "Ek kaynak: https://www.ahlatciyatirim.com.tr/arastirma/gunluk-bultenler/36476/gunluk-bulten-2026-12-25.pdf"
+  ],
+  "sourceName": "Anadolu Ajansı (25 Aralık 2026)",
+  "sourceUrl": "https://u.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4171202",
+  "category": "ekonomi",
+  "dayKey": "2026-12-25",
+  "status": "published",
+  "sourceType": "manual",
+  "publishedAt": "2026-12-25T17:01:26Z",
+  "updatedAt": "2026-12-25T17:01:26Z",
+  "image": ""
+}
 ]
