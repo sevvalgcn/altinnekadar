@@ -6669,53 +6669,76 @@
     "updatedAt": "2026-12-25T11:00:47Z",
     "image": ""
   },
-{
-  "id": "25-aralik-2026-haftalik-yatirim-araclari-performansi",
-  "slug": "25-aralik-2026-haftalik-yatirim-araclari-performansi",
-  "title": "Haftanın yatırım tablosu: Altın, dolar, euro ve borsa kazandırdı",
-  "description": "21-25 Aralık 2026 haftasında gram altın yüzde 0,47, BIST 100 yüzde 0,58 yükseldi. Döviz ve yatırım fonlarının haftalık getirileri belli oldu.",
-  "body": [
-    "Yılın son tam işlem haftasında Türkiye'de başlıca yatırım araçları pozitif getiri kaydetti. Anadolu Ajansının 25 Aralık tarihli haftalık derlemesine göre borsa, gram altın ve döviz kurları önceki hafta kapanışının üzerinde kaldı.",
-    "ALTIN VE DÖVİZDE HAFTALIK GETİRİ",
-    "Kapalıçarşı'da külçe altının gram satış fiyatı yüzde 0,47 artarak 6.028 TL'ye ulaştı. Dolar haftalık yüzde 0,39, euro ise yüzde 0,54 değer kazandı. Bu oranlar haftalık karşılaştırmaya aittir; farklı piyasalardaki anlık alış ve satış fiyatları değişebilir.",
-    "BORSA VE FONLARDA SON DURUM",
-    "BIST 100 haftayı 11.073,51 puanda, yüzde 0,58 primle bitirdi. Yatırım fonlarının haftalık ortalama getirisi yüzde 0,50, emeklilik fonlarının getirisi yüzde 0,91 olarak bildirildi. Fonların bireysel performansı kategori ortalamasından farklı olabilir.",
-    "NOEL TATİLİ PİYASALARI ETKİLEDİ",
-    "Ahlatcı Yatırım'ın 25 Aralık bülteninde küresel piyasalardaki Noel tatili ve Fed faiz beklentileri altın açısından izlenen unsurlar arasında yer aldı. Haftalık getiriler geçmiş performansı gösterir; gelecekteki fiyat hareketlerini garanti etmez.",
-    "Ek kaynak: https://www.ahlatciyatirim.com.tr/arastirma/gunluk-bultenler/36476/gunluk-bulten-2026-12-25.pdf"
-  ],
-  "sourceName": "Anadolu Ajansı (25 Aralık 2026)",
-  "sourceUrl": "https://u.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4171202",
-  "category": "ekonomi",
-  "dayKey": "2026-12-25",
-  "status": "published",
-  "sourceType": "manual",
-  "publishedAt": "2026-12-25T17:01:26Z",
-  "updatedAt": "2026-12-25T17:01:26Z",
-  "image": ""
-},
-{
-  "id": "26-aralik-2026-fed-tutanaklari-ekonomi-takvimi",
-  "slug": "26-aralik-2026-fed-tutanaklari-ekonomi-takvimi",
-  "title": "Altın ve döviz yatırımcısının gündemi: 30 Aralık’ta Fed tutanakları bekleniyor",
-  "description": "28-31 Aralık 2026 ekonomi takviminde Fed tutanakları, Türkiye işsizlik ve dış ticaret verileri öne çıkıyor.",
-  "body": [
-    "Anadolu Ajansının 26 Aralık tarihli değerlendirmesine göre yılın son haftasında yatırımcılar 30 Aralık Çarşamba günü açıklanması beklenen Fed toplantı tutanaklarını izleyecek.",
-    "FAİZ BEKLENTİLERİ ALTIN İÇİN ÖNEMLİ",
-    "ABD para politikasına ilişkin mesajlar dolar ve tahvil getirileri üzerinden ons altını etkileyebilir. Tutanaklar yeni bir faiz kararı değil, önceki toplantının değerlendirmeleridir.",
-    "TÜRKİYE EKONOMİ TAKVİMİ",
-    "28 Aralık Pazartesi ekonomik güven endeksi, 30 Aralık Çarşamba işsizlik oranı, 31 Aralık Perşembe dış ticaret dengesi ve haftalık para-banka istatistikleri bekleniyor.",
-    "YILBAŞI HAFTASINDA İŞLEM HACMİ",
-    "Tatil nedeniyle düşük işlem hacmi fiyat dalgalanmalarını artırabilir. Gram altın açısından ons fiyatı, dolar kuru ve fiziki piyasadaki alış-satış farkları önem taşıyor."
-  ],
-  "sourceName": "Anadolu Ajansı (26 Aralık 2026)",
-  "sourceUrl": "https://m.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gelecek-hafta-abd-merkez-bankasinin-toplanti-tutanaklari-takip-edilecek/4171560",
-  "category": "ekonomi",
-  "dayKey": "2026-12-26",
-  "status": "published",
-  "sourceType": "manual",
-  "publishedAt": "2026-12-26T10:59:35Z",
-  "updatedAt": "2026-12-26T10:59:35Z",
-  "image": ""
-}
+  {
+    "id": "25-aralik-2026-haftalik-yatirim-araclari-performansi",
+    "slug": "25-aralik-2026-haftalik-yatirim-araclari-performansi",
+    "title": "Haftanın yatırım tablosu: Altın, dolar, euro ve borsa kazandırdı",
+    "description": "21-25 Aralık 2026 haftasında gram altın yüzde 0,47, BIST 100 yüzde 0,58 yükseldi. Döviz ve yatırım fonlarının haftalık getirileri belli oldu.",
+    "body": [
+      "Yılın son tam işlem haftasında Türkiye'de başlıca yatırım araçları pozitif getiri kaydetti. Anadolu Ajansının 25 Aralık tarihli haftalık derlemesine göre borsa, gram altın ve döviz kurları önceki hafta kapanışının üzerinde kaldı.",
+      "ALTIN VE DÖVİZDE HAFTALIK GETİRİ",
+      "Kapalıçarşı'da külçe altının gram satış fiyatı yüzde 0,47 artarak 6.028 TL'ye ulaştı. Dolar haftalık yüzde 0,39, euro ise yüzde 0,54 değer kazandı. Bu oranlar haftalık karşılaştırmaya aittir; farklı piyasalardaki anlık alış ve satış fiyatları değişebilir.",
+      "BORSA VE FONLARDA SON DURUM",
+      "BIST 100 haftayı 11.073,51 puanda, yüzde 0,58 primle bitirdi. Yatırım fonlarının haftalık ortalama getirisi yüzde 0,50, emeklilik fonlarının getirisi yüzde 0,91 olarak bildirildi. Fonların bireysel performansı kategori ortalamasından farklı olabilir.",
+      "NOEL TATİLİ PİYASALARI ETKİLEDİ",
+      "Ahlatcı Yatırım'ın 25 Aralık bülteninde küresel piyasalardaki Noel tatili ve Fed faiz beklentileri altın açısından izlenen unsurlar arasında yer aldı. Haftalık getiriler geçmiş performansı gösterir; gelecekteki fiyat hareketlerini garanti etmez.",
+      "Ek kaynak: https://www.ahlatciyatirim.com.tr/arastirma/gunluk-bultenler/36476/gunluk-bulten-2026-12-25.pdf"
+    ],
+    "sourceName": "Anadolu Ajansı (25 Aralık 2026)",
+    "sourceUrl": "https://u.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4171202",
+    "category": "ekonomi",
+    "dayKey": "2026-12-25",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-25T17:01:26Z",
+    "updatedAt": "2026-12-25T17:01:26Z",
+    "image": ""
+  },
+  {
+    "id": "26-aralik-2026-fed-tutanaklari-ekonomi-takvimi",
+    "slug": "26-aralik-2026-fed-tutanaklari-ekonomi-takvimi",
+    "title": "Altın ve döviz yatırımcısının gündemi: 30 Aralık’ta Fed tutanakları bekleniyor",
+    "description": "28-31 Aralık 2026 ekonomi takviminde Fed tutanakları, Türkiye işsizlik ve dış ticaret verileri öne çıkıyor.",
+    "body": [
+      "Anadolu Ajansının 26 Aralık tarihli değerlendirmesine göre yılın son haftasında yatırımcılar 30 Aralık Çarşamba günü açıklanması beklenen Fed toplantı tutanaklarını izleyecek.",
+      "FAİZ BEKLENTİLERİ ALTIN İÇİN ÖNEMLİ",
+      "ABD para politikasına ilişkin mesajlar dolar ve tahvil getirileri üzerinden ons altını etkileyebilir. Tutanaklar yeni bir faiz kararı değil, önceki toplantının değerlendirmeleridir.",
+      "TÜRKİYE EKONOMİ TAKVİMİ",
+      "28 Aralık Pazartesi ekonomik güven endeksi, 30 Aralık Çarşamba işsizlik oranı, 31 Aralık Perşembe dış ticaret dengesi ve haftalık para-banka istatistikleri bekleniyor.",
+      "YILBAŞI HAFTASINDA İŞLEM HACMİ",
+      "Tatil nedeniyle düşük işlem hacmi fiyat dalgalanmalarını artırabilir. Gram altın açısından ons fiyatı, dolar kuru ve fiziki piyasadaki alış-satış farkları önem taşıyor."
+    ],
+    "sourceName": "Anadolu Ajansı (26 Aralık 2026)",
+    "sourceUrl": "https://m.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gelecek-hafta-abd-merkez-bankasinin-toplanti-tutanaklari-takip-edilecek/4171560",
+    "category": "ekonomi",
+    "dayKey": "2026-12-26",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-26T10:59:35Z",
+    "updatedAt": "2026-12-26T10:59:35Z",
+    "image": ""
+  },
+  {
+    "id": "27-aralik-2026-turkiye-altin-uretimi-2027",
+    "slug": "27-aralik-2026-turkiye-altin-uretimi-2027",
+    "title": "Türkiye’nin 2027 altın üretimi beklentisi: 35-40 ton senaryosu",
+    "description": "Türkiye Madenciler Derneği yönetim kurulu üyesi Fatih Soydemir, 2027 altın üretiminin hangi koşullarda 40 tona yaklaşabileceğini açıkladı.",
+    "body": [
+      "Türkiye'nin yerli altın arzına ilişkin yeni yıl beklentileri gündeme geldi. Anadolu Ajansının 27 Aralık 2026 tarihli haberinde sektör temsilcisi Fatih Soydemir, üretim artışının projelerin ilerlemesine bağlı olduğunu belirtti.",
+      "2027 ALTIN ÜRETİMİ BEKLENTİSİ",
+      "Soydemir'in değerlendirmesine göre izinler ve işletme koşulları uygun olursa üretim 35 tona ulaşabilir. Daha elverişli koşullarda 40 tona yakın bir miktar mümkün görülüyor. Bunlar kesinleşmiş üretim rakamları değil, koşullu tahminler.",
+      "YERLİ ÜRETİM VE ALTIN PİYASASI",
+      "Madencilik kapasitesinin genişlemesi yerli arz açısından önem taşıyor. Ancak gram altının fiyatı yalnızca Türkiye'deki üretime bağlı değil; uluslararası ons fiyatı ve dolar/TL kuru da belirleyici unsurlar.",
+      "Ek kaynak: https://www.bloomberght.com/turkiye-nin-altin-uretiminde-yillik-40-tonluk-beklenti-3798996"
+    ],
+    "sourceName": "Anadolu Ajansı (27 Aralık 2026)",
+    "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-altin-uretimi-2027de-40-tona-yaklasabilir/4172252",
+    "category": "ekonomi",
+    "dayKey": "2026-12-27",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-27T17:03:41Z",
+    "updatedAt": "2026-12-27T17:03:41Z",
+    "image": ""
+  }
 ]
