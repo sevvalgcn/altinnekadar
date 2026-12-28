@@ -6790,5 +6790,28 @@
     "publishedAt": "2026-12-28T10:57:45Z",
     "updatedAt": "2026-12-28T10:57:45Z",
     "image": ""
+  },
+  {
+    "id": "28-aralik-2026-borsa-istanbul-kapanis",
+    "slug": "28-aralik-2026-borsa-istanbul-kapanis",
+    "title": "Borsa İstanbul günü düşüşle kapattı: 28 Aralık 2026 piyasa kapanışı",
+    "description": "BIST 100 endeksi 28 Aralık günü yüzde 0,27 gerileyerek 11.043,34 puandan kapandı. Altın ve dövizde akşam görünümü.",
+    "body": [
+      "Borsa İstanbul’da yılın son işlem haftasının ilk seansı kayıpla sona erdi. BIST 100 endeksi 28 Aralık Pazartesi günü yüzde 0,27 düşerek 11.043,34 puana indi. Gün içinde 10.980,18 ile 11.154,16 puan arasında hareket eden endeks, öğle saatlerindeki kazanımlarını koruyamadı.",
+      "ALTIN VE DÖVİZDE AKŞAM TABLOSU",
+      "Bloomberg HT’nin saat 18.30 tarihli piyasa özetinde Kapalıçarşı gram altın fiyatı 5.969,48 TL olarak bildirildi. Dolar/TL satış kotasyonu 51,6542, euro/TL ise 55,2070 seviyesindeydi. Fiyatlar gün içi referans değerler olup işlem yapılan kuruma göre değişebilir.",
+      "FAİZ GÜNDEMİNDE FED TUTANAKLARI",
+      "Yılın son haftasında yatırımcıların izleyeceği başlıklardan biri ABD Merkez Bankasının toplantı tutanakları. Para politikasına ilişkin beklentiler, döviz ve değerli metal piyasalarında dalgalanmaya neden olabilir. Tutanaklar yeni bir faiz kararı anlamına gelmiyor.",
+      "Ek kaynak: https://www.canligaste.com/bist-100-gunu-yuzde-0-27-dususle-tamamladi/981534/"
+    ],
+    "sourceName": "Bloomberg HT (28 Aralık 2026, 18.30)",
+    "sourceUrl": "https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088",
+    "category": "ekonomi",
+    "dayKey": "2026-12-28",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-28T17:01:36Z",
+    "updatedAt": "2026-12-28T17:01:36Z",
+    "image": ""
   }
 ]
