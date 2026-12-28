@@ -6765,5 +6765,30 @@
     "publishedAt": "2026-12-28T05:55:16Z",
     "updatedAt": "2026-12-28T05:55:16Z",
     "image": ""
+  },
+  {
+    "id": "28-aralik-2026-ekonomik-guven-endeksi-959",
+    "slug": "28-aralik-2026-ekonomik-guven-endeksi-959",
+    "title": "Ekonomik güven endeksi aralıkta 95,9’a geriledi: 2026 yıl sonu tablosu",
+    "description": "TÜİK’in 28 Aralık 2026 verilerine göre ekonomik güven endeksi yüzde 2,6 geriledi. Tüketici, imalat ve perakende güveninde düşüş yaşandı.",
+    "body": [
+      "Türkiye İstatistik Kurumu (TÜİK), 28 Aralık 2026 tarihinde yılın son ekonomik güven endeksi verilerini yayımladı. Kasımda 98,4 olan gösterge, aralıkta yüzde 2,6 azalarak 95,9 seviyesine indi.",
+      "İMALAT VE PERAKENDEDE GÜVEN ZAYIFLADI",
+      "Aylık bazda imalat sanayisini temsil eden reel kesim göstergesi yüzde 3,8 düşüşle 97,5 oldu. Perakende ticarette yüzde 4,8 gerilemeyle 108,2, tüketici güveninde ise yüzde 1,4 düşüşle 85,6 kaydedildi.",
+      "HİZMET VE İNŞAATTA SINIRLI ARTIŞ",
+      "Hizmet ve inşaat göstergeleri ayrı ayrı yüzde 0,5 yükseldi; sırasıyla 110,5 ve 80,6 seviyelerine ulaştı. Böylece sektörlerin güven görünümü birbirinden ayrıştı.",
+      "YATIRIMCILAR İÇİN VERİ NE ANLAMA GELİYOR?",
+      "Ekonomik güven endeksinde 100 seviyesi iyimserlik ile kötümserlik arasındaki eşiktir. Aralık verisi genel beklentilerin bu eşiğin altında kaldığını gösteriyor. Gösterge tek başına faiz, döviz veya altın fiyatlarının gelecekteki yönünü belirlemez; yatırımcılar enflasyon, para politikası ve büyüme verilerini de birlikte izler.",
+      "Ek kaynak: https://www.bloomberght.com/ekonomik-guven-2-yilin-en-dusuk-seviyesinde-3799019"
+    ],
+    "sourceName": "TÜİK (28 Aralık 2026)",
+    "sourceUrl": "https://www.tuik.gov.tr/Home/HaberBultenleriPartial",
+    "category": "ekonomi",
+    "dayKey": "2026-12-28",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-28T10:57:45Z",
+    "updatedAt": "2026-12-28T10:57:45Z",
+    "image": ""
   }
 ]
