@@ -6836,5 +6836,53 @@
     "publishedAt": "2026-12-29T06:03:23Z",
     "updatedAt": "2026-12-29T06:03:23Z",
     "image": ""
+  },
+  {
+    "id": "29-aralik-2026-bist-100-yukselis",
+    "slug": "29-aralik-2026-bist-100-yukselis",
+    "title": "BIST 100 yüzde 3,92 yükseldi: Altın gerilerken borsa hız kazandı",
+    "description": "29 Aralık 2026 piyasa kapanışında BIST 100 11.475,92 puana ulaştı. Gram altın ve dövizde akşam görünümü.",
+    "body": [
+      "Borsa İstanbul yılın son haftasının ikinci işlem gününde güçlü bir yükseliş kaydetti. BIST 100, salı seansını 11.475,92 puanda bitirdi. Günlük artış yüzde 3,92, işlem hacmi 138,3 milyar TL olarak gerçekleşti.",
+      "SEKTÖRLERDE SON DURUM",
+      "Anadolu Ajansının kapanış haberine göre turizm endeksi yüzde 5,66 yükselirken bankacılık endeksi yüzde 2,84 değer kazandı. BIST 100'ün yılbaşından bu yana getirisi pozitif bölgeye geçti.",
+      "ALTIN VE DÖVİZDE AKŞAM GÖRÜNÜMÜ",
+      "Bloomberg HT'nin 18.30 tarihli verilerinde Kapalıçarşı gram altın fiyatı 5.940,94 TL, dolar kuru ise 51,68 TL olarak yer aldı. Sabah 6 bin lira çevresinde seyreden gram altında günün ilerleyen saatlerinde geri çekilme görüldü. Kotasyonlar piyasa ve işlem saatine göre farklılaşabilir.",
+      "YARIN HANGİ VERİLER İZLENECEK?",
+      "30 Aralık gündeminde yurt içi işsizlik verileri ve Fed toplantı tutanakları bulunuyor. Tutanaklar yeni bir faiz kararı değil, önceki toplantının değerlendirmelerini içeriyor.",
+      "Ek kaynak: https://www.bloomberght.com/piyasa-ozeti-29-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799171"
+    ],
+    "sourceName": "Anadolu Ajansı (29 Aralık 2026)",
+    "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891",
+    "category": "ekonomi",
+    "dayKey": "2026-12-29",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-29T16:58:04Z",
+    "updatedAt": "2026-12-29T16:58:04Z",
+    "image": ""
+  },
+  {
+    "id": "29-aralik-2026-bankacilik-kari-kasim",
+    "slug": "29-aralik-2026-bankacilik-kari-kasim",
+    "title": "Bankacılık sektörünün 11 aylık net kârı 963 milyar TL’ye yaklaştı",
+    "description": "BDDK kasım 2026 verilerine göre bankaların aylık net kârı 104,6 milyar TL oldu. Krediler ve mevduatta son durum.",
+    "body": [
+      "Bankacılık sektörünün kasım ayına ilişkin mali göstergeleri 29 Aralık 2026 tarihinde ekonomi gündemine yansıdı. BDDK verilerini aktaran CNBC-e'ye göre sektörün aylık net kârı ekimdeki 77,4 milyar TL düzeyinden kasımda 104,6 milyar TL'ye çıktı. Ocak-kasım toplamı yaklaşık 963 milyar TL oldu.",
+      "KREDİ VE MEVDUAT HACMİ",
+      "Kasım sonunda sektörün aktifleri yaklaşık 57,9 trilyon TL, kredileri 29,7 trilyon TL ve mevduatı 32,9 trilyon TL seviyesinde gerçekleşti.",
+      "KREDİ RİSKİ DE TAKİP EDİLİYOR",
+      "Takipteki kredilerin oranı ekimde yüzde 3,24 iken kasımda yüzde 3,35 oldu. Kârlılık verileri değerlendirilirken kredi kalitesi ve sermaye yeterliliği gibi göstergelerin de dikkate alınması gerekiyor. Sektör toplamı tek tek bankaların performansını veya gelecekteki hisse getirilerini göstermez.",
+      "Ek kaynak: https://www.bloomberght.com/bankacilik-sektorunun-11-aylik-kri-963-milyar-tlye-ulasti-3799149"
+    ],
+    "sourceName": "CNBC-e / BDDK verileri (29 Aralık 2026, 14.07)",
+    "sourceUrl": "https://www.cnbce.com/veriler/bankacilik-sektorunun-net-kari-kasim-ayinda-hizli-artti-h45052",
+    "category": "ekonomi",
+    "dayKey": "2026-12-29",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-29T16:58:04Z",
+    "updatedAt": "2026-12-29T16:58:04Z",
+    "image": ""
   }
 ]
