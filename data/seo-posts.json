@@ -6955,5 +6955,29 @@
     "publishedAt": "2026-12-30T10:56:28Z",
     "updatedAt": "2026-12-30T10:56:28Z",
     "image": ""
+  },
+  {
+    "slug": "2026-12-30-borsa-istanbul-yilbasi-takas-takvimi",
+    "title": "Borsa İstanbul yılbaşı takas takvimi: Satış parası ne zaman hesaba geçecek?",
+    "description": "Borsa İstanbul’da 30 ve 31 Aralık 2026 işlemlerinin takas tarihleri yılbaşı tatili nedeniyle değişti. İşte 4 ve 5 Ocak 2027 takvimi.",
+    "body": [
+      "Borsa İstanbul yatırımcılarının yıl sonu nakit planlamasını ilgilendiren takas takvimi belli oldu. 1 Ocak 2027 Cuma günü resmi tatil nedeniyle pay piyasasında seans düzenlenmeyecek.",
+      "30 VE 31 ARALIK İŞLEMLERİNİN TAKAS TARİHLERİ",
+      "30 Aralık Çarşamba günü yapılan pay işlemleri 4 Ocak 2027 Pazartesi, 31 Aralık Perşembe günkü işlemler ise 5 Ocak Salı günü takasa konu olacak. 31 Aralık günü normal seans uygulanacak.",
+      "VİOP TAKVİMİ DE DEĞİŞİYOR",
+      "Vadeli İşlem ve Opsiyon Piyasası’nda 1 Ocak günü takas veya fiziki teslimat yapılmayacak. 31 Aralık vade sonuna ilişkin T+2 fiziki teslimatlar 5 Ocak tarihinde gerçekleşecek.",
+      "Takas tarihi, işlemin nakit ve menkul kıymet yükümlülüklerinin tamamlanacağı günü ifade ediyor. Satış bedelinin çekilebilir hale gelmesi konusunda yatırımcıların aracı kurumlarının uygulamalarını da kontrol etmesi gerekiyor.",
+      "Ek kaynak: https://www.fibayatirim.com.tr/destek/resmi-duyurular/yilbasi-tatili-takas-gunleri"
+    ],
+    "sourceName": "Anadolu Ajansı / Fiba Yatırım",
+    "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/borsada-bugunku-islemlerin-takasi-4-ocak-pazartesi-gunu-gerceklesecek/4175373",
+    "id": "2026-12-30-borsa-istanbul-yilbasi-takas-takvimi",
+    "category": "ekonomi",
+    "dayKey": "2026-12-30",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-30T17:00:15Z",
+    "updatedAt": "2026-12-30T17:00:15Z",
+    "image": ""
   }
 ]
