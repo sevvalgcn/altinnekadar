@@ -6907,5 +6907,53 @@
     "publishedAt": "2026-12-30T05:57:53Z",
     "updatedAt": "2026-12-30T05:57:53Z",
     "image": ""
+  },
+  {
+    "slug": "30-aralik-2026-kasim-issizlik-orani",
+    "title": "Kasım 2026 işsizlik oranı yüzde 9,3’e yükseldi",
+    "description": "TÜİK kasım işgücü verilerini açıkladı. İşsiz sayısı 3 milyon 352 bine, genç işsizlik oranı yüzde 18,1’e çıktı.",
+    "body": [
+      "Türkiye İstatistik Kurumunun 30 Aralık 2026 tarihinde açıkladığı kasım işgücü istatistikleri, işgücü piyasasında zayıflamaya işaret etti. Mevsim etkilerinden arındırılmış işsizlik oranı ekime göre 0,9 puan yükseldi.",
+      "İŞSİZ SAYISI ARTTI",
+      "İşsiz sayısı aylık 361 bin kişilik artışla 3 milyon 352 bine ulaştı. Kadınlarda işsizlik yüzde 13,2, erkeklerde yüzde 7,3 olarak hesaplandı.",
+      "GENÇ İŞSİZLİĞİ YÜZDE 18,1",
+      "15-24 yaş grubunda işsizlik oranı aylık 3 puan arttı. TÜİK geçmiş aylara ilişkin verileri de revize etti; ekim oranı güncel seride yüzde 8,4 olarak yer alıyor.",
+      "İşgücü göstergeleri iç talep ve ekonomik faaliyet açısından takip ediliyor. Tek bir aylık veri, faiz kararının yönünü tek başına belirlemiyor.",
+      "Ek kaynak: https://www.aa.com.tr/tr/ekonomi/issizlik-rakamlari-aciklandi/4175338"
+    ],
+    "sourceName": "TÜİK / Anadolu Ajansı (30 Aralık 2026)",
+    "sourceUrl": "https://www.tuik.gov.tr/Home/HaberBultenleriPartial",
+    "id": "30-aralik-2026-kasim-issizlik-orani",
+    "category": "ekonomi",
+    "dayKey": "2026-12-30",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-30T10:56:28Z",
+    "updatedAt": "2026-12-30T10:56:28Z",
+    "image": ""
+  },
+  {
+    "slug": "30-aralik-2026-kasim-hizmet-uretici-fiyatlari",
+    "title": "Hizmet üretici fiyatları kasımda yıllık yüzde 35,11 arttı",
+    "description": "Kasım 2026 H-ÜFE verileri açıklandı. Hizmet üretici fiyatları aylık yüzde 0,18 gerilerken yıllık artış yüzde 35,11 oldu.",
+    "body": [
+      "TÜİK’in 30 Aralık 2026 tarihli açıklamasında hizmet üretici fiyatlarının kasımda önceki aya göre sınırlı düşüş gösterdiği bildirildi. Yıllık değişim ise yüzde 35,11 olarak kaydedildi.",
+      "ULAŞTIRMA MALİYETLERİ ÖNE ÇIKTI",
+      "Ulaştırma ve depolama hizmetlerinde yıllık fiyat artışı yüzde 43,95 oldu. Gayrimenkul hizmetlerinde ise aylık yüzde 7,40 düşüş görüldü.",
+      "YIL BAŞINDAN BU YANA ARTIŞ",
+      "Endeks aralık 2025’e göre yüzde 34,07 yükseldi. On iki aylık ortalama değişim yüzde 34,32 olarak hesaplandı.",
+      "H-ÜFE hizmet üreticilerinin fiyat hareketlerini ölçüyor; tüketici enflasyonuyla aynı gösterge değil. Veriler hizmet sektöründeki maliyet ve fiyatlama eğilimlerinin değerlendirilmesine yardımcı oluyor.",
+      "Ek kaynaklar: https://www.cumhuriyet.com.tr/ekonomi/tuik-kasim-2026-h-ufe-yi-acikladi-hizmet-fiyatlari-yillik-yuzde-35-11-artti-2569204 ; https://www.afyonstarhaber.com/tuik-h-ufe-yillik-yuzde-35-11-artti/417976/"
+    ],
+    "sourceName": "TÜİK (30 Aralık 2026)",
+    "sourceUrl": "https://www.tuik.gov.tr/Home/HaberBultenleriPartial",
+    "id": "30-aralik-2026-kasim-hizmet-uretici-fiyatlari",
+    "category": "ekonomi",
+    "dayKey": "2026-12-30",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-30T10:56:28Z",
+    "updatedAt": "2026-12-30T10:56:28Z",
+    "image": ""
   }
 ]
