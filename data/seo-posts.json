@@ -6979,5 +6979,29 @@
     "publishedAt": "2026-12-30T17:00:15Z",
     "updatedAt": "2026-12-30T17:00:15Z",
     "image": ""
+  },
+  {
+    "id": "2026-12-31-fed-tutanaklari-altin-doviz",
+    "slug": "2026-12-31-fed-tutanaklari-altin-doviz",
+    "title": "Fed tutanakları açıklandı: 2027 faiz beklentileri ve altın fiyatlarında son durum",
+    "description": "Fed’in 30 Aralık 2026’da yayımladığı tutanaklar yeni faiz artışlarına işaret etti. Yılın son gününde gram altın ve döviz piyasalarında son durum.",
+    "body": [
+      "ABD Merkez Bankasının 8-9 Aralık toplantısına ait tutanaklar 30 Aralık 2026 akşamı yayımlandı. Bloomberg HT ve Reuters haberlerine göre katılımcıların büyük bölümü 2027’de ek parasal sıkılaşmanın uygun olabileceğini değerlendirdi.",
+      "FAİZ BEKLENTİLERİ DOLARI DESTEKLİYOR",
+      "Aralık toplantısında politika faizi 25 baz puan artırılarak yüzde 4-4,25 aralığına çıkarılmıştı. Enflasyonun hedefe dönüşünde ilerlemenin yavaşlaması yeni artış ihtimalini gündemde tutuyor. Tutanaklar kesinleşmiş bir 2027 faiz kararı anlamına gelmiyor.",
+      "ALTIN YILIN SON GÜNÜNDE TOPARLANDI",
+      "Ekonomim’in 31 Aralık saat 07.15 tarihli haberinde gram altın satış fiyatı 5.945,67 TL, çeyrek altın 9.854 TL, yarım altın 19.696 TL ve ons altın 3.577,95 dolar olarak bildirildi. Bunlar sabah referans fiyatlarıdır; gün içinde değişebilir.",
+      "Reuters verilerine göre dolar endeksi 30 Aralık’ta 106,92 seviyesine yükseldi. Yüksek faiz beklentileri faiz getirisi olmayan altın üzerinde baskı oluşturabilir. Yıllık altın performansı ise son işlem günü tamamlanmadan kesinleşmiş değil.",
+      "Ek kaynaklar: https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/ ; https://www.ekonomim.com/finans/haberler/altin/altinda-13-yilin-en-sert-kaybi-iste-31-aralik-2026-ceyrek-gram-ve-yarim-altin-satis-fiyatlari-haberi-940811"
+    ],
+    "sourceName": "Bloomberg HT / Reuters / Ekonomim",
+    "sourceUrl": "https://www.bloomberght.com/fed-tutanaklari-3799276",
+    "category": "ekonomi",
+    "dayKey": "2026-12-31",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-31T05:55:25Z",
+    "updatedAt": "2026-12-31T05:55:25Z",
+    "image": ""
   }
 ]
