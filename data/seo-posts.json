@@ -7004,29 +7004,52 @@
     "updatedAt": "2026-12-31T05:55:25Z",
     "image": ""
   },
-{
-  "id": "2026-12-31-kasim-dis-ticaret-acigi",
-  "slug": "2026-12-31-kasim-dis-ticaret-acigi",
-  "title": "Kasım 2026 dış ticaret açığı 10,4 milyar dolara yükseldi",
-  "description": "TÜİK kasım 2026 dış ticaret verilerini açıkladı. Açık yıllık yüzde 30,1 büyürken enerji ve altın hariç denge 1,98 milyar dolar açık verdi.",
-  "body": [
-    "Türkiye'nin kasım ayı dış ticaret tablosu 31 Aralık 2026 tarihinde açıklandı. TÜİK ve Ticaret Bakanlığının geçici verilerine göre ithalatın ihracattan daha hızlı büyümesi dış ticaret açığını artırdı.",
-    "İTHALAT ARTIŞI İHRACATI GERİDE BIRAKTI",
-    "Kasımda ihracat 24,565 milyar dolar, ithalat 34,986 milyar dolar oldu. Geçen yılın aynı ayına göre artışlar sırasıyla yüzde 9,1 ve yüzde 14,6 olarak gerçekleşti. Aylık dış ticaret açığı 10,421 milyar dolara ulaşırken ihracatın ithalatı karşılama oranı yüzde 70,2'ye indi.",
-    "ALTIN VE ENERJİ HARİÇ DENGE",
-    "Enerji ürünleri ve parasal olmayan altın dışarıda bırakıldığında kasım ayındaki açık 1,98 milyar dolar olarak hesaplandı. Bu kapsamda ihracatın ithalatı karşılama oranı yüzde 92 oldu.",
-    "11 AYLIK AÇIK 88 MİLYAR DOLARI AŞTI",
-    "Ocak-kasım döneminde dış ticaret açığı 88,136 milyar dolara ulaştı. Dış ticaret verileri döviz talebi ve dış finansman ihtiyacını değerlendiren yatırımcılar için önemli göstergeler arasında yer alıyor. Ancak kur hareketleri yalnızca dış ticaret verilerine bağlı değil.",
-    "Ek kaynak: https://www.dunya.com/ekonomik-veriler/ihracat-artti-ithalat-hizlandi-dis-ticaret-aciginda-yuzde-301lik-artis-haberi-852730"
-  ],
-  "sourceName": "Anadolu Ajansı / Dünya",
-  "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-ihracati-kasimda-yuzde-9-1-ithalati-yuzde-14-6-artti/4176499",
-  "category": "ekonomi",
-  "dayKey": "2026-12-31",
-  "status": "published",
-  "sourceType": "manual",
-  "publishedAt": "2026-12-31T11:04:47Z",
-  "updatedAt": "2026-12-31T11:04:47Z",
-  "image": ""
-}
+  {
+    "id": "2026-12-31-kasim-dis-ticaret-acigi",
+    "slug": "2026-12-31-kasim-dis-ticaret-acigi",
+    "title": "Kasım 2026 dış ticaret açığı 10,4 milyar dolara yükseldi",
+    "description": "TÜİK kasım 2026 dış ticaret verilerini açıkladı. Açık yıllık yüzde 30,1 büyürken enerji ve altın hariç denge 1,98 milyar dolar açık verdi.",
+    "body": [
+      "Türkiye'nin kasım ayı dış ticaret tablosu 31 Aralık 2026 tarihinde açıklandı. TÜİK ve Ticaret Bakanlığının geçici verilerine göre ithalatın ihracattan daha hızlı büyümesi dış ticaret açığını artırdı.",
+      "İTHALAT ARTIŞI İHRACATI GERİDE BIRAKTI",
+      "Kasımda ihracat 24,565 milyar dolar, ithalat 34,986 milyar dolar oldu. Geçen yılın aynı ayına göre artışlar sırasıyla yüzde 9,1 ve yüzde 14,6 olarak gerçekleşti. Aylık dış ticaret açığı 10,421 milyar dolara ulaşırken ihracatın ithalatı karşılama oranı yüzde 70,2'ye indi.",
+      "ALTIN VE ENERJİ HARİÇ DENGE",
+      "Enerji ürünleri ve parasal olmayan altın dışarıda bırakıldığında kasım ayındaki açık 1,98 milyar dolar olarak hesaplandı. Bu kapsamda ihracatın ithalatı karşılama oranı yüzde 92 oldu.",
+      "11 AYLIK AÇIK 88 MİLYAR DOLARI AŞTI",
+      "Ocak-kasım döneminde dış ticaret açığı 88,136 milyar dolara ulaştı. Dış ticaret verileri döviz talebi ve dış finansman ihtiyacını değerlendiren yatırımcılar için önemli göstergeler arasında yer alıyor. Ancak kur hareketleri yalnızca dış ticaret verilerine bağlı değil.",
+      "Ek kaynak: https://www.dunya.com/ekonomik-veriler/ihracat-artti-ithalat-hizlandi-dis-ticaret-aciginda-yuzde-301lik-artis-haberi-852730"
+    ],
+    "sourceName": "Anadolu Ajansı / Dünya",
+    "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-ihracati-kasimda-yuzde-9-1-ithalati-yuzde-14-6-artti/4176499",
+    "category": "ekonomi",
+    "dayKey": "2026-12-31",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-31T11:04:47Z",
+    "updatedAt": "2026-12-31T11:04:47Z",
+    "image": ""
+  },
+  {
+    "id": "2026-12-31-borsa-altin-yil-sonu-kapanis",
+    "slug": "2026-12-31-borsa-altin-yil-sonu-kapanis",
+    "title": "Borsa İstanbul 2026'yı yükselişle kapattı: Gram altın ve dövizde son durum",
+    "description": "31 Aralık 2026 kapanışında BIST 100 yüzde 2,13 yükseldi. Gram altın 5.968,35 TL oldu. Dolar ve euroda yılın son akşamındaki fiyatlar.",
+    "body": [
+      "Borsa İstanbul'da 2026 yılının son seansı alıcılı tamamlandı. BIST 100 endeksi günlük yüzde 2,13 artışla 11.762,39 puana ulaştı. Endeks gün içinde 11.790,88 puanı gördü.",
+      "ALTIN FİYATLARINDA TOPARLANMA",
+      "Bloomberg HT'nin 31 Aralık saat 18.30 piyasa özetine göre Kapalıçarşı gram altın fiyatı günlük yüzde 1,93 artışla 5.968,35 TL oldu. Çeyrek altının satış fiyatı 9.758,25 TL, Cumhuriyet altınının satış fiyatı yaklaşık 38.914 TL olarak kaydedildi. Ons altın saat 18.29 itibarıyla 3.584,73 dolar satış seviyesindeydi.",
+      "DOLAR VE EURO KAÇ TL?",
+      "Saat 18.29 verilerinde doların satış kuru 51,8396 TL, euronun satış kuru 54,8801 TL olarak bildirildi. Günlük değişim dolar için yüzde 0,12 artış, euro için yüzde 0,27 düşüş yönündeydi.",
+      "Bu rakamlar belirtilen saatlerdeki piyasa verileridir. Uluslararası altın ve döviz piyasalarında işlemler sürdüğünden kesin yıllık kapanış değerleri olarak değerlendirilmemelidir. Fiziki altın fiyatları kuyumcular arasında farklılık gösterebilir."
+    ],
+    "sourceName": "Bloomberg HT",
+    "sourceUrl": "https://www.bloomberght.com/piyasa-ozeti-31-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799390",
+    "category": "ekonomi",
+    "dayKey": "2026-12-31",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2026-12-31T16:57:45Z",
+    "updatedAt": "2026-12-31T16:57:45Z",
+    "image": ""
+  }
 ]
