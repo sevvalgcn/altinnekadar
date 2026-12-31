@@ -7003,5 +7003,30 @@
     "publishedAt": "2026-12-31T05:55:25Z",
     "updatedAt": "2026-12-31T05:55:25Z",
     "image": ""
-  }
+  },
+{
+  "id": "2026-12-31-kasim-dis-ticaret-acigi",
+  "slug": "2026-12-31-kasim-dis-ticaret-acigi",
+  "title": "Kasım 2026 dış ticaret açığı 10,4 milyar dolara yükseldi",
+  "description": "TÜİK kasım 2026 dış ticaret verilerini açıkladı. Açık yıllık yüzde 30,1 büyürken enerji ve altın hariç denge 1,98 milyar dolar açık verdi.",
+  "body": [
+    "Türkiye'nin kasım ayı dış ticaret tablosu 31 Aralık 2026 tarihinde açıklandı. TÜİK ve Ticaret Bakanlığının geçici verilerine göre ithalatın ihracattan daha hızlı büyümesi dış ticaret açığını artırdı.",
+    "İTHALAT ARTIŞI İHRACATI GERİDE BIRAKTI",
+    "Kasımda ihracat 24,565 milyar dolar, ithalat 34,986 milyar dolar oldu. Geçen yılın aynı ayına göre artışlar sırasıyla yüzde 9,1 ve yüzde 14,6 olarak gerçekleşti. Aylık dış ticaret açığı 10,421 milyar dolara ulaşırken ihracatın ithalatı karşılama oranı yüzde 70,2'ye indi.",
+    "ALTIN VE ENERJİ HARİÇ DENGE",
+    "Enerji ürünleri ve parasal olmayan altın dışarıda bırakıldığında kasım ayındaki açık 1,98 milyar dolar olarak hesaplandı. Bu kapsamda ihracatın ithalatı karşılama oranı yüzde 92 oldu.",
+    "11 AYLIK AÇIK 88 MİLYAR DOLARI AŞTI",
+    "Ocak-kasım döneminde dış ticaret açığı 88,136 milyar dolara ulaştı. Dış ticaret verileri döviz talebi ve dış finansman ihtiyacını değerlendiren yatırımcılar için önemli göstergeler arasında yer alıyor. Ancak kur hareketleri yalnızca dış ticaret verilerine bağlı değil.",
+    "Ek kaynak: https://www.dunya.com/ekonomik-veriler/ihracat-artti-ithalat-hizlandi-dis-ticaret-aciginda-yuzde-301lik-artis-haberi-852730"
+  ],
+  "sourceName": "Anadolu Ajansı / Dünya",
+  "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-ihracati-kasimda-yuzde-9-1-ithalati-yuzde-14-6-artti/4176499",
+  "category": "ekonomi",
+  "dayKey": "2026-12-31",
+  "status": "published",
+  "sourceType": "manual",
+  "publishedAt": "2026-12-31T11:04:47Z",
+  "updatedAt": "2026-12-31T11:04:47Z",
+  "image": ""
+}
 ]
