@@ -7051,5 +7051,28 @@
     "publishedAt": "2026-12-31T16:57:45Z",
     "updatedAt": "2026-12-31T16:57:45Z",
     "image": ""
+  },
+  {
+    "id": "2027-01-01-devlet-tahvili-hazine-bonosu-sifir-stopaj",
+    "slug": "2027-01-01-devlet-tahvili-hazine-bonosu-sifir-stopaj",
+    "title": "Devlet tahvili ve Hazine bonosunda yüzde sıfır stopaj 2027 sonuna uzatıldı",
+    "description": "1 Ocak 2027 itibarıyla devlet tahvili, Hazine bonosu ve belirli kira sertifikalarında yüzde sıfır stopaj uygulaması devam ediyor. İşte düzenlemenin kapsamı.",
+    "body": [
+      "Sabit getirili yatırım araçlarını ilgilendiren vergi düzenlemesi yeni yılda da devam ediyor. 31 Aralık 2026 tarihli Resmî Gazete’de yayımlanan 12187 sayılı Cumhurbaşkanı Kararı ile indirimli stopaj uygulamasının süresi 31 Aralık 2027’ye kadar uzatıldı.",
+      "HANGİ YATIRIM ARAÇLARI KAPSAMDA?",
+      "Karar, devlet tahvilleri ve Hazine bonolarının yanı sıra 4749 sayılı Kanun kapsamında kurulan varlık kiralama şirketlerinin ihraç ettiği kira sertifikalarını kapsıyor. 1 Ocak 2027 itibarıyla edinilen kapsamdaki araçlara ilişkin gelir ve kazançlarda yüzde sıfır tevkifat uygulanacak.",
+      "YATIRIMCILAR İÇİN NE ANLAMA GELİYOR?",
+      "Stopaj, yatırım gelirinden kaynakta yapılan vergi kesintisidir. Düzenleme kapsamındaki sıfır oran, ilgili gelirlerde bu kesintinin yapılmaması anlamına geliyor. Ancak düzenleme bütün yatırım fonlarını veya banka mevduatlarını kapsamıyor. Tahvillerin vadesinden önce satılması halinde piyasa faizlerindeki değişimler satış fiyatını etkileyebilir.",
+      "Düzenlemenin kapsamı Anadolu Ajansı ve CNBC-e’nin 31 Aralık 2026 tarihli haberleriyle karşılaştırıldı. Kaynak: https://www.cnbce.com/haberler/devlet-tahvili-ve-hazine-bonolarinda-stopaj-duzenlemesi-2027-sonuna-uzatildi-h45198"
+    ],
+    "sourceName": "Anadolu Ajansı / CNBC-e",
+    "sourceUrl": "https://www.aa.com.tr/tr/ekonomi/devlet-tahvili-ve-hazine-bonosu-gelirlerinde-yuzde-sifir-tevkifat-uygulamasi-bir-yil-uzatildi/4176416",
+    "category": "ekonomi",
+    "dayKey": "2027-01-01",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2027-01-01T11:02:00Z",
+    "updatedAt": "2027-01-01T11:02:00Z",
+    "image": ""
   }
 ]
