@@ -7074,5 +7074,28 @@
     "publishedAt": "2027-01-01T11:02:00Z",
     "updatedAt": "2027-01-01T11:02:00Z",
     "image": ""
-  }
+  },
+{
+  "id": "2027-01-01-ocak-ekonomi-takvimi",
+  "slug": "2027-01-01-ocak-ekonomi-takvimi",
+  "title": "Ocak 2027 ekonomi takvimi: Enflasyon ve TCMB faiz kararı ne zaman?",
+  "description": "Ocak 2027 ekonomi takviminde 4 Ocak enflasyon verisi ve 21 Ocak TCMB faiz kararı öne çıkıyor. Yatırımcıların izleyeceği tarihler.",
+  "body": [
+    "Yeni yılın ilk ayında yatırımcıların gündeminde Türkiye'nin enflasyon verileri ve merkez bankalarının para politikası kararları bulunuyor. Ekonomim'in 1 Ocak 2027 tarihli ekonomi takvimine göre ilk önemli veri 4 Ocak Pazartesi günü açıklanacak.",
+    "ENFLASYON 4 OCAK'TA AÇIKLANACAK",
+    "TÜİK'in aralık ayı tüketici fiyatları verisiyle 2026 yılının yıllık enflasyonu belli olacak. Veri, memur ve emekli maaş artışlarının hesaplanmasında da önem taşıyor. Sanayi üretimi 8 Ocak, perakende satış verileri ise 11 Ocak'ta bekleniyor.",
+    "TCMB FAİZ KARARI 21 OCAK'TA",
+    "Merkez Bankasının yılın ilk Para Politikası Kurulu toplantısı 21 Ocak'ta yapılacak. Enflasyon görünümü ve faiz kararları, TL cinsi yatırım araçları ile döviz ve gram altın fiyatlarının seyrini etkileyebilir. Küresel piyasalarda ise Fed ve Japonya Merkez Bankasının açıklamaları izlenecek.",
+    "Takvimdeki tarihler beklenen açıklama günlerini gösteriyor; henüz açıklanmamış veriler ve faiz kararları kesinleşmiş sonuçlar değildir."
+  ],
+  "sourceName": "Ekonomim",
+  "sourceUrl": "https://www.ekonomim.com/ekonomi/ocak-ayinda-piyasalarin-yonunu-belirleyecek-kritik-gelismeler-neler-olacak-haberi-941082",
+  "category": "ekonomi",
+  "dayKey": "2027-01-01",
+  "status": "published",
+  "sourceType": "manual",
+  "publishedAt": "2027-01-01T16:55:19Z",
+  "updatedAt": "2027-01-01T16:55:19Z",
+  "image": ""
+}
 ]
