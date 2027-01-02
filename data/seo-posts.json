@@ -7075,27 +7075,50 @@
     "updatedAt": "2027-01-01T11:02:00Z",
     "image": ""
   },
-{
-  "id": "2027-01-01-ocak-ekonomi-takvimi",
-  "slug": "2027-01-01-ocak-ekonomi-takvimi",
-  "title": "Ocak 2027 ekonomi takvimi: Enflasyon ve TCMB faiz kararı ne zaman?",
-  "description": "Ocak 2027 ekonomi takviminde 4 Ocak enflasyon verisi ve 21 Ocak TCMB faiz kararı öne çıkıyor. Yatırımcıların izleyeceği tarihler.",
-  "body": [
-    "Yeni yılın ilk ayında yatırımcıların gündeminde Türkiye'nin enflasyon verileri ve merkez bankalarının para politikası kararları bulunuyor. Ekonomim'in 1 Ocak 2027 tarihli ekonomi takvimine göre ilk önemli veri 4 Ocak Pazartesi günü açıklanacak.",
-    "ENFLASYON 4 OCAK'TA AÇIKLANACAK",
-    "TÜİK'in aralık ayı tüketici fiyatları verisiyle 2026 yılının yıllık enflasyonu belli olacak. Veri, memur ve emekli maaş artışlarının hesaplanmasında da önem taşıyor. Sanayi üretimi 8 Ocak, perakende satış verileri ise 11 Ocak'ta bekleniyor.",
-    "TCMB FAİZ KARARI 21 OCAK'TA",
-    "Merkez Bankasının yılın ilk Para Politikası Kurulu toplantısı 21 Ocak'ta yapılacak. Enflasyon görünümü ve faiz kararları, TL cinsi yatırım araçları ile döviz ve gram altın fiyatlarının seyrini etkileyebilir. Küresel piyasalarda ise Fed ve Japonya Merkez Bankasının açıklamaları izlenecek.",
-    "Takvimdeki tarihler beklenen açıklama günlerini gösteriyor; henüz açıklanmamış veriler ve faiz kararları kesinleşmiş sonuçlar değildir."
-  ],
-  "sourceName": "Ekonomim",
-  "sourceUrl": "https://www.ekonomim.com/ekonomi/ocak-ayinda-piyasalarin-yonunu-belirleyecek-kritik-gelismeler-neler-olacak-haberi-941082",
-  "category": "ekonomi",
-  "dayKey": "2027-01-01",
-  "status": "published",
-  "sourceType": "manual",
-  "publishedAt": "2027-01-01T16:55:19Z",
-  "updatedAt": "2027-01-01T16:55:19Z",
-  "image": ""
-}
+  {
+    "id": "2027-01-01-ocak-ekonomi-takvimi",
+    "slug": "2027-01-01-ocak-ekonomi-takvimi",
+    "title": "Ocak 2027 ekonomi takvimi: Enflasyon ve TCMB faiz kararı ne zaman?",
+    "description": "Ocak 2027 ekonomi takviminde 4 Ocak enflasyon verisi ve 21 Ocak TCMB faiz kararı öne çıkıyor. Yatırımcıların izleyeceği tarihler.",
+    "body": [
+      "Yeni yılın ilk ayında yatırımcıların gündeminde Türkiye'nin enflasyon verileri ve merkez bankalarının para politikası kararları bulunuyor. Ekonomim'in 1 Ocak 2027 tarihli ekonomi takvimine göre ilk önemli veri 4 Ocak Pazartesi günü açıklanacak.",
+      "ENFLASYON 4 OCAK'TA AÇIKLANACAK",
+      "TÜİK'in aralık ayı tüketici fiyatları verisiyle 2026 yılının yıllık enflasyonu belli olacak. Veri, memur ve emekli maaş artışlarının hesaplanmasında da önem taşıyor. Sanayi üretimi 8 Ocak, perakende satış verileri ise 11 Ocak'ta bekleniyor.",
+      "TCMB FAİZ KARARI 21 OCAK'TA",
+      "Merkez Bankasının yılın ilk Para Politikası Kurulu toplantısı 21 Ocak'ta yapılacak. Enflasyon görünümü ve faiz kararları, TL cinsi yatırım araçları ile döviz ve gram altın fiyatlarının seyrini etkileyebilir. Küresel piyasalarda ise Fed ve Japonya Merkez Bankasının açıklamaları izlenecek.",
+      "Takvimdeki tarihler beklenen açıklama günlerini gösteriyor; henüz açıklanmamış veriler ve faiz kararları kesinleşmiş sonuçlar değildir."
+    ],
+    "sourceName": "Ekonomim",
+    "sourceUrl": "https://www.ekonomim.com/ekonomi/ocak-ayinda-piyasalarin-yonunu-belirleyecek-kritik-gelismeler-neler-olacak-haberi-941082",
+    "category": "ekonomi",
+    "dayKey": "2027-01-01",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2027-01-01T16:55:19Z",
+    "updatedAt": "2027-01-01T16:55:19Z",
+    "image": ""
+  },
+  {
+    "id": "2027-01-02-haftalik-yatirim-getirileri",
+    "slug": "2027-01-02-haftalik-yatirim-getirileri",
+    "title": "Haftanın yatırım getirileri: BIST 100 yüzde 6,22 yükseldi",
+    "description": "2 Ocak 2027 haftalık piyasa değerlendirmesi: Borsa, gram altın, dolar ve euro getirileri belli oldu.",
+    "body": [
+      "2026'nın son işlem haftasında karşılaştırılan başlıca yatırım araçları arasında BIST 100 öne çıktı. Endeks haftayı 11.762,39 puanda tamamladı; haftalık kazancı yüzde 6,22 oldu.",
+      "ALTIN VE DÖVİZDE HAFTALIK GETİRİ",
+      "Anadolu Ajansı verilerine göre Kapalıçarşı külçe altının gram satış fiyatı yüzde 0,45 artarak 6.055 TL'ye ulaştı. Çeyrek altın yüzde 1,22 gerileyerek 9.927 TL oldu. Dolar/TL yüzde 0,44 yükselirken euro/TL yüzde 0,79 düştü.",
+      "YENİ HAFTADA PİYASALAR",
+      "Haftalık değişimler geçmiş performansı gösterir; gelecekteki getiriyi garanti etmez. Kapalıçarşı fiyatları ile ekran fiyatları farklı olabilir. Yeni haftada ekonomik veriler ve merkez bankalarının faiz beklentileri izlenecek.",
+      "Kaynak: Anadolu Ajansı verilerini yayımlayan Ekonomist (2 Ocak 2027, 09.18) ve Cumhuriyet (2 Ocak 2027, 12.17): https://www.cumhuriyet.com.tr/ekonomi/gram-altin-ceyrek-altin-dolar-euro-ve-borsa-haftayi-nasil-kapatti-2570036"
+    ],
+    "sourceName": "Anadolu Ajansı / Ekonomist / Cumhuriyet",
+    "sourceUrl": "https://www.ekonomist.com.tr/ekonomi-haberleri/haftanin-kazandiran-ve-kaybettiren-yatirim-araclari-belli-oldu-iste-altin-doviz-ve-borsada-son-tablo-82536",
+    "category": "ekonomi",
+    "dayKey": "2027-01-02",
+    "status": "published",
+    "sourceType": "manual",
+    "publishedAt": "2027-01-02T11:00:00Z",
+    "updatedAt": "2027-01-02T11:00:00Z",
+    "image": ""
+  }
 ]
